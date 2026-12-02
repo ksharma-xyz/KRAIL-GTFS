@@ -137,15 +137,6 @@
     ]
   },
   {
-    "id": "27872",
-    "name": "Tarana Station, Coach Stop",
-    "lat": "-33.524541",
-    "lon": "149.908115",
-    "productClass": [
-      7
-    ]
-  },
-  {
     "id": "200013",
     "name": "Sussex St at Erskine St",
     "lat": "-33.866523",
@@ -307,16 +298,6 @@
     "name": "Wynyard Station, York St, Stand M",
     "lat": "-33.865522",
     "lon": "151.205722",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "200036",
-    "name": "Wynyard Station, York St, Stand N",
-    "lat": "-33.865377",
-    "lon": "151.205704",
     "productClass": [
       5
     ],
@@ -1051,6 +1032,15 @@
     "name": "Bourke St before Burton St",
     "lat": "-33.878259",
     "lon": "151.217391",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "201019",
+    "name": "Prince Alfred Park Pool, Chalmers St",
+    "lat": "-33.887406",
+    "lon": "151.20649",
     "productClass": [
       5
     ]
@@ -4265,15 +4255,6 @@
     ]
   },
   {
-    "id": "202076",
-    "name": "Sydney Domestic Airport, Keith Smith Ave",
-    "lat": "-33.93307",
-    "lon": "151.17845",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "202077",
     "name": "Sydney Airport, Terminal 1 International",
     "lat": "-33.936275",
@@ -4305,15 +4286,6 @@
     "name": "Wentworth Ave at Alfred Lane",
     "lat": "-33.93405",
     "lon": "151.197498",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "202083",
-    "name": "Sydney Airport, International Terminal (T1), Arrival Ct",
-    "lat": "-33.935337",
-    "lon": "151.165745",
     "productClass": [
       5
     ]
@@ -4532,6 +4504,15 @@
     "name": "Oxford St opp Glenmore Rd",
     "lat": "-33.883753",
     "lon": "151.221656",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "202156",
+    "name": "Moore Park Bus Interchange",
+    "lat": "-33.89071",
+    "lon": "151.22191",
     "productClass": [
       5
     ]
@@ -4842,15 +4823,6 @@
     "name": "Bronte Rd at Allens Pde",
     "lat": "-33.894149",
     "lon": "151.249919",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "202220",
-    "name": "York Rd after Oxford St",
-    "lat": "-33.890886",
-    "lon": "151.241928",
     "productClass": [
       5
     ]
@@ -5249,15 +5221,6 @@
     "isParent": false
   },
   {
-    "id": "202250",
-    "name": "York Rd before Oxford St",
-    "lat": "-33.890962",
-    "lon": "151.241776",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "202252",
     "name": "Bondi Rd opp Fingleton Reserve",
     "lat": "-33.891867",
@@ -5457,7 +5420,7 @@
   },
   {
     "id": "202324",
-    "name": "Victoria Rd opp Aston Gdn",
+    "name": "Victoria Rd opp Aston Gdns",
     "lat": "-33.873501",
     "lon": "151.252632",
     "productClass": [
@@ -10964,8 +10927,8 @@
   {
     "id": "203560",
     "name": "Maroubra Beach, Marine Pde",
-    "lat": "-33.947618",
-    "lon": "151.255113",
+    "lat": "-33.947739",
+    "lon": "151.255045",
     "productClass": [
       5
     ]
@@ -11234,8 +11197,8 @@
   {
     "id": "203595",
     "name": "Marine Pde at Mons Ave",
-    "lat": "-33.947526",
-    "lon": "151.255219",
+    "lat": "-33.947536",
+    "lon": "151.25528",
     "productClass": [
       5
     ]
@@ -12271,6 +12234,15 @@
     "name": "Parramatta Rd opp Victoria Park",
     "lat": "-33.884591",
     "lon": "151.191996",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "203775",
+    "name": "Federal Rd opp Pope Paul VI Reserve",
+    "lat": "-33.871957",
+    "lon": "151.180125",
     "productClass": [
       5
     ]
@@ -13540,24 +13512,6 @@
     "name": "Darling St before Elliott St",
     "lat": "-33.85635",
     "lon": "151.173387",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "204161",
-    "name": "Darling St after Montague St",
-    "lat": "-33.856434",
-    "lon": "151.17754",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "204162",
-    "name": "Darling St at North St",
-    "lat": "-33.856216",
-    "lon": "151.17728",
     "productClass": [
       5
     ]
@@ -15817,7 +15771,7 @@
   },
   {
     "id": "204928",
-    "name": "Old Canterbury Rd before Toothill Ln",
+    "name": "Old Canterbury Rd before Toothill St",
     "lat": "-33.894548",
     "lon": "151.144934",
     "productClass": [
@@ -17448,15 +17402,6 @@
     ]
   },
   {
-    "id": "206094",
-    "name": "Waverton Station, Crows Nest Rd",
-    "lat": "-33.837018",
-    "lon": "151.198083",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "206113",
     "name": "Milsons Point Station, Broughton St",
     "lat": "-33.846624",
@@ -17773,7 +17718,7 @@
   },
   {
     "id": "206315",
-    "name": "Kameruka Rd opp Lower Bligh St",
+    "name": "Kameruka Rd before Lower Bligh St",
     "lat": "-33.80719",
     "lon": "151.214521",
     "productClass": [
@@ -22804,24 +22749,6 @@
     "name": "Calvert Ave before Fitzroy St",
     "lat": "-33.7655",
     "lon": "151.15002",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "207182",
-    "name": "Killara Station, Culworth Ave",
-    "lat": "-33.765872",
-    "lon": "151.16175",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "207183",
-    "name": "Culworth Ave opp Killara Station",
-    "lat": "-33.765815",
-    "lon": "151.161492",
     "productClass": [
       5
     ]
@@ -43470,15 +43397,6 @@
     ]
   },
   {
-    "id": "211512",
-    "name": "Kissing Point Rd after Victoria Rd",
-    "lat": "-33.808422",
-    "lon": "151.066016",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "211513",
     "name": "Kissing Point Rd at Deakin St",
     "lat": "-33.808253",
@@ -43591,15 +43509,6 @@
     "name": "Kissing Point Rd opp Deakin St",
     "lat": "-33.808138",
     "lon": "151.064222",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "211529",
-    "name": "Kissing Point Rd at William St",
-    "lat": "-33.808281",
-    "lon": "151.066018",
     "productClass": [
       5
     ]
@@ -46048,6 +45957,33 @@
     "name": "Beecroft Rd after Hannah St",
     "lat": "-33.748775",
     "lon": "151.064158",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211978",
+    "name": "Wongala Cres opp Beecroft Station",
+    "lat": "-33.749663",
+    "lon": "151.065817",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211979",
+    "name": "The Crescent opp Cheltenham Station",
+    "lat": "-33.755805",
+    "lon": "151.078007",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211980",
+    "name": "Cheltenham Station, The Crescent",
+    "lat": "-33.75588",
+    "lon": "151.078429",
     "productClass": [
       5
     ]
@@ -49528,12 +49464,23 @@
   },
   {
     "id": "212767",
-    "name": "Sydney Olympic Park, Aquatic Terminal",
+    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1B",
     "lat": "-33.850096",
     "lon": "151.068585",
     "productClass": [
       5
-    ]
+    ],
+    "isParent": false
+  },
+  {
+    "id": "212769",
+    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 2",
+    "lat": "-33.849857",
+    "lon": "151.06803",
+    "productClass": [
+      5
+    ],
+    "isParent": false
   },
   {
     "id": "212772",
@@ -51260,15 +51207,6 @@
     "name": "Presbyterian Ladies College, Young St",
     "lat": "-33.881905",
     "lon": "151.114772",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "213275",
-    "name": "Paisley Rd after The Strand",
-    "lat": "-33.882846",
-    "lon": "151.114337",
     "productClass": [
       5
     ]
@@ -58031,15 +57969,6 @@
     ]
   },
   {
-    "id": "214821",
-    "name": "Panorama Pde opp Caldwell Pl",
-    "lat": "-33.777962",
-    "lon": "150.91444",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "214822",
     "name": "Bungarribee Rd at Ross St",
     "lat": "-33.778771",
@@ -58544,15 +58473,6 @@
     ]
   },
   {
-    "id": "214882",
-    "name": "Doonside Rd before Great Western Hwy",
-    "lat": "-33.790145",
-    "lon": "150.871703",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "214883",
     "name": "Huntingwood Dr at Liberty Rd",
     "lat": "-33.79628",
@@ -58653,7 +58573,7 @@
   },
   {
     "id": "214896",
-    "name": "Kildare Rd before Meroo St",
+    "name": "Kildare Rd opp Blacktown Tavern",
     "lat": "-33.769895",
     "lon": "150.898753",
     "productClass": [
@@ -66641,7 +66561,7 @@
   },
   {
     "id": "216325",
-    "name": "The Horsley Dr opp Laurel St",
+    "name": "The Horsley Dr after Laurel St",
     "lat": "-33.885373",
     "lon": "150.967712",
     "productClass": [
@@ -66812,7 +66732,7 @@
   },
   {
     "id": "216349",
-    "name": "Belar Ave before Binna Burra St",
+    "name": "Belar Ave after Binna Burra St",
     "lat": "-33.884334",
     "lon": "150.977079",
     "productClass": [
@@ -66875,7 +66795,7 @@
   },
   {
     "id": "216356",
-    "name": "Alcoomie St at Biloela St Walkway",
+    "name": "Alcoomie St at Biloela St Wkwy",
     "lat": "-33.887371",
     "lon": "150.981835",
     "productClass": [
@@ -66956,7 +66876,7 @@
   },
   {
     "id": "216368",
-    "name": "306 Miller Rd",
+    "name": "Miller Rd before Goonaroi St",
     "lat": "-33.89112",
     "lon": "150.991769",
     "productClass": [
@@ -66992,7 +66912,7 @@
   },
   {
     "id": "216376",
-    "name": "19 Alcoomie St",
+    "name": "Alcoomie St before Killanoola St",
     "lat": "-33.88848",
     "lon": "150.987994",
     "productClass": [
@@ -67019,7 +66939,7 @@
   },
   {
     "id": "216380",
-    "name": "Alcoomie St at Goondah St Walkway",
+    "name": "Alcoomie St at Goondah St Wkwy",
     "lat": "-33.887487",
     "lon": "150.981827",
     "productClass": [
@@ -67055,9 +66975,18 @@
   },
   {
     "id": "216385",
-    "name": "Belar Ave opp Alcoomie St",
+    "name": "Belar Ave after Alcoomie St",
     "lat": "-33.885701",
     "lon": "150.976164",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "216386",
+    "name": "Belar Ave at Binna Burra St",
+    "lat": "-33.88414",
+    "lon": "150.977034",
     "productClass": [
       5
     ]
@@ -76772,23 +76701,12 @@
   },
   {
     "id": "219415",
-    "name": "Campsie Station, South Pde, Stand D",
+    "name": "Campsie Station, South Pde",
     "lat": "-33.910611",
     "lon": "151.103959",
     "productClass": [
       5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "219416",
-    "name": "Campsie Station, South Pde, Stand D",
-    "lat": "-33.910409",
-    "lon": "151.104344",
-    "productClass": [
-      5
-    ],
-    "isParent": false
+    ]
   },
   {
     "id": "219419",
@@ -78392,9 +78310,18 @@
   },
   {
     "id": "219722",
-    "name": "Bellevue Ave before Thornton Ave",
+    "name": "Bellevue Ave opp Surrey Ave",
     "lat": "-33.911848",
     "lon": "151.00026",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "219723",
+    "name": "Georgina St after Leighdon St",
+    "lat": "-33.911936",
+    "lon": "151.003239",
     "productClass": [
       5
     ]
@@ -78527,7 +78454,7 @@
   },
   {
     "id": "219740",
-    "name": "Georges Bass School, Johnston Rd",
+    "name": "George Bass School, Johnston Rd",
     "lat": "-33.898776",
     "lon": "150.987918",
     "productClass": [
@@ -78554,7 +78481,7 @@
   },
   {
     "id": "219745",
-    "name": "Hume Hwy opp Carysfield Park",
+    "name": "Hume Hwy at Strickland St",
     "lat": "-33.900324",
     "lon": "150.998013",
     "productClass": [
@@ -78563,7 +78490,7 @@
   },
   {
     "id": "219746",
-    "name": "Hume Hwy after Cann St",
+    "name": "Hume Hwy opp Carysfield Park",
     "lat": "-33.902101",
     "lon": "150.999904",
     "productClass": [
@@ -78643,6 +78570,15 @@
     ]
   },
   {
+    "id": "219757",
+    "name": "Hume Hwy opp Strickland St",
+    "lat": "-33.900496",
+    "lon": "150.997845",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "219759",
     "name": "Hume Hwy at Arundle Rd",
     "lat": "-33.897235",
@@ -78698,7 +78634,7 @@
   },
   {
     "id": "219766",
-    "name": "255 Miller Rd",
+    "name": "Miller Rd after Goonaroi St",
     "lat": "-33.891172",
     "lon": "150.991931",
     "productClass": [
@@ -78707,7 +78643,7 @@
   },
   {
     "id": "219767",
-    "name": "273 Miller Rd",
+    "name": "Miller Rd before Mundamatta St",
     "lat": "-33.89258",
     "lon": "150.991678",
     "productClass": [
@@ -78905,18 +78841,9 @@
   },
   {
     "id": "219794",
-    "name": "Arundle Rd before Johnstone Rd",
+    "name": "Arundle Rd before Johnston Rd",
     "lat": "-33.8995",
     "lon": "150.99",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219795",
-    "name": "Johnston Rd opp Hogan Ave",
-    "lat": "-33.8957",
-    "lon": "150.983",
     "productClass": [
       5
     ]
@@ -78995,7 +78922,7 @@
   },
   {
     "id": "219824",
-    "name": "Marion St opp Airport Ave",
+    "name": "Marion St opp Bankstown Airport",
     "lat": "-33.914719",
     "lon": "150.99247",
     "productClass": [
@@ -79085,7 +79012,7 @@
   },
   {
     "id": "219834",
-    "name": "The Betty Sussman Centre, Rex Rd",
+    "name": "Bankstown City Aged Care, Rex Rd",
     "lat": "-33.91055",
     "lon": "150.9839",
     "productClass": [
@@ -79094,7 +79021,7 @@
   },
   {
     "id": "219835",
-    "name": "Rex Rd opp St Mary Queen of Heaven Catholic Church",
+    "name": "Rex Rd opp St Mary's Catholic Primary School",
     "lat": "-33.910817",
     "lon": "150.982585",
     "productClass": [
@@ -79112,7 +79039,7 @@
   },
   {
     "id": "219837",
-    "name": "Rex Rd opp The Betty Sussman Centre",
+    "name": "Rex Rd opp Bankstown City Aged Care",
     "lat": "-33.910392",
     "lon": "150.984087",
     "productClass": [
@@ -79130,9 +79057,18 @@
   },
   {
     "id": "219842",
-    "name": "Rex Rd opp Bellevue Ave",
+    "name": "Rex Rd before Bellevue Ave",
     "lat": "-33.909061",
     "lon": "150.990473",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "219843",
+    "name": "Bellevue Ave opp Georges Manor Aged Care",
+    "lat": "-33.910117",
+    "lon": "150.993104",
     "productClass": [
       5
     ]
@@ -79274,7 +79210,7 @@
   },
   {
     "id": "219861",
-    "name": "Birdwood Rd after Georges Cres",
+    "name": "Georges Hall Shops, Birdwood Rd",
     "lat": "-33.912697",
     "lon": "150.982836",
     "productClass": [
@@ -79319,7 +79255,7 @@
   },
   {
     "id": "219866",
-    "name": "Bambil Rd before Rex Rd",
+    "name": "Bambil Rd at Rex Rd",
     "lat": "-33.909846",
     "lon": "150.985467",
     "productClass": [
@@ -79412,15 +79348,6 @@
     "name": "Georges Hall Public School, Birdwood Rd",
     "lat": "-33.91322",
     "lon": "150.992047",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219880",
-    "name": "Birdwood Rd before Georges Cres",
-    "lat": "-33.9127",
-    "lon": "150.9836",
     "productClass": [
       5
     ]
@@ -80713,16 +80640,6 @@
     "name": "Sydenham Station, Railway Pde, Stand D",
     "lat": "-33.914147",
     "lon": "151.166406",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2204125",
-    "name": "Sydenham Station, Railway Pde, Stand C",
-    "lat": "-33.914309",
-    "lon": "151.166169",
     "productClass": [
       5
     ],
@@ -133056,6 +132973,15 @@
     ]
   },
   {
+    "id": "251658",
+    "name": "Bulli Station, Franklin Ave",
+    "lat": "-34.334643",
+    "lon": "150.914861",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "251659",
     "name": "Princes Hwy opp Point St",
     "lat": "-34.329525",
@@ -133069,6 +132995,15 @@
     "name": "Lawrence Hargrave Dr after George Ave",
     "lat": "-34.324412",
     "lon": "150.912444",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "251661",
+    "name": "Franklin Ave opp Bulli Station",
+    "lat": "-34.334604",
+    "lon": "150.915212",
     "productClass": [
       5
     ]
@@ -133996,6 +133931,15 @@
     "name": "Bellambi Station, Union St",
     "lat": "-34.362669",
     "lon": "150.910724",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "251867",
+    "name": "Brompton Rd at Union St",
+    "lat": "-34.362625",
+    "lon": "150.909484",
     "productClass": [
       5
     ]
@@ -145125,6 +145069,15 @@
     ]
   },
   {
+    "id": "256830",
+    "name": "Menangle Station, Stevens Rd",
+    "lat": "-34.125887",
+    "lon": "150.743913",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "256837",
     "name": "Cummings Rd at Quirks Lane",
     "lat": "-34.154346",
@@ -146193,6 +146146,188 @@
     "lon": "150.532616",
     "productClass": [
       5
+    ]
+  },
+  {
+    "id": "257343",
+    "name": "Tahmoor Station, George St",
+    "lat": "-34.223367",
+    "lon": "150.590435",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257363",
+    "name": "George St opp Tahmoor Station",
+    "lat": "-34.223766",
+    "lon": "150.590324",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257447",
+    "name": "Railside Ave opp Bargo Station",
+    "lat": "-34.291151",
+    "lon": "150.579634",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257448",
+    "name": "Bargo Station, Railside Ave",
+    "lat": "-34.290987",
+    "lon": "150.579827",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257511",
+    "name": "Mittagong Station, Regent St",
+    "lat": "-34.452419",
+    "lon": "150.448308",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257597",
+    "name": "Yerrinbool Station, Access Rd, Old Hume Hwy",
+    "lat": "-34.371571",
+    "lon": "150.543477",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257611",
+    "name": "Bowral Station, Coach Stop",
+    "lat": "-34.477964",
+    "lon": "150.416959",
+    "productClass": [
+      7
+    ]
+  },
+  {
+    "id": "257735",
+    "name": "Leighton Gardens, Argyle St",
+    "lat": "-34.549",
+    "lon": "150.372164",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257811",
+    "name": "Bundanoon Station, Railway Ave, Coach Bay",
+    "lat": "-34.65603",
+    "lon": "150.299953",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257812",
+    "name": "Railway Ave opp Bundanoon Station",
+    "lat": "-34.656208",
+    "lon": "150.299859",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257911",
+    "name": "Wingello Station, Railway Pde",
+    "lat": "-34.692369",
+    "lon": "150.158239",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257921",
+    "name": "Penrose Station, Penrose Rd",
+    "lat": "-34.672336",
+    "lon": "150.21237",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257922",
+    "name": "Penrose Rd opp Penrose Station",
+    "lat": "-34.672462",
+    "lon": "150.212423",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257927",
+    "name": "Tallong Station, Railway Pde",
+    "lat": "-34.718459",
+    "lon": "150.086311",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257931",
+    "name": "Exeter Rd opp Exeter Oval",
+    "lat": "-34.612242",
+    "lon": "150.316601",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257932",
+    "name": "Exeter Station, Bundanoon Rd",
+    "lat": "-34.6132",
+    "lon": "150.317098",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "257940",
+    "name": "Marulan Station",
+    "lat": "-34.709518",
+    "lon": "150.006619",
+    "productClass": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "257963",
+    "name": "Marulan Station",
+    "lat": "-34.709687",
+    "lon": "150.005742",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "257964",
+    "name": "Railway Pde opp Wingello Station",
+    "lat": "-34.692511",
+    "lon": "150.158272",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "258042",
+    "name": "Goulburn Station, Coach Stop",
+    "lat": "-34.758195",
+    "lon": "149.7192",
+    "productClass": [
+      7
     ]
   },
   {
@@ -152818,33 +152953,6 @@
     ]
   },
   {
-    "id": "276092",
-    "name": "Brisbane St at Sydney St",
-    "lat": "-33.767522",
-    "lon": "150.788269",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276093",
-    "name": "126 Brisbane St",
-    "lat": "-33.767055",
-    "lon": "150.785674",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276094",
-    "name": "Brisbane St at Australia St",
-    "lat": "-33.766419",
-    "lon": "150.782218",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "276097",
     "name": "St Marys Baptist Church, Great Western Hwy",
     "lat": "-33.772011",
@@ -153668,15 +153776,6 @@
     "name": "Schofields Public School, Junction Rd",
     "lat": "-33.692668",
     "lon": "150.875631",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276221",
-    "name": "Boundary Rd before Gordon Rd",
-    "lat": "-33.69313",
-    "lon": "150.885706",
     "productClass": [
       5
     ]
@@ -155826,24 +155925,6 @@
     ]
   },
   {
-    "id": "276627",
-    "name": "Brabham Dr before Huntingwood Dr",
-    "lat": "-33.796945",
-    "lon": "150.870714",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276628",
-    "name": "Great Western Hwy before Rudders Lane",
-    "lat": "-33.791845",
-    "lon": "150.867469",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "276629",
     "name": "Eastern Creek Public School, Rooty Hill Rd South",
     "lat": "-33.787263",
@@ -156226,24 +156307,6 @@
     "name": "Sherbrooke St opp West HQ",
     "lat": "-33.771039",
     "lon": "150.834424",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276677",
-    "name": "Roberts Rd after Old Wallgrove Rd",
-    "lat": "-33.81375",
-    "lon": "150.836525",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276680",
-    "name": "Roberts Rd before Old Wallgrove Rd",
-    "lat": "-33.813847",
-    "lon": "150.836258",
     "productClass": [
       5
     ]
@@ -156640,15 +156703,6 @@
     "name": "Eastern Rd before Knox Rd",
     "lat": "-33.768344",
     "lon": "150.864755",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "276738",
-    "name": "Great Western Hwy opp Rudders Lane",
-    "lat": "-33.791594",
-    "lon": "150.868163",
     "productClass": [
       5
     ]
@@ -163902,15 +163956,6 @@
     ]
   },
   {
-    "id": "278631",
-    "name": "Mount Victoria Station, Coach Stop",
-    "lat": "-33.588097",
-    "lon": "150.25663",
-    "productClass": [
-      7
-    ]
-  },
-  {
     "id": "278653",
     "name": "Mount Victoria Public School, Victoria St",
     "lat": "-33.59222",
@@ -163935,24 +163980,6 @@
     "lon": "150.256481",
     "productClass": [
       5
-    ]
-  },
-  {
-    "id": "279018",
-    "name": "Lithgow Station, Railway Pde",
-    "lat": "-33.480579",
-    "lon": "150.156385",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "279539",
-    "name": "Bathurst Station, Coach Stop",
-    "lat": "-33.425684",
-    "lon": "149.583007",
-    "productClass": [
-      7
     ]
   },
   {
@@ -164411,6 +164438,15 @@
       5
     ],
     "isParent": false
+  },
+  {
+    "id": "2021108",
+    "name": "Sydney Cricket Ground, Driver Ave",
+    "lat": "-33.89102",
+    "lon": "151.223485",
+    "productClass": [
+      5
+    ]
   },
   {
     "id": "2023100",
@@ -164963,7 +164999,7 @@
   },
   {
     "id": "2031110",
-    "name": "St Jude's Anglican Church, Avoca St",
+    "name": "Avoca St opp St Jude's Anglican Church",
     "lat": "-33.91144",
     "lon": "151.243366",
     "productClass": [
@@ -165002,6 +165038,15 @@
     "name": "Alison Park, Alison Rd",
     "lat": "-33.912861",
     "lon": "151.240516",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2031117",
+    "name": "St Jude's Anglican Church, Avoca St",
+    "lat": "-33.911628",
+    "lon": "151.243026",
     "productClass": [
       5
     ]
@@ -166555,7 +166600,7 @@
   },
   {
     "id": "2036152",
-    "name": "St Andrews Primary School",
+    "name": "Prince Edward St opp St Andrews Primary School",
     "lat": "-33.964052",
     "lon": "151.247852",
     "productClass": [
@@ -167391,15 +167436,6 @@
     ]
   },
   {
-    "id": "2065131",
-    "name": "St Leonards Station, Pacific Hwy (NightRide)",
-    "lat": "-33.823221",
-    "lon": "151.194545",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2065132",
     "name": "Pacific Hwy before Falcon St",
     "lat": "-33.827007",
@@ -167476,24 +167512,6 @@
     "name": "Ernest St after Miller St",
     "lat": "-33.826926",
     "lon": "151.208755",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2065147",
-    "name": "Herbert St at Pacific Hwy",
-    "lat": "-33.823207",
-    "lon": "151.193662",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2065150",
-    "name": "Milner Cres at Shirley Rd",
-    "lat": "-33.831924",
-    "lon": "151.192753",
     "productClass": [
       5
     ]
@@ -168748,15 +168766,6 @@
     "name": "Anderson St opp Chatswood Presbyterian Church",
     "lat": "-33.794383",
     "lon": "151.18224",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2067137",
-    "name": "Victoria Ave opp Katherine St",
-    "lat": "-33.797403",
-    "lon": "151.179068",
     "productClass": [
       5
     ]
@@ -178765,15 +178774,6 @@
     ]
   },
   {
-    "id": "2113151",
-    "name": "Culloden Rd before Epping Rd",
-    "lat": "-33.77462",
-    "lon": "151.10532",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2113152",
     "name": "Wicks Rd at Betty Hendry Pde",
     "lat": "-33.794418",
@@ -182284,15 +182284,6 @@
     ]
   },
   {
-    "id": "2121254",
-    "name": "Pemroke St after Oxford St (Hail & Ride)",
-    "lat": "-33.772348",
-    "lon": "151.083148",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2122102",
     "name": "Blaxland Rd at Hopetoun Ave",
     "lat": "-33.796687",
@@ -183044,15 +183035,6 @@
     "name": "Vimiera Rd after Lincoln St",
     "lat": "-33.780796",
     "lon": "151.0939",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2122228",
-    "name": "Culloden Rd after Epping Rd",
-    "lat": "-33.7743",
-    "lon": "151.10547",
     "productClass": [
       5
     ]
@@ -185354,24 +185336,6 @@
     "name": "Gauthorpe St at Marquet St",
     "lat": "-33.828389",
     "lon": "151.085443",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2138105",
-    "name": "Rhodes Central, Marquet St",
-    "lat": "-33.8299",
-    "lon": "151.085526",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2138106",
-    "name": "Marquet St opp Rhodes Central",
-    "lat": "-33.829724",
-    "lon": "151.085399",
     "productClass": [
       5
     ]
@@ -193471,7 +193435,7 @@
   },
   {
     "id": "2148108",
-    "name": "Blacktown Taven, Kildare Rd",
+    "name": "Blacktown Tavern, Kildare Rd",
     "lat": "-33.769795",
     "lon": "150.898662",
     "productClass": [
@@ -193888,15 +193852,6 @@
     "name": "Reservoir Rd at Clare St",
     "lat": "-33.795309",
     "lon": "150.897639",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2148178",
-    "name": "24 Penny Pl",
-    "lat": "-33.795724",
-    "lon": "150.893427",
     "productClass": [
       5
     ]
@@ -195162,15 +195117,6 @@
     ]
   },
   {
-    "id": "2148372",
-    "name": "Blacktown Hospital, Panorama Pde",
-    "lat": "-33.775688",
-    "lon": "150.914819",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2148374",
     "name": "Walters Rd before Kildare Rd",
     "lat": "-33.771015",
@@ -195801,15 +195747,6 @@
     ]
   },
   {
-    "id": "2148521",
-    "name": "Brabham Dr after Great Western Hwy",
-    "lat": "-33.793308",
-    "lon": "150.871593",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2148522",
     "name": "Peter Brock Dr after Auto Pl",
     "lat": "-33.804906",
@@ -195859,15 +195796,6 @@
     "name": "Newton Rd opp Meroo St",
     "lat": "-33.772732",
     "lon": "150.897864",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2148545",
-    "name": "Doonside Rd after Holbeche Rd",
-    "lat": "-33.787897",
-    "lon": "150.872018",
     "productClass": [
       5
     ]
@@ -195981,24 +195909,6 @@
     ]
   },
   {
-    "id": "2148558",
-    "name": "Lancaster St before Highland Cres",
-    "lat": "-33.772783",
-    "lon": "150.891892",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2148559",
-    "name": "45 Lancaster St",
-    "lat": "-33.774114",
-    "lon": "150.891676",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2148560",
     "name": "Bungarribee Rd after Maloney St",
     "lat": "-33.775098",
@@ -196066,24 +195976,6 @@
     "name": "Bungarribee Rd at Jennifer Ave",
     "lat": "-33.774928",
     "lon": "150.889205",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2148568",
-    "name": "Lancaster St after Bungarribee Rd",
-    "lat": "-33.774408",
-    "lon": "150.891469",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2148569",
-    "name": "Lancaster St opp Highland Cres",
-    "lat": "-33.772794",
-    "lon": "150.891735",
     "productClass": [
       5
     ]
@@ -208331,7 +208223,7 @@
   },
   {
     "id": "2163100",
-    "name": "Derribong St opp Yungaburra St",
+    "name": "Derribong St opp Yunga Burra St",
     "lat": "-33.889671",
     "lon": "150.977724",
     "productClass": [
@@ -208358,7 +208250,7 @@
   },
   {
     "id": "2163103",
-    "name": "Derribong St at Yunga burra St",
+    "name": "Derribong St at Yunga Burra St",
     "lat": "-33.88962",
     "lon": "150.97783",
     "productClass": [
@@ -208394,7 +208286,7 @@
   },
   {
     "id": "2163107",
-    "name": "Belar Ave after Yunga Burra St Walkway",
+    "name": "Belar Ave after Yunga Burra St Wkwy",
     "lat": "-33.891626",
     "lon": "150.981263",
     "productClass": [
@@ -208646,7 +208538,7 @@
   },
   {
     "id": "2163142",
-    "name": "168 Belar Ave",
+    "name": "Belar Ave after Yunga Burra St",
     "lat": "-33.891826",
     "lon": "150.98218",
     "productClass": [
@@ -208664,7 +208556,7 @@
   },
   {
     "id": "2163144",
-    "name": "132 Belar Ave",
+    "name": "Belar Ave before Derribong St",
     "lat": "-33.891216",
     "lon": "150.979161",
     "productClass": [
@@ -208808,7 +208700,7 @@
   },
   {
     "id": "2163215",
-    "name": "Carawatha St opp Yugilbar Ave",
+    "name": "Carawatha St before Yugilbar Ave",
     "lat": "-33.8879",
     "lon": "150.9762",
     "productClass": [
@@ -216182,15 +216074,6 @@
     "name": "Hume Hwy after Kurrajong Rd",
     "lat": "-33.949795",
     "lon": "150.904965",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2170363",
-    "name": "Hume Hwy opp Casula Rd",
-    "lat": "-33.949019",
-    "lon": "150.905851",
     "productClass": [
       5
     ]
@@ -230435,15 +230318,6 @@
     "name": "Bonds Rd opp Meadowland Rd",
     "lat": "-33.953888",
     "lon": "151.059299",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2210298",
-    "name": "Samuel St opp Georges River College Peakhurst",
-    "lat": "-33.965891",
-    "lon": "151.056398",
     "productClass": [
       5
     ]
@@ -273067,15 +272941,6 @@
     ]
   },
   {
-    "id": "2298116",
-    "name": "St Phillip's College before Bridge St",
-    "lat": "-32.902747",
-    "lon": "151.722602",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2298117",
     "name": "Myall Rd after Edith St",
     "lat": "-32.901914",
@@ -286524,10 +286389,37 @@
     ]
   },
   {
+    "id": "2330117",
+    "name": "Tullochs Gate, 312 Milbrodale Rd",
+    "lat": "-32.706081",
+    "lon": "151.032584",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2330120",
+    "name": "Long Point Rd",
+    "lat": "-32.563841",
+    "lon": "151.13749",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2330122",
     "name": "Putty Rd after Broke Rd",
     "lat": "-32.623773",
     "lon": "151.124982",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2330124",
+    "name": "588 Wambo Rd",
+    "lat": "-32.607955",
+    "lon": "150.995862",
     "productClass": [
       5
     ]
@@ -286861,15 +286753,6 @@
     "name": "Polo Ave at Benjamin Cct",
     "lat": "-32.54493",
     "lon": "151.175724",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330190",
-    "name": "Burbank Cres at Asquith Ave",
-    "lat": "-32.546116",
-    "lon": "151.172997",
     "productClass": [
       5
     ]
@@ -287248,6 +287131,15 @@
     "name": "Kelso St before Bond St",
     "lat": "-32.57438",
     "lon": "151.177016",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2330245",
+    "name": "Robertson Cct after Gresford Rd (Hail & Ride)",
+    "lat": "-32.545413",
+    "lon": "151.241612",
     "productClass": [
       5
     ]
@@ -287806,6 +287698,15 @@
     "name": "Stanhope Rd opp Stanhope Tennis Court",
     "lat": "-32.607243",
     "lon": "151.40045",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2335155",
+    "name": "Belford Rd at Pothana Ln turnoff",
+    "lat": "-32.656956",
+    "lon": "151.2887",
     "productClass": [
       5
     ]
@@ -290641,6 +290542,15 @@
     "name": "Corrimal High School, Murray Rd",
     "lat": "-34.376053",
     "lon": "150.909449",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2518149",
+    "name": "Bellambi Lane at Brompton Rd",
+    "lat": "-34.362436",
+    "lon": "150.909123",
     "productClass": [
       5
     ]
@@ -305285,6 +305195,24 @@
     ]
   },
   {
+    "id": "2569133",
+    "name": "Station St W opp Douglas Park Station",
+    "lat": "-34.183479",
+    "lon": "150.710428",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2569139",
+    "name": "Douglas Park Station, Camden Rd",
+    "lat": "-34.183332",
+    "lon": "150.71051",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2570100",
     "name": "Bobs Range Rd at Fallons Rd",
     "lat": "-34.010361",
@@ -308363,6 +308291,15 @@
     ]
   },
   {
+    "id": "2576313",
+    "name": "Burradoo Station, Railway Rd",
+    "lat": "-34.494353",
+    "lon": "150.397965",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2577211",
     "name": "Macquarie Pass National Park, Illawarra Hwy",
     "lat": "-34.571846",
@@ -311022,15 +310959,6 @@
     "name": "Lakeside Pde opp Landsborough St",
     "lat": "-33.725004",
     "lon": "150.725894",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2747385",
-    "name": "Jordan Springs Bvd opp Jordan Springs Shopping Centre",
-    "lat": "-33.728063",
-    "lon": "150.72502",
     "productClass": [
       5
     ]
@@ -318122,15 +318050,6 @@
     ]
   },
   {
-    "id": "2759161",
-    "name": "Mamre Rd opp Banks Dr",
-    "lat": "-33.788336",
-    "lon": "150.770314",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2759162",
     "name": "Lenore Dr before John Morphett Pl",
     "lat": "-33.814282",
@@ -318513,24 +318432,6 @@
     "name": "Melbourne St at Brisbane St",
     "lat": "-33.769302",
     "lon": "150.797946",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2760115",
-    "name": "Adelaide St opp Perth St",
-    "lat": "-33.771171",
-    "lon": "150.79182",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2760116",
-    "name": "Oxley Park Public School, Adelaide St",
-    "lat": "-33.77051",
-    "lon": "150.788212",
     "productClass": [
       5
     ]
@@ -319408,15 +319309,6 @@
     "name": "Glossop St after Brisbane St",
     "lat": "-33.766292",
     "lon": "150.780402",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2760241",
-    "name": "Brisbane St before Australia St",
-    "lat": "-33.766201",
-    "lon": "150.78163",
     "productClass": [
       5
     ]
@@ -320707,6 +320599,15 @@
     "name": "Boundary Rd before St Albans Rd",
     "lat": "-33.688942",
     "lon": "150.8829",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2762128",
+    "name": "Boundary Rd before Gordon Rd",
+    "lat": "-33.69247",
+    "lon": "150.88525",
     "productClass": [
       5
     ]
@@ -322458,6 +322359,26 @@
     ]
   },
   {
+    "id": "276510",
+    "name": "Riverstone Station",
+    "lat": "-33.6790433699",
+    "lon": "150.860267864",
+    "productClass": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "2765253",
+    "name": "Riverstone Station",
+    "lat": "-33.67922",
+    "lon": "150.860599",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "2765254",
     "name": "Robert St before Garfield Rd W",
     "lat": "-33.690994",
@@ -324141,15 +324062,6 @@
     ]
   },
   {
-    "id": "2766111",
-    "name": "Roberts Rd opp Capicure Dr",
-    "lat": "-33.816633",
-    "lon": "150.836908",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2766112",
     "name": "Francis Rd opp Star Lane",
     "lat": "-33.775783",
@@ -324208,15 +324120,6 @@
     "name": "Peter Brock Dr opp Alpha Hotel Eastern Creek",
     "lat": "-33.80257",
     "lon": "150.871136",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2766119",
-    "name": "Bradham Dr before Great Western Hwy",
-    "lat": "-33.793413",
-    "lon": "150.871374",
     "productClass": [
       5
     ]
@@ -324352,15 +324255,6 @@
     "name": "Peter Brock Dr after Raceway Pl",
     "lat": "-33.804292",
     "lon": "150.885826",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2766135",
-    "name": "Great Western Hwy after Brabham Dr",
-    "lat": "-33.792327",
-    "lon": "150.870613",
     "productClass": [
       5
     ]
@@ -324811,6 +324705,15 @@
     "name": "Doonside Station, School Pde",
     "lat": "-33.763979",
     "lon": "150.869673",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2767132",
+    "name": "Doonside Rd after Holbeche Rd",
+    "lat": "-33.786544",
+    "lon": "150.871998",
     "productClass": [
       5
     ]
@@ -326478,24 +326381,6 @@
     "name": "Durham St before Carlisle Ave",
     "lat": "-33.771866",
     "lon": "150.815372",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2770260",
-    "name": "Frank St at Carlisle Ave",
-    "lat": "-33.777022",
-    "lon": "150.815244",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2770261",
-    "name": "Frank St before Coates St",
-    "lat": "-33.777308",
-    "lon": "150.81718",
     "productClass": [
       5
     ]
@@ -328850,15 +328735,6 @@
     ]
   },
   {
-    "id": "2777177",
-    "name": "Springwood Station, Station St",
-    "lat": "-33.698905",
-    "lon": "150.563507",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2777179",
     "name": "Valley Heights Station, Great Western Hwy",
     "lat": "-33.703974",
@@ -329750,15 +329626,6 @@
     ]
   },
   {
-    "id": "2780197",
-    "name": "Katoomba Station, Goldsmith Pl",
-    "lat": "-33.711904",
-    "lon": "150.312229",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2780200",
     "name": "Northcote Rd after Gladstone Rd",
     "lat": "-33.718781",
@@ -330357,33 +330224,6 @@
     "name": "Blaxland Rd opp Westbourne Ave",
     "lat": "-33.705972",
     "lon": "150.376196",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2790137",
-    "name": "Rydal Station, Bathurst St",
-    "lat": "-33.483903",
-    "lon": "150.031965",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2790174",
-    "name": "Bathurst St opp Rydal Station",
-    "lat": "-33.483879",
-    "lon": "150.032103",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2790448",
-    "name": "Zig Zag Heritage Railway",
-    "lat": "-33.476646",
-    "lon": "150.222035",
     "productClass": [
       5
     ]
@@ -332488,15 +332328,6 @@
     ]
   },
   {
-    "id": "257940",
-    "name": "Marulan Station",
-    "lat": "-34.709518",
-    "lon": "150.006619",
-    "productClass": [
-      1
-    ]
-  },
-  {
     "id": "271051",
     "name": "Mathoura Coach Stop",
     "lat": "-35.81294053",
@@ -333319,8 +333150,8 @@
   {
     "id": "G42171",
     "name": "Surfers Paradise Coach Stop",
-    "lat": "-28.00262739",
-    "lon": "153.4265352",
+    "lat": "-27.9970199",
+    "lon": "153.4285219",
     "productClass": [
       7
     ]
@@ -336090,15 +335921,6 @@
     "name": "Richmond Station",
     "lat": "-33.5991116405",
     "lon": "150.753211003",
-    "productClass": [
-      1
-    ]
-  },
-  {
-    "id": "276510",
-    "name": "Riverstone Station",
-    "lat": "-33.6790433699",
-    "lon": "150.860267864",
     "productClass": [
       1
     ]
