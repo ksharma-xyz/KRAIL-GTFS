@@ -1,6 +1,6 @@
 {
   "transport_mode": "Buses",
-  "generated_at": "2026-11-26T22:07:17.108378788Z",
+  "generated_at": "2026-12-02T11:33:42.933014026Z",
   "routes": {
     "160": [
       {
@@ -98,7 +98,7 @@
             ]
           },
           {
-            "trip_id": "2631098",
+            "trip_id": "2801205",
             "headsign": "Newcastle to Cessnock",
             "stop_ids": [
               "230233",
@@ -1267,7 +1267,7 @@
         "route_name": "Cessnock to Millfield (Loop Service)",
         "trips": [
           {
-            "trip_id": "2688814",
+            "trip_id": "2688815",
             "headsign": "Cessnock to Millfield (Loop Service)",
             "stop_ids": [
               "232511",
@@ -2063,7 +2063,7 @@
         "route_name": "Mount View HS to Murrays Run Rd after Wollombi Rd via St Philips College",
         "trips": [
           {
-            "trip_id": "2688827",
+            "trip_id": "2801211",
             "headsign": "Mount View HS to Murrays Run Rd after Wollombi Rd via St Philips College",
             "stop_ids": [
               "2325235",
@@ -4584,7 +4584,7 @@
         "route_name": "Mount View HS to Lovedale Rd at Camp Rd via Bellbird",
         "trips": [
           {
-            "trip_id": "2688841",
+            "trip_id": "2801230",
             "headsign": "Mount View HS to Lovedale Rd at Camp Rd via Bellbird",
             "stop_ids": [
               "2325235",
@@ -13664,7 +13664,7 @@
         "route_name": "St Phillips Christian College to Medowie",
         "trips": [
           {
-            "trip_id": "2711466",
+            "trip_id": "2793981",
             "headsign": "St Phillips Christian College to Medowie",
             "stop_ids": [
               "229851",
@@ -19467,7 +19467,7 @@
         "route_name": "St Pauls PS to Bishops Bridge",
         "trips": [
           {
-            "trip_id": "2791144",
+            "trip_id": "2801145",
             "headsign": "St Pauls PS to Bishops Bridge",
             "stop_ids": [
               "2320247",
@@ -19476,6 +19476,8 @@
               "2320113",
               "2320114",
               "2320248",
+              "2320354",
+              "2320351",
               "232073",
               "232074",
               "232075",
@@ -20828,11 +20830,11 @@
     "2373": [
       {
         "route_id": "2448_2373",
-        "route_name": "Hunter Christian Mayfield to Dunmore & Morpeth",
+        "route_name": "St Philip's Christian College to Largs via Maitland",
         "trips": [
           {
             "trip_id": "2713138",
-            "headsign": "Hunter Christian Mayfield to Dunmore & Morpeth",
+            "headsign": "St Philip's Christian College to Largs via Maitland",
             "stop_ids": [
               "2298116",
               "229851",
@@ -30035,7 +30037,7 @@
         "route_name": "Singleton to Hunterview via Singleton Heights (Loop Service)",
         "trips": [
           {
-            "trip_id": "2769878",
+            "trip_id": "2793997",
             "headsign": "Singleton to Hunterview via Singleton Heights (Loop Service)",
             "stop_ids": [
               "233012",
@@ -30055,10 +30057,10 @@
               "233025",
               "2330234",
               "2330209",
+              "2330527",
               "2330211",
               "2330213",
               "2330189",
-              "2330190",
               "233057",
               "2330474",
               "2330187",
@@ -32206,6 +32208,7 @@
               "233046",
               "233041",
               "233043",
+              "2330245",
               "233047",
               "2330222"
             ]
@@ -32466,7 +32469,7 @@
         "route_name": "St Catherines College to Blaxland & Wakehurst",
         "trips": [
           {
-            "trip_id": "2770018",
+            "trip_id": "2793991",
             "headsign": "St Catherines College to Blaxland & Wakehurst",
             "stop_ids": [
               "233043",
@@ -32481,7 +32484,6 @@
               "2330216",
               "2330213",
               "2330189",
-              "2330190",
               "233057",
               "2330129",
               "233020",
@@ -32593,7 +32595,9 @@
             "stop_ids": [
               "2330125",
               "2330115",
+              "2330117",
               "233097",
+              "2330124",
               "233011",
               "233086",
               "233044",
@@ -32846,7 +32850,7 @@
         "route_name": "Hunter View to Singleton Heights PS",
         "trips": [
           {
-            "trip_id": "2769683",
+            "trip_id": "2793982",
             "headsign": "Hunter View to Singleton Heights PS",
             "stop_ids": [
               "2330186",
@@ -32855,7 +32859,6 @@
               "233078",
               "2330213",
               "2330189",
-              "2330190",
               "233057",
               "233043",
               "2330188",
@@ -33102,6 +33105,7 @@
             "headsign": "Mitchells Flat to Singleton PS",
             "stop_ids": [
               "2330151",
+              "2330245",
               "233047",
               "233084",
               "233014",
@@ -33199,6 +33203,7 @@
             "headsign": "Warkworth to Singleton PS",
             "stop_ids": [
               "2330237",
+              "2330120",
               "233062",
               "233094",
               "233044",
@@ -33265,7 +33270,7 @@
         "route_name": "Darlington Estate to St Catherines College",
         "trips": [
           {
-            "trip_id": "2770027",
+            "trip_id": "2793986",
             "headsign": "Darlington Estate to St Catherines College",
             "stop_ids": [
               "233049",
@@ -33288,7 +33293,6 @@
               "233078",
               "2330213",
               "2330189",
-              "2330190",
               "233057",
               "2330247",
               "233031",
@@ -33325,7 +33329,9 @@
               "233044",
               "233046",
               "2330122",
+              "2330124",
               "233097",
+              "2330117",
               "2330125",
               "2330115"
             ]
@@ -33630,6 +33636,7 @@
               "233012",
               "233062",
               "233094",
+              "2330120",
               "2330237"
             ]
           }
@@ -33925,6 +33932,7 @@
               "233043",
               "2330198",
               "2330122",
+              "2330120",
               "2330532",
               "2330503",
               "2330339",
@@ -33947,6 +33955,7 @@
               "2330500",
               "2330502",
               "2330533",
+              "2330120",
               "2330265",
               "2330312",
               "2330266",
@@ -34002,8 +34011,10 @@
               "2330268",
               "2330269",
               "2330122",
+              "2330124",
               "2330528",
               "233097",
+              "2330117",
               "2330125",
               "2330115",
               "2330529"
@@ -34014,10 +34025,12 @@
             "headsign": "Bulga to Singleton Schools",
             "stop_ids": [
               "2330528",
+              "2330117",
               "2330125",
               "2330115",
               "233097",
               "2330529",
+              "2330124",
               "2330265",
               "2330312",
               "2330266",
@@ -34181,6 +34194,7 @@
               "2330509",
               "2330151",
               "2330477",
+              "2330245",
               "2330183",
               "233084",
               "2330144",
@@ -34209,6 +34223,7 @@
               "2330144",
               "2330145",
               "2330185",
+              "2330245",
               "2330477",
               "2330510",
               "2330534",
@@ -34360,12 +34375,13 @@
         "route_name": "Lower Belford to Singleton Schools",
         "trips": [
           {
-            "trip_id": "2792339",
+            "trip_id": "2801176",
             "headsign": "Lower Belford to Singleton Schools",
             "stop_ids": [
               "233555",
               "233549",
               "233599",
+              "2335155",
               "233558",
               "233551",
               "233552",
@@ -34387,7 +34403,7 @@
             ]
           },
           {
-            "trip_id": "2792375",
+            "trip_id": "2801169",
             "headsign": "Singleton Schools to Lower Belford",
             "stop_ids": [
               "233045",
@@ -34403,6 +34419,7 @@
               "233038",
               "2330108",
               "2330173",
+              "2335155",
               "233558",
               "233551",
               "233552",
@@ -35322,7 +35339,7 @@
         "route_name": "Singleton Heights to St Catherine's College",
         "trips": [
           {
-            "trip_id": "2792377",
+            "trip_id": "2801139",
             "headsign": "Singleton Heights to St Catherine's College",
             "stop_ids": [
               "2330525",
@@ -35340,7 +35357,7 @@
             ]
           },
           {
-            "trip_id": "2792334",
+            "trip_id": "2801105",
             "headsign": "St Catherine's College to Singleton Heights",
             "stop_ids": [
               "233043",
@@ -35418,7 +35435,7 @@
         "route_name": "St Catherine's College to Singleton Heights",
         "trips": [
           {
-            "trip_id": "2792382",
+            "trip_id": "2801164",
             "headsign": "St Catherine's College to Singleton Heights",
             "stop_ids": [
               "233043",
@@ -35688,7 +35705,7 @@
         "route_name": "Dunolly to Singleton Schools",
         "trips": [
           {
-            "trip_id": "2792396",
+            "trip_id": "2801161",
             "headsign": "Dunolly to Singleton Schools",
             "stop_ids": [
               "233095",
@@ -35714,7 +35731,7 @@
             ]
           },
           {
-            "trip_id": "2792357",
+            "trip_id": "2801115",
             "headsign": "Singleton Schools to Singleton Heights",
             "stop_ids": [
               "233044",
@@ -70227,6 +70244,62 @@
             ]
           }
         ]
+      },
+      {
+        "route_id": "2507_2",
+        "route_name": "Glebe to Sydney Olympic Park via Hunters Hill",
+        "trips": [
+          {
+            "trip_id": "2591375",
+            "headsign": "Glebe to Sydney Olympic Park via Hunters Hill",
+            "stop_ids": [
+              "203775",
+              "203722",
+              "203738",
+              "203815",
+              "203921",
+              "203923",
+              "204718",
+              "204721",
+              "211025",
+              "211027",
+              "211079",
+              "211143",
+              "211145",
+              "2111101",
+              "211284",
+              "2112129",
+              "2112136",
+              "213813",
+              "212769"
+            ]
+          },
+          {
+            "trip_id": "2551172",
+            "headsign": "Sydney Olympic Park to Glebe via Hunters Hill",
+            "stop_ids": [
+              "212769",
+              "213845",
+              "2112137",
+              "2112128",
+              "211282",
+              "2111102",
+              "211114",
+              "211117",
+              "211161",
+              "211019",
+              "211021",
+              "204713",
+              "204716",
+              "203913",
+              "203916",
+              "203812",
+              "203713",
+              "203715",
+              "203775"
+            ]
+          }
+        ]
       }
     ],
     "S351": [
@@ -75496,7 +75569,7 @@
         "route_name": "Parramatta to City Hyde Park via West Ryde",
         "trips": [
           {
-            "trip_id": "2642791",
+            "trip_id": "2798168",
             "headsign": "City Hyde Park to Parramatta via West Ryde",
             "stop_ids": [
               "2000412",
@@ -75521,6 +75594,7 @@
               "211447",
               "2114135",
               "211511",
+              "211563",
               "211566",
               "211536",
               "211619",
@@ -75534,7 +75608,7 @@
             ]
           },
           {
-            "trip_id": "2642792",
+            "trip_id": "2798166",
             "headsign": "Parramatta to City Hyde Park via West Ryde",
             "stop_ids": [
               "2150121",
@@ -75547,6 +75621,7 @@
               "211532",
               "211533",
               "2115116",
+              "211564",
               "211459",
               "2114134",
               "211471",
@@ -76078,11 +76153,11 @@
       },
       {
         "route_id": "2606_57",
-        "route_name": "Umina Beach West to Woy Woy via Umina Beach & Woy Woy South",
+        "route_name": "Woy Woy via Umina Beach via Woy Woy South (Loop Service)",
         "trips": [
           {
             "trip_id": "2663982",
-            "headsign": "Umina Beach West to Woy Woy via Umina Beach & Woy Woy South",
+            "headsign": "Woy Woy via Umina Beach via Woy Woy South (Loop Service)",
             "stop_ids": [
               "225616",
               "225636",
@@ -104295,7 +104370,7 @@
             ]
           },
           {
-            "trip_id": "2743251",
+            "trip_id": "2796698",
             "headsign": "Hurstville to Drummoyne",
             "stop_ids": [
               "222021",
@@ -104462,7 +104537,7 @@
             ]
           },
           {
-            "trip_id": "2443746",
+            "trip_id": "2796696",
             "headsign": "Hurstville to Five Dock",
             "stop_ids": [
               "222021",
@@ -104629,7 +104704,7 @@
             ]
           },
           {
-            "trip_id": "2743455",
+            "trip_id": "2796977",
             "headsign": "Rockdale to Drummoyne",
             "stop_ids": [
               "221615",
@@ -131707,7 +131782,7 @@
         "route_name": "Plumpton Marketplace to Mt Druitt Station",
         "trips": [
           {
-            "trip_id": "2029957",
+            "trip_id": "2798007",
             "headsign": "Plumpton Marketplace to Mt Druitt Station",
             "stop_ids": [
               "276122",
@@ -136383,7 +136458,7 @@
         "route_name": "Riverstone to Windsor via McGraths Hill & Vineyard",
         "trips": [
           {
-            "trip_id": "2675764",
+            "trip_id": "2675770",
             "headsign": "Riverstone to Windsor via McGraths Hill & Vineyard",
             "stop_ids": [
               "2756123",
@@ -136416,12 +136491,12 @@
               "276597",
               "2765183",
               "276568",
-              "2765111",
               "2765481",
               "2765112",
               "276540",
               "276541",
               "276542",
+              "2765464",
               "276551"
             ]
           }
@@ -136864,10 +136939,9 @@
         "route_name": "Windsor to South Windsor (Loop Service)",
         "trips": [
           {
-            "trip_id": "2190336",
+            "trip_id": "2147878",
             "headsign": "Windsor to South Windsor (Loop Service)",
             "stop_ids": [
-              "2756125",
               "2756218",
               "2756425",
               "2756428",
@@ -137424,10 +137498,10 @@
         "route_name": "Blacktown to Blacktown Hospital (Loop Service)",
         "trips": [
           {
-            "trip_id": "2024167",
+            "trip_id": "2754762",
             "headsign": "Blacktown to Blacktown Hospital (Loop Service)",
             "stop_ids": [
-              "214811",
+              "2148311",
               "2148426",
               "2148371",
               "214814",
@@ -137440,7 +137514,7 @@
               "2148368",
               "2148369",
               "2148430",
-              "214811"
+              "2148451"
             ]
           }
         ]
@@ -137824,46 +137898,36 @@
             ]
           },
           {
-            "trip_id": "2024200",
+            "trip_id": "2782349",
             "headsign": "Doonside to Blacktown via Arndell Park & Walters Rd",
             "stop_ids": [
-              "214865",
-              "2148424",
-              "214867",
-              "214868",
-              "214869",
-              "214870",
-              "214871",
-              "214872",
-              "214873",
-              "214874",
-              "214875",
-              "214876",
-              "214891",
-              "214892",
-              "214893",
-              "2148177",
-              "2766113",
-              "2766114",
-              "2766115",
-              "2766116",
-              "2766117",
-              "2766118",
-              "276627",
-              "2766119",
+              "276772",
+              "276773",
+              "276727",
+              "276728",
+              "276729",
+              "276730",
+              "276716",
+              "276717",
+              "276718",
+              "276719",
+              "276720",
+              "276721",
+              "276762",
+              "2148196",
+              "2148504",
+              "2148561",
+              "2148562",
+              "2767137",
+              "2767119",
               "2148547",
               "2148548",
               "2148549",
               "2148550",
               "2148551",
-              "214891",
-              "214892",
-              "214893",
-              "2148181",
-              "2148182",
-              "2148183",
-              "2148184",
-              "2148185",
+              "2148391",
+              "2148393",
+              "2148390",
               "2148186",
               "2148187",
               "2148188",
@@ -137871,7 +137935,7 @@
               "2148190",
               "2148191",
               "2148430",
-              "214865"
+              "2148451"
             ]
           }
         ]
@@ -138077,113 +138141,30 @@
         ]
       }
     ],
-    "726": [
-      {
-        "route_id": "2501_726",
-        "route_name": "Blacktown to Doonside via Monash Rd (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2024324",
-            "headsign": "Blacktown to Doonside via Monash Rd (Loop Service)",
-            "stop_ids": [
-              "214865",
-              "2148424",
-              "2148212",
-              "2148543",
-              "2148515",
-              "2148213",
-              "2148214",
-              "2148215",
-              "2148216",
-              "276768",
-              "276769",
-              "276714",
-              "276715",
-              "276766",
-              "276767",
-              "276722",
-              "276723",
-              "276770",
-              "276771",
-              "276772",
-              "276773",
-              "276727",
-              "276728",
-              "276729",
-              "276730",
-              "276731",
-              "276732",
-              "276774",
-              "276775",
-              "2148217",
-              "2148218",
-              "2148219",
-              "2148220",
-              "2148109",
-              "2148110",
-              "2148430",
-              "214865"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "3000_726",
-        "route_name": "St Francis Xavier to Hunter Sports High",
-        "trips": [
-          {
-            "trip_id": "2655574",
-            "headsign": "St. Francis Xavier, Belmont to Hunter Sports High School",
-            "stop_ids": [
-              "2280264",
-              "228022",
-              "228023",
-              "2280244",
-              "2280246",
-              "228024",
-              "228025",
-              "228026",
-              "228027",
-              "2280122",
-              "2280230",
-              "2280231",
-              "2280232",
-              "2280233",
-              "2280234",
-              "2290383",
-              "2290385",
-              "2290279",
-              "2290280",
-              "230634",
-              "230635",
-              "230636",
-              "230624",
-              "229047",
-              "229048",
-              "229049"
-            ]
-          }
-        ]
-      }
-    ],
     "728": [
       {
         "route_id": "2501_728",
         "route_name": "Doonside to Blacktown via Bungarribee",
         "trips": [
           {
-            "trip_id": "2433413",
+            "trip_id": "2782089",
             "headsign": "Blacktown to Doonside via Bungarribee",
             "stop_ids": [
               "2148194",
               "2148425",
               "2148212",
               "2148543",
+              "2148374",
+              "214897",
+              "2148107",
+              "2148375",
               "2148515",
-              "2148558",
-              "2148559",
-              "2148560",
-              "2148201",
+              "2148213",
+              "2148214",
+              "2148215",
+              "2148216",
+              "2767149",
+              "276741",
               "2148202",
               "2148203",
               "2148204",
@@ -138197,66 +138178,17 @@
               "2767135",
               "2767138",
               "2767139",
-              "276737",
-              "2767140",
-              "2767141",
-              "276611",
-              "276612",
-              "2766145",
-              "276613",
-              "276614",
-              "276616",
-              "2766146",
-              "276615",
-              "2766162",
-              "2766163",
-              "2766164",
-              "2766165",
-              "2766166",
-              "2766167",
-              "2766168",
-              "2766103",
-              "2766169",
-              "2766170",
-              "2766171",
-              "276675",
-              "276643",
-              "277077",
-              "277078",
-              "277079"
+              "2767129",
+              "276771",
+              "276772"
             ]
           },
           {
-            "trip_id": "2024196",
+            "trip_id": "2782233",
             "headsign": "Doonside to Blacktown via Bungarribee",
             "stop_ids": [
-              "277079",
-              "277080",
-              "277081",
-              "276645",
-              "276646",
-              "276665",
-              "276666",
-              "276667",
-              "276668",
-              "276669",
-              "276670",
-              "276672",
-              "276673",
-              "276656",
-              "276657",
-              "276658",
-              "2766158",
-              "2766159",
-              "276632",
-              "276612",
-              "2766145",
-              "276613",
-              "276614",
-              "276633",
-              "2766160",
-              "2766161",
-              "276739",
+              "276772",
+              "2767125",
               "2767142",
               "2767143",
               "2767126",
@@ -138270,15 +138202,17 @@
               "2148563",
               "2148564",
               "2148565",
-              "2148566",
-              "2148567",
-              "2148568",
-              "2148569",
+              "276763",
+              "2767148",
+              "2148217",
+              "2148218",
+              "2148219",
               "2148220",
-              "2148109",
+              "2148189",
+              "2148496",
               "2148110",
               "2148430",
-              "2148194"
+              "2148451"
             ]
           }
         ]
@@ -139658,41 +139592,22 @@
         "route_name": "Kemps Creek to Rooty Hill via Eastern Creek",
         "trips": [
           {
-            "trip_id": "2498199",
+            "trip_id": "2754873",
             "headsign": "Kemps Creek to Rooty Hill via Eastern Creek",
             "stop_ids": [
-              "277079",
-              "277080",
-              "277081",
-              "276645",
-              "276646",
-              "276665",
-              "2766120",
-              "2766121",
-              "2766122",
-              "2766145",
-              "276613",
-              "276614",
-              "276616",
-              "276618",
-              "276619",
-              "276620",
-              "276622",
-              "216411",
-              "216412",
-              "2164142",
-              "216413",
-              "276623",
-              "276682",
-              "276683",
-              "276684",
-              "276677",
-              "2766111",
-              "276680",
+              "217837",
+              "217840",
+              "217839",
+              "217843",
+              "217526",
+              "217519",
+              "217516",
+              "217528",
+              "276693",
+              "2766151",
               "276685",
               "276686",
               "276687",
-              "2766123",
               "276621",
               "276624",
               "276625",
@@ -139702,17 +139617,7 @@
               "276632",
               "276612",
               "2766145",
-              "276613",
-              "276614",
-              "276663",
-              "276664",
-              "2766112",
-              "276675",
-              "276643",
-              "276644",
-              "277077",
-              "277078",
-              "277079"
+              "276692"
             ]
           },
           {
@@ -139741,28 +139646,6 @@
               "217842",
               "217841",
               "217836"
-            ]
-          }
-        ]
-      }
-    ],
-    "739V": [
-      {
-        "route_id": "2501_739V",
-        "route_name": "Mount Druitt to Mount Druitt South (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2027958",
-            "headsign": "Mount Druitt to Mount Druitt South (Loop Service)",
-            "stop_ids": [
-              "277079",
-              "2770204",
-              "2770205",
-              "2770260",
-              "2770261",
-              "2770513",
-              "2770202",
-              "277079"
             ]
           }
         ]
@@ -143410,7 +143293,7 @@
         "route_name": "Mount Druitt to Penrith via St Clair & Nepean Hospital",
         "trips": [
           {
-            "trip_id": "2547414",
+            "trip_id": "2789433",
             "headsign": "Mount Druitt to Penrith via St Clair & Nepean Hospital",
             "stop_ids": [
               "2770508",
@@ -143442,7 +143325,6 @@
               "275985",
               "275986",
               "2759182",
-              "2759161",
               "276030",
               "276031",
               "276032",
@@ -143459,6 +143341,7 @@
               "274724",
               "274719",
               "2747322",
+              "2747455",
               "274786",
               "274722",
               "274723",
@@ -143647,29 +143530,27 @@
         "route_name": "St Marys to Kemps Creek via Erskine Park",
         "trips": [
           {
-            "trip_id": "2547389",
+            "trip_id": "2754735",
             "headsign": "Kemps Creek to St Marys via Erskine Park",
             "stop_ids": [
-              "217818",
-              "217819",
-              "217820",
-              "2759196",
-              "2759208",
-              "2759204",
-              "2759160",
-              "2759195",
-              "275914",
+              "2760231",
+              "276049",
+              "276050",
+              "276026",
+              "276027",
+              "276028",
+              "276029",
+              "2759183",
               "2759159",
-              "2759182",
-              "2759161",
-              "276030",
-              "276031",
-              "276032",
-              "276033",
-              "276036",
-              "276038",
-              "276039",
-              "2760231"
+              "275911",
+              "2759194",
+              "2759162",
+              "2759206",
+              "2759205",
+              "2759207",
+              "217815",
+              "217816",
+              "217817"
             ]
           },
           {
@@ -143885,7 +143766,7 @@
         "route_name": "St Marys to Penrith via Glenmore Park",
         "trips": [
           {
-            "trip_id": "2633323",
+            "trip_id": "2789637",
             "headsign": "Penrith to St Marys via Glenmore Park",
             "stop_ids": [
               "275078",
@@ -144433,7 +144314,7 @@
             ]
           },
           {
-            "trip_id": "2605658",
+            "trip_id": "2789443",
             "headsign": "Werrington to Penrith via Jordan Springs",
             "stop_ids": [
               "2747210",
@@ -144459,7 +144340,6 @@
               "2747383",
               "2747384",
               "2747411",
-              "2747385",
               "2747386",
               "274997",
               "274911",
@@ -146026,100 +145906,6 @@
               "2281104",
               "2281105",
               "2281121"
-            ]
-          }
-        ]
-      }
-    ],
-    "S11": [
-      {
-        "route_id": "2501_S11",
-        "route_name": "St Marys to St Clair (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2734180",
-            "headsign": "St Marys to St Clair (Loop Service)",
-            "stop_ids": [
-              "2760232",
-              "2760174",
-              "2760241",
-              "2760107",
-              "2760108",
-              "2760293",
-              "276081",
-              "276082",
-              "276083",
-              "276086",
-              "276087",
-              "2760115",
-              "2760116",
-              "2760119",
-              "2760120",
-              "2760121",
-              "2760124",
-              "2760125",
-              "2760169",
-              "2760170",
-              "2760171",
-              "2760172",
-              "2760173",
-              "2759119",
-              "2759120",
-              "2759101",
-              "2759117",
-              "2759118",
-              "2760134",
-              "2760135",
-              "2760136",
-              "2760137",
-              "2760314",
-              "2760101",
-              "2760102",
-              "2760103",
-              "2760104",
-              "2760110",
-              "2760111",
-              "2760112",
-              "2760113",
-              "2760114",
-              "2760294",
-              "276089",
-              "276090",
-              "276091",
-              "276092",
-              "276093",
-              "276094",
-              "276039",
-              "2760232"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "2510_S11",
-        "route_name": "Lilli Pilli Point Rd at Immarna Ave, Lilli Pilli to Woolooware HS",
-        "trips": [
-          {
-            "trip_id": "1955857",
-            "headsign": "Lilli Pilli Point Rd at Immarna Ave, Lilli Pilli to Woolooware HS",
-            "stop_ids": [
-              "2229184",
-              "2229185",
-              "2229122",
-              "2229123",
-              "2229124",
-              "2229125",
-              "2229227",
-              "2229157",
-              "2229229",
-              "2229158",
-              "2229230",
-              "222994",
-              "222995",
-              "222996",
-              "2229232",
-              "2229108",
-              "223079"
             ]
           }
         ]
@@ -213944,7 +213730,7 @@
         "route_name": "Blacktown to Epping via Baulkham Hills",
         "trips": [
           {
-            "trip_id": "2730647",
+            "trip_id": "2794240",
             "headsign": "Blacktown to Epping via Baulkham Hills",
             "stop_ids": [
               "2148307",
@@ -224606,7 +224392,7 @@
         "route_name": "Sydney Olympic Park to Chatswood via Rhodes & North Ryde",
         "trips": [
           {
-            "trip_id": "2537463",
+            "trip_id": "2738261",
             "headsign": "Chatswood to Sydney Olympic Park via North Ryde & Rhodes",
             "stop_ids": [
               "206761",
@@ -224652,8 +224438,8 @@
               "213865",
               "213878",
               "213896",
-              "2138105",
-              "2138107",
+              "213864",
+              "2138100",
               "2127110",
               "212752",
               "212793",
@@ -224664,7 +224450,7 @@
             ]
           },
           {
-            "trip_id": "2681901",
+            "trip_id": "2737465",
             "headsign": "Sydney Olympic Park to Chatswood via Rhodes & North Ryde",
             "stop_ids": [
               "212712",
@@ -224674,8 +224460,8 @@
               "212746",
               "212797",
               "2127109",
-              "2138108",
-              "2138106",
+              "213899",
+              "213863",
               "213897",
               "213876",
               "213866",
@@ -249479,6 +249265,30 @@
         ]
       }
     ],
+    "001": [
+      {
+        "route_id": "2509_001",
+        "route_name": "Moore Park Interchange to Central Chalmers Street",
+        "trips": [
+          {
+            "trip_id": "2800027",
+            "headsign": "Central Chalmers Street to Moore Park Interchange",
+            "stop_ids": [
+              "201019",
+              "202156"
+            ]
+          },
+          {
+            "trip_id": "2800209",
+            "headsign": "Moore Park Interchange to Central Chalmers Street",
+            "stop_ids": [
+              "2021108",
+              "201039"
+            ]
+          }
+        ]
+      }
+    ],
     "301": [
       {
         "route_id": "2509_301",
@@ -251260,7 +251070,7 @@
         "route_name": "Coogee to City Circular Quay via Randwick",
         "trips": [
           {
-            "trip_id": "2759065",
+            "trip_id": "2799931",
             "headsign": "City Circular Quay to Coogee via Randwick",
             "stop_ids": [
               "2000147",
@@ -251273,9 +251083,10 @@
               "201050",
               "201013",
               "201014",
-              "202143",
-              "202145",
-              "202146",
+              "202123",
+              "202128",
+              "202129",
+              "203337",
               "203111",
               "203112",
               "203113",
@@ -251889,25 +251700,27 @@
         "route_name": "Watsons Bay to Bondi Junction via Bondi Beach",
         "trips": [
           {
-            "trip_id": "2531161",
+            "trip_id": "2800828",
             "headsign": "Bondi Junction to Watsons Bay via Bondi Beach",
             "stop_ids": [
               "202249",
-              "202251",
-              "202252",
-              "202253",
-              "202611",
-              "202612",
-              "202613",
-              "202614",
-              "202615",
-              "202616",
-              "202619",
-              "202620",
-              "202621",
-              "202622",
-              "202623",
-              "202625",
+              "202237",
+              "202532",
+              "202312",
+              "202313",
+              "202664",
+              "202665",
+              "202694",
+              "202667",
+              "202668",
+              "202669",
+              "202670",
+              "202671",
+              "202672",
+              "202674",
+              "202675",
+              "202632",
+              "202633",
               "202626",
               "202628",
               "202629",
@@ -251939,7 +251752,7 @@
             ]
           },
           {
-            "trip_id": "2531181",
+            "trip_id": "2799933",
             "headsign": "Watsons Bay to Bondi Junction via Bondi Beach",
             "stop_ids": [
               "203070",
@@ -251968,20 +251781,22 @@
               "202632",
               "202633",
               "202634",
-              "202635",
-              "202637",
-              "202638",
-              "202653",
-              "202654",
-              "202656",
-              "202659",
-              "202660",
-              "202661",
-              "202662",
-              "202663",
-              "202254",
-              "202255",
-              "202256",
+              "202628",
+              "202629",
+              "202676",
+              "202677",
+              "202679",
+              "202680",
+              "202687",
+              "202688",
+              "202692",
+              "202693",
+              "202666",
+              "202695",
+              "202696",
+              "202697",
+              "202214",
+              "202262",
               "202257",
               "202266"
             ]
@@ -259095,7 +258910,7 @@
         "route_name": "Endeavour Sports HS to Woolooware HS",
         "trips": [
           {
-            "trip_id": "1882341",
+            "trip_id": "2799030",
             "headsign": "Endeavour Sports HS to Woolooware HS",
             "stop_ids": [
               "2229192",
@@ -260082,7 +259897,7 @@
             ]
           },
           {
-            "trip_id": "2745310",
+            "trip_id": "2799155",
             "headsign": "Padstow to One Tree Point",
             "stop_ids": [
               "2212121",
@@ -260109,7 +259924,6 @@
               "221159",
               "221161",
               "221163",
-              "221132",
               "221164",
               "2211130",
               "221165",
@@ -263513,7 +263327,7 @@
         "route_name": "Miranda to Dolans Bay via Port Hacking (Loop Service)",
         "trips": [
           {
-            "trip_id": "2453184",
+            "trip_id": "2799130",
             "headsign": "Miranda to Dolans Bay via Port Hacking (Loop Service)",
             "stop_ids": [
               "2228111",
@@ -265289,6 +265103,37 @@
               "2233129",
               "2233130",
               "2233131"
+            ]
+          }
+        ]
+      }
+    ],
+    "S11": [
+      {
+        "route_id": "2510_S11",
+        "route_name": "Lilli Pilli Point Rd at Immarna Ave, Lilli Pilli to Woolooware HS",
+        "trips": [
+          {
+            "trip_id": "1955857",
+            "headsign": "Lilli Pilli Point Rd at Immarna Ave, Lilli Pilli to Woolooware HS",
+            "stop_ids": [
+              "2229184",
+              "2229185",
+              "2229122",
+              "2229123",
+              "2229124",
+              "2229125",
+              "2229227",
+              "2229157",
+              "2229229",
+              "2229158",
+              "2229230",
+              "222994",
+              "222995",
+              "222996",
+              "2229232",
+              "2229108",
+              "223079"
             ]
           }
         ]
@@ -283953,11 +283798,11 @@
     "50": [
       {
         "route_id": "2606_50",
-        "route_name": "Woy Woy to Umina via Ocean Beach Rd (Loop Service)",
+        "route_name": "Woy Woy to Umina Beach via Ocean Beach Rd (Loop Service)",
         "trips": [
           {
             "trip_id": "2185849",
-            "headsign": "Woy Woy to Umina via Ocean Beach Rd (Loop Service)",
+            "headsign": "Woy Woy to Umina Beach via Ocean Beach Rd (Loop Service)",
             "stop_ids": [
               "225613",
               "225636",
@@ -284029,11 +283874,76 @@
     "50/3": [
       {
         "route_id": "2606_50/3",
-        "route_name": "Woy Woy to Umina & Booker Bay (Loop Service)",
+        "route_name": "Woy Woy to Umina Beach and Booker Bay (Loop Service)",
         "trips": [
           {
+            "trip_id": "2186655",
+            "headsign": "Unknown",
+            "stop_ids": [
+              "225613",
+              "225636",
+              "225637",
+              "2256112",
+              "2256113",
+              "2256114",
+              "2256115",
+              "2256116",
+              "225695",
+              "2256117",
+              "2256118",
+              "2256120",
+              "225773",
+              "225774",
+              "225776",
+              "225777",
+              "225778",
+              "225762",
+              "225795",
+              "225796",
+              "2257263",
+              "225797",
+              "225798",
+              "225799",
+              "2257100",
+              "2257101",
+              "2257102",
+              "2257103",
+              "2257104",
+              "2257105",
+              "2257106",
+              "2257107",
+              "2257108",
+              "225736",
+              "225737",
+              "2257109",
+              "2257110",
+              "2257111",
+              "2257112",
+              "2257152",
+              "2257153",
+              "2257154",
+              "2257155",
+              "2257156",
+              "2257157",
+              "2257340",
+              "2257119",
+              "2257120",
+              "2257121",
+              "2257122",
+              "2257317",
+              "2257133",
+              "2257134",
+              "2257319",
+              "2257140",
+              "2257142",
+              "2257143",
+              "2257144",
+              "2257145"
+            ]
+          },
+          {
             "trip_id": "2186095",
-            "headsign": "Woy Woy to Umina & Booker Bay (Loop Service)",
+            "headsign": "Woy Woy to Umina Beach and Booker Bay (Loop Service)",
             "stop_ids": [
               "225613",
               "225636",
@@ -284121,11 +284031,11 @@
     "5364": [
       {
         "route_id": "2606_5364",
-        "route_name": "Woy Woy to Kincumber via Ettalong & Empire Bay",
+        "route_name": "Woy Woy to Kincumber via Ettalong Beach",
         "trips": [
           {
             "trip_id": "2664137",
-            "headsign": "Woy Woy to Kincumber via Ettalong & Empire Bay",
+            "headsign": "Woy Woy to Kincumber via Ettalong Beach",
             "stop_ids": [
               "225614",
               "2256198",
@@ -284224,11 +284134,11 @@
     "54": [
       {
         "route_id": "2606_54",
-        "route_name": "Woy Woy to Pearl Beach & Patonga via Umina Beach (Loop Service)",
+        "route_name": "Woy Woy to Patonga and Pearl Beach via Umina Beach (Loop Service)",
         "trips": [
           {
             "trip_id": "2611626",
-            "headsign": "Woy Woy to Pearl Beach & Patonga via Umina Beach (Loop Service)",
+            "headsign": "Woy Woy to Patonga and Pearl Beach via Umina Beach (Loop Service)",
             "stop_ids": [
               "225616",
               "225636",
@@ -284398,11 +284308,11 @@
     "55": [
       {
         "route_id": "2606_55",
-        "route_name": "Ettalong Beach to Gosford via Woy Woy and Umina Beach",
+        "route_name": "Ettalong Beach to Gosford via Umina Beach & Woy Woy",
         "trips": [
           {
             "trip_id": "2663988",
-            "headsign": "Ettalong Beach to Gosford via Woy Woy and Umina Beach",
+            "headsign": "Ettalong Beach to Gosford via Umina Beach & Woy Woy",
             "stop_ids": [
               "2257145",
               "2257146",
@@ -284468,7 +284378,7 @@
           },
           {
             "trip_id": "2565516",
-            "headsign": "Gosford to Ettalong Beach via Umina Beach & Woy Woy",
+            "headsign": "Gosford to Ettalong Beach via Woy Woy & Umina Beach",
             "stop_ids": [
               "225041",
               "225011",
@@ -284534,11 +284444,11 @@
     "58": [
       {
         "route_id": "2606_58",
-        "route_name": "Woy Woy to Woy Woy Bay & Phegans Bay (Loop Service)",
+        "route_name": "Woy Woy to Woy Woy Bay (Loop Service)",
         "trips": [
           {
             "trip_id": "2185989",
-            "headsign": "Woy Woy to Woy Woy Bay & Phegans Bay (Loop Service)",
+            "headsign": "Woy Woy to Woy Woy Bay (Loop Service)",
             "stop_ids": [
               "225616",
               "225636",
@@ -285768,11 +285678,11 @@
     "70": [
       {
         "route_id": "2606_70",
-        "route_name": "Ettalong Beach to Gosford via Pt Clare, Tascott & Woy Woy",
+        "route_name": "Ettalong Beach to Gosford via Woy Woy",
         "trips": [
           {
             "trip_id": "2664017",
-            "headsign": "Ettalong Beach to Gosford via Pt Clare, Tascott & Woy Woy",
+            "headsign": "Ettalong Beach to Gosford via Woy Woy",
             "stop_ids": [
               "2257145",
               "2257146",
@@ -285839,7 +285749,7 @@
           },
           {
             "trip_id": "2664182",
-            "headsign": "Gosford to Ettalong Beach via Woy Woy, Pt Clare & Tascott",
+            "headsign": "Gosford to Ettalong Beach via Woy Woy",
             "stop_ids": [
               "225041",
               "225011",
@@ -300752,6 +300662,46 @@
         ]
       }
     ],
+    "726": [
+      {
+        "route_id": "3000_726",
+        "route_name": "St Francis Xavier to Hunter Sports High",
+        "trips": [
+          {
+            "trip_id": "2655574",
+            "headsign": "St. Francis Xavier, Belmont to Hunter Sports High School",
+            "stop_ids": [
+              "2280264",
+              "228022",
+              "228023",
+              "2280244",
+              "2280246",
+              "228024",
+              "228025",
+              "228026",
+              "228027",
+              "2280122",
+              "2280230",
+              "2280231",
+              "2280232",
+              "2280233",
+              "2280234",
+              "2290383",
+              "2290385",
+              "2290279",
+              "2290280",
+              "230634",
+              "230635",
+              "230636",
+              "230624",
+              "229047",
+              "229048",
+              "229049"
+            ]
+          }
+        ]
+      }
+    ],
     "727": [
       {
         "route_id": "3000_727",
@@ -303827,60 +303777,6 @@
         ]
       }
     ],
-    "10BM": [
-      {
-        "route_id": "700003_10BM",
-        "route_name": "Bathurst, then all stations to Lithgow and return",
-        "trips": [
-          {
-            "trip_id": "2786995",
-            "headsign": "Bathurst, then all stations to Lithgow",
-            "stop_ids": [
-              "279539",
-              "27872",
-              "2790137",
-              "279018"
-            ]
-          },
-          {
-            "trip_id": "2786999",
-            "headsign": "Lithgow, then all stations to Bathurst",
-            "stop_ids": [
-              "279018",
-              "2790174",
-              "27872",
-              "279539"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "700005_10BM",
-        "route_name": "Bathurst, then all stations to Lithgow and return",
-        "trips": [
-          {
-            "trip_id": "2797554",
-            "headsign": "Bathurst, then all stations to Lithgow",
-            "stop_ids": [
-              "279018",
-              "2790174",
-              "27872",
-              "279539"
-            ]
-          },
-          {
-            "trip_id": "2797552",
-            "headsign": "Lithgow, then all stations to Bathurst",
-            "stop_ids": [
-              "279539",
-              "27872",
-              "2790137",
-              "279018"
-            ]
-          }
-        ]
-      }
-    ],
     "10F3": [
       {
         "route_id": "700003_10F3",
@@ -303893,27 +303789,6 @@
               "204625",
               "204634",
               "204625"
-            ]
-          }
-        ]
-      }
-    ],
-    "17BM": [
-      {
-        "route_id": "700003_17BM",
-        "route_name": "Bathurst, Lithgow, Mount Victoria, Katoomba, Springwood, Penrith, then Blacktown and return",
-        "trips": [
-          {
-            "trip_id": "2787447",
-            "headsign": "Blacktown, Penrith, Springwood, Katoomba, Mount Victoria, Lithgow, then Bathurst",
-            "stop_ids": [
-              "279539",
-              "279018",
-              "278631",
-              "2780197",
-              "277748",
-              "275078",
-              "2148451"
             ]
           }
         ]
@@ -303974,11 +303849,11 @@
     "2CN": [
       {
         "route_id": "700003_2CN",
-        "route_name": "Hornsby to Woy Woy",
+        "route_name": "Woy Woy, Koolewong, Tascott, Pt Clare, Berowra, all stations to Hornsby and return",
         "trips": [
           {
             "trip_id": "2791521",
-            "headsign": "Hornsby Station to Woy Woy Station",
+            "headsign": "Hornsby, all stations to Berowra, Pt Clare, Tascott, Koolewong, Woy Woy",
             "stop_ids": [
               "2077277",
               "207733",
@@ -303993,7 +303868,7 @@
           },
           {
             "trip_id": "2780970",
-            "headsign": "Woy Woy Station to Hornsby Station",
+            "headsign": "Woy Woy, Koolewong, Tascott, Pt Clare, Berowra, all stations to Hornsby",
             "stop_ids": [
               "225616",
               "225621",
@@ -304004,88 +303879,6 @@
               "207911",
               "207778",
               "207759"
-            ]
-          }
-        ]
-      }
-    ],
-    "32BM": [
-      {
-        "route_id": "700003_32BM",
-        "route_name": "Lithgow, then all stations to Mount Victoria and return",
-        "trips": [
-          {
-            "trip_id": "2786981",
-            "headsign": "Lithgow, then all stations to Mount Victoria",
-            "stop_ids": [
-              "278631",
-              "2790448",
-              "279018"
-            ]
-          },
-          {
-            "trip_id": "2786964",
-            "headsign": "Mount Victoria, then all stations to Lithgow",
-            "stop_ids": [
-              "279018",
-              "2790448",
-              "278631"
-            ]
-          }
-        ]
-      }
-    ],
-    "33BM": [
-      {
-        "route_id": "700003_33BM",
-        "route_name": "Mount Victoria, then all stations to Katoomba and return",
-        "trips": [
-          {
-            "trip_id": "2787071",
-            "headsign": "Katoomba, then all stations to Mount Victoria",
-            "stop_ids": [
-              "278631",
-              "278550",
-              "2780230",
-              "2780197"
-            ]
-          },
-          {
-            "trip_id": "2791497",
-            "headsign": "Mount Victoria, then all stations to Katoomba",
-            "stop_ids": [
-              "2780197",
-              "278057",
-              "278549",
-              "278631"
-            ]
-          }
-        ]
-      }
-    ],
-    "35BM": [
-      {
-        "route_id": "700003_35BM",
-        "route_name": "Bathurst, Lithgow, Mt Victoria, then Katoomba and return",
-        "trips": [
-          {
-            "trip_id": "2787026",
-            "headsign": "Bathurst, Lithgow, Mt Victoria, then Katoomba",
-            "stop_ids": [
-              "279539",
-              "279018",
-              "278631",
-              "2780197"
-            ]
-          },
-          {
-            "trip_id": "2787053",
-            "headsign": "Katoomba, Mt Victoria, Lithgow, then Bathurst",
-            "stop_ids": [
-              "2780197",
-              "278631",
-              "279018",
-              "279539"
             ]
           }
         ]
@@ -304121,38 +303914,14 @@
         ]
       }
     ],
-    "45BM": [
-      {
-        "route_id": "700003_45BM",
-        "route_name": "Katoomba, express to Blacktown and return",
-        "trips": [
-          {
-            "trip_id": "2787423",
-            "headsign": "Blacktown, express to Katoomba",
-            "stop_ids": [
-              "2148376",
-              "2780197"
-            ]
-          },
-          {
-            "trip_id": "2787425",
-            "headsign": "Katoomba, express to Blacktown",
-            "stop_ids": [
-              "2780197",
-              "2148451"
-            ]
-          }
-        ]
-      }
-    ],
     "4CN": [
       {
         "route_id": "700003_4CN",
-        "route_name": "Gosford to Woy Woy",
+        "route_name": "Gosford, then all stations to Woy Woy and return",
         "trips": [
           {
             "trip_id": "2780979",
-            "headsign": "Gosford Station to Woy Woy Station",
+            "headsign": "Gosford, then all stations to Woy Woy",
             "stop_ids": [
               "225045",
               "225031",
@@ -304163,7 +303932,7 @@
           },
           {
             "trip_id": "2791549",
-            "headsign": "Woy Woy Station to Gosford Station",
+            "headsign": "Woy Woy, then all stations to Gosford",
             "stop_ids": [
               "225616",
               "225621",
@@ -304195,85 +303964,37 @@
         ]
       }
     ],
-    "53BM": [
+    "5SH": [
       {
-        "route_id": "700003_53BM",
-        "route_name": "Lithgow, then all stations to Katoomba, Leura, Wentowrth Falls, Hazelbrook, Springwood, Blaxland, Blacktown and return",
+        "route_id": "700003_5SH",
+        "route_name": "Goulburn, then all stations to Moss Vale and return",
         "trips": [
           {
-            "trip_id": "2787434",
-            "headsign": "Blacktown, Blaxland, Springwood,  Hazelbrook, Wentworth Falls, Leura, Katoomba, then all stations to Lithgow",
+            "trip_id": "2783256",
+            "headsign": "Goulburn, then all stations to Moss Vale",
             "stop_ids": [
-              "2148376",
-              "277472",
-              "2777177",
-              "277943",
-              "278252",
-              "278035",
-              "2780197",
-              "278057",
-              "278549",
-              "278631",
-              "2790448",
-              "279018"
+              "258042",
+              "257963",
+              "257927",
+              "257911",
+              "257921",
+              "257811",
+              "257931",
+              "257735"
             ]
           },
           {
-            "trip_id": "2787511",
-            "headsign": "Lithgow, then all stations to Katoomba, Leura, Wentowrth Falls, Hazelbrook, Springwood, Blaxland, Blacktown",
+            "trip_id": "2783255",
+            "headsign": "Moss Vale, then all stations to Goulburn",
             "stop_ids": [
-              "279018",
-              "2790448",
-              "278631",
-              "278550",
-              "2780230",
-              "2780197",
-              "278032",
-              "278247",
-              "277923",
-              "277748",
-              "277454",
-              "2148451"
-            ]
-          }
-        ]
-      }
-    ],
-    "56BM": [
-      {
-        "route_id": "700003_56BM",
-        "route_name": "Mt Victoria, all stations to Katoomba, Leura, Wentowrth Falls, Hazelbrook, Springwood, Blaxland, Blacktown and return",
-        "trips": [
-          {
-            "trip_id": "2787422",
-            "headsign": "Blacktown, Blaxland, Springwood, Hazelbrook, Wentworth Falls, Leura, Katoomba, then all stations to Mt Victoria",
-            "stop_ids": [
-              "2148376",
-              "277472",
-              "2777177",
-              "277943",
-              "278252",
-              "278035",
-              "2780197",
-              "278057",
-              "278549",
-              "278631"
-            ]
-          },
-          {
-            "trip_id": "2787426",
-            "headsign": "Mt Victoria, all stations to Katoomba, Leura, Wentowrth Falls, Hazelbrook, Springwood, Blaxland, Blacktown",
-            "stop_ids": [
-              "278631",
-              "278550",
-              "2780230",
-              "2780197",
-              "278032",
-              "278247",
-              "277923",
-              "277748",
-              "277454",
-              "2148451"
+              "257735",
+              "257932",
+              "257812",
+              "257922",
+              "257964",
+              "257927",
+              "257963",
+              "258042"
             ]
           }
         ]
@@ -304312,11 +304033,27 @@
     "62SC": [
       {
         "route_id": "700003_62SC",
-        "route_name": "Wollongong, then all stations to Kiama and return",
+        "route_name": "Kiama, then all stations to Wollongong and return",
         "trips": [
           {
+            "trip_id": "2791754",
+            "headsign": "Kiama, then all stations to Wollongong (ex Bombo)",
+            "stop_ids": [
+              "253332",
+              "2533193",
+              "2529223",
+              "2529135",
+              "252712",
+              "253021",
+              "2526152",
+              "252622",
+              "2500283",
+              "2500288"
+            ]
+          },
+          {
             "trip_id": "2791763",
-            "headsign": "Kiama, then all stations to Wollongong",
+            "headsign": "Wollongong, then all stations to Kiama",
             "stop_ids": [
               "2500288",
               "2500282",
@@ -304329,22 +304066,6 @@
               "2533193",
               "253321",
               "253331"
-            ]
-          },
-          {
-            "trip_id": "2791754",
-            "headsign": "Wollongong, then all stations to Kiama",
-            "stop_ids": [
-              "253332",
-              "2533193",
-              "2529223",
-              "2529135",
-              "252712",
-              "253021",
-              "2526152",
-              "252622",
-              "2500283",
-              "2500288"
             ]
           }
         ]
@@ -304396,27 +304117,47 @@
         ]
       }
     ],
-    "6ABM": [
+    "6SH": [
       {
-        "route_id": "700003_6ABM",
-        "route_name": "Bathurst, Lithgow, then Mt Victoria and return",
+        "route_id": "700003_6SH",
+        "route_name": "Moss Vale, then all stations to Campbelltown and return",
         "trips": [
           {
-            "trip_id": "2786339",
-            "headsign": "Bathurst, Lithgow then Mt Victoria",
+            "trip_id": "2781024",
+            "headsign": "Campbelltown, then all stations to Moss Vale",
             "stop_ids": [
-              "279539",
-              "279018",
-              "278631"
+              "256050",
+              "2560576",
+              "256313",
+              "256830",
+              "2569133",
+              "257144",
+              "257363",
+              "257448",
+              "257597",
+              "257511",
+              "257611",
+              "2576313",
+              "257735"
             ]
           },
           {
-            "trip_id": "2788159",
-            "headsign": "Mt Victoria, Lithgow then Bathurst",
+            "trip_id": "2721995",
+            "headsign": "Moss Vale, then all stations to Campbelltown",
             "stop_ids": [
-              "278631",
-              "279018",
-              "279539"
+              "257735",
+              "2576313",
+              "257611",
+              "257511",
+              "257597",
+              "257447",
+              "257343",
+              "257144",
+              "2569139",
+              "256830",
+              "256314",
+              "2560570",
+              "2560683"
             ]
           }
         ]
@@ -304474,45 +304215,13 @@
         ]
       }
     ],
-    "7BM": [
-      {
-        "route_id": "700003_7BM",
-        "route_name": "Lithgow, then all stations to Katoomba and return (Bypass Bell)",
-        "trips": [
-          {
-            "trip_id": "2791500",
-            "headsign": "Katoomba, then all stations to Lithgow (Bypass Bell)",
-            "stop_ids": [
-              "2780197",
-              "278057",
-              "278549",
-              "278631",
-              "2790448",
-              "279018"
-            ]
-          },
-          {
-            "trip_id": "2787036",
-            "headsign": "Lithgow, then all stations to Katoomba (Bypass Bell)",
-            "stop_ids": [
-              "279018",
-              "2790448",
-              "278631",
-              "278550",
-              "2780230",
-              "2780197"
-            ]
-          }
-        ]
-      }
-    ],
     "7HU": [
       {
         "route_id": "700003_7HU",
         "route_name": "Warabrook Station to University Shuttle",
         "trips": [
           {
-            "trip_id": "2734928",
+            "trip_id": "2702747",
             "headsign": "University Shuttle to Warabrook Station",
             "stop_ids": [
               "230814",
@@ -304520,7 +304229,7 @@
             ]
           },
           {
-            "trip_id": "2734931",
+            "trip_id": "2702744",
             "headsign": "Warabrook Station to University Shuttle",
             "stop_ids": [
               "230830",
@@ -304530,157 +304239,71 @@
         ]
       }
     ],
-    "2BM": [
+    "9SH": [
       {
-        "route_id": "700005_2BM",
-        "route_name": "Bathurst, then express to Lithgow and return",
+        "route_id": "700003_9SH",
+        "route_name": "Moss Vale, Bowral, Mittagong, Picton, then Campbelltown and return",
         "trips": [
           {
-            "trip_id": "2797556",
-            "headsign": "Bathurst, then express to Lithgow",
+            "trip_id": "2781025",
+            "headsign": "Campbelltown, Picton, Mittagong, Bowral, then Moss Vale",
             "stop_ids": [
-              "279018",
-              "279539"
+              "256050",
+              "257144",
+              "257511",
+              "257611",
+              "257735"
             ]
           },
           {
-            "trip_id": "2797553",
-            "headsign": "Lithgow, then express to Bathurst",
+            "trip_id": "2781023",
+            "headsign": "Moss Vale, Bowral, Mittagong, Picton, then Campbelltown",
             "stop_ids": [
-              "279539",
-              "279018"
+              "257735",
+              "257611",
+              "257511",
+              "257144",
+              "2560683"
             ]
           }
         ]
       }
     ],
-    "71T1": [
+    "10T1": [
       {
-        "route_id": "700011_71T1",
-        "route_name": "Penrith, then Blacktown and return",
+        "route_id": "700011_10T1",
+        "route_name": "Penrith, then all stations to Blacktown, Parramatta, Granville and return",
         "trips": [
           {
-            "trip_id": "2791798",
-            "headsign": "Blacktown, then Penrith",
+            "trip_id": "2801528",
+            "headsign": "Granville, Parramatta, Blacktown, then all stations to Penrith",
             "stop_ids": [
+              "214289",
+              "2150114",
               "2148147",
+              "2767130",
+              "276613",
+              "2770380",
+              "2760178",
+              "2747210",
+              "2747352",
               "275081"
             ]
           },
           {
-            "trip_id": "2791796",
-            "headsign": "Penrith, then Blacktown",
+            "trip_id": "2801529",
+            "headsign": "Penrith, then all stations to Blacktown, Parramatta, Granville",
             "stop_ids": [
               "275078",
-              "2148451"
-            ]
-          }
-        ]
-      }
-    ],
-    "16T2": [
-      {
-        "route_id": "700015_16T2",
-        "route_name": "Glenfield, then Casula, Liverpool and return",
-        "trips": [
-          {
-            "trip_id": "2797446",
-            "headsign": "Glenfield, then Casula, Liverpool",
-            "stop_ids": [
-              "216711",
-              "2170363",
-              "2170805"
-            ]
-          },
-          {
-            "trip_id": "2797437",
-            "headsign": "Liverpool, then Casula, Glenfield",
-            "stop_ids": [
-              "2170588",
-              "2170560",
-              "216712"
-            ]
-          }
-        ]
-      }
-    ],
-    "1M": [
-      {
-        "route_id": "700015_1M",
-        "route_name": "Bankstown, all stations to Sydenham and return",
-        "trips": [
-          {
-            "trip_id": "2792276",
-            "headsign": "Bankstown, all stations to Sydenham",
-            "stop_ids": [
-              "220080",
-              "2196295",
-              "2195110",
-              "2195118",
-              "219226",
-              "219414",
-              "219321",
-              "219312",
-              "2204118",
-              "2204102",
-              "220450"
-            ]
-          },
-          {
-            "trip_id": "2797454",
-            "headsign": "Sydenham, all stations to Bankstown",
-            "stop_ids": [
-              "220439",
-              "2204101",
-              "220488",
-              "219311",
-              "2193105",
-              "219461",
-              "219227",
-              "219527",
-              "2195109",
-              "2196242",
-              "220080"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7071_1M",
-        "route_name": "Bankstown, all stations to Sydenham and return",
-        "trips": [
-          {
-            "trip_id": "2792899",
-            "headsign": "Bankstown, all stations to Sydenham",
-            "stop_ids": [
-              "220080",
-              "2196295",
-              "2195110",
-              "2195118",
-              "219226",
-              "219414",
-              "219321",
-              "219312",
-              "2204118",
-              "2204102",
-              "220450"
-            ]
-          },
-          {
-            "trip_id": "2792895",
-            "headsign": "Sydenham, all stations to Bankstown",
-            "stop_ids": [
-              "220439",
-              "2204101",
-              "220488",
-              "219311",
-              "2193105",
-              "219461",
-              "219227",
-              "219527",
-              "2195109",
-              "2196242",
-              "220018"
+              "2747352",
+              "2747210",
+              "2760178",
+              "2770380",
+              "276613",
+              "2767130",
+              "2148147",
+              "2150114",
+              "2142287"
             ]
           }
         ]
@@ -304722,81 +304345,6 @@
         ]
       }
     ],
-    "3M": [
-      {
-        "route_id": "700015_3M",
-        "route_name": "Campsie to Sydenham (Limited Stops)",
-        "trips": [
-          {
-            "trip_id": "2790721",
-            "headsign": "Sydenham to Campsie (Limited Stops)",
-            "stop_ids": [
-              "220421",
-              "2193105",
-              "219413"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7071_3M",
-        "route_name": "Campsie to Sydenham (Limited Stops)",
-        "trips": [
-          {
-            "trip_id": "2792898",
-            "headsign": "Campsie to Sydenham (Limited Stops)",
-            "stop_ids": [
-              "219416",
-              "219321",
-              "220450"
-            ]
-          },
-          {
-            "trip_id": "2792901",
-            "headsign": "Sydenham to Campsie (Limited Stops)",
-            "stop_ids": [
-              "220421",
-              "2193105",
-              "219413"
-            ]
-          }
-        ]
-      }
-    ],
-    "65T8": [
-      {
-        "route_id": "700015_65T8",
-        "route_name": "International Airport, then Central (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2688380",
-            "headsign": "International Airport, then Central (Loop Service)",
-            "stop_ids": [
-              "200054",
-              "202083",
-              "201016"
-            ]
-          }
-        ]
-      }
-    ],
-    "66T8": [
-      {
-        "route_id": "700015_66T8",
-        "route_name": "Domestic Airport, then Central (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2688388",
-            "headsign": "Domestic Airport, then Central (Loop Service)",
-            "stop_ids": [
-              "200054",
-              "202076",
-              "201016"
-            ]
-          }
-        ]
-      }
-    ],
     "85T9": [
       {
         "route_id": "700015_85T9",
@@ -304811,32 +304359,6 @@
               "212213",
               "2114167",
               "211424"
-            ]
-          }
-        ]
-      }
-    ],
-    "62T8": [
-      {
-        "route_id": "7016_62T8",
-        "route_name": "Mascot, then Green Square, Central and return",
-        "trips": [
-          {
-            "trip_id": "2666101",
-            "headsign": "Central, then Green Square, Mascot",
-            "stop_ids": [
-              "202084",
-              "201511",
-              "201016"
-            ]
-          },
-          {
-            "trip_id": "2666104",
-            "headsign": "Mascot, then Green Square, Central",
-            "stop_ids": [
-              "200054",
-              "201715",
-              "202085"
             ]
           }
         ]
@@ -305032,57 +304554,47 @@
         ]
       }
     ],
-    "5BM": [
+    "14SC": [
       {
-        "route_id": "7028_5BM",
-        "route_name": "Katoomba, then all stations to Penrith, Blacktown and return",
+        "route_id": "7030_14SC",
+        "route_name": "Dapto, then all stations to Thirroul and return",
         "trips": [
           {
-            "trip_id": "2786839",
-            "headsign": "Blacktown, Penrith, then all stations to Katoomba",
+            "trip_id": "2688060",
+            "headsign": "Dapto, then all stations to Thirroul",
             "stop_ids": [
-              "2148376",
-              "275078",
-              "2750261",
-              "277342",
-              "277350",
-              "277472",
-              "277478",
-              "2777179",
-              "2777177",
-              "277615",
-              "277884",
-              "277864",
-              "277943",
-              "278318",
-              "278413",
-              "278252",
-              "278035",
-              "2780197"
+              "251593",
+              "251661",
+              "251759",
+              "251867",
+              "2518111",
+              "2518126",
+              "2519103",
+              "250039",
+              "2500288",
+              "2500282",
+              "252614",
+              "253012",
+              "253021"
             ]
           },
           {
-            "trip_id": "2786840",
-            "headsign": "Katoomba, then all stations to Penrith, Blacktown",
+            "trip_id": "2688061",
+            "headsign": "Thirroul, then all stations to Dapto",
             "stop_ids": [
-              "2780197",
-              "278032",
-              "278247",
-              "278412",
-              "278312",
-              "277923",
-              "277863",
-              "277883",
-              "277621",
-              "277748",
-              "2777123",
-              "277414",
-              "277454",
-              "277350",
-              "277366",
-              "2750261",
-              "275078",
-              "2148451"
+              "253021",
+              "2526152",
+              "252622",
+              "2500283",
+              "2500288",
+              "250018",
+              "2519103",
+              "2518126",
+              "2518111",
+              "2518149",
+              "251738",
+              "251658",
+              "251593"
             ]
           }
         ]
@@ -305120,60 +304632,68 @@
         ]
       }
     ],
-    "48T1": [
+    "40T9": [
       {
-        "route_id": "7051_48T1",
-        "route_name": "Wynyard, Milsons Point, North Sydney, then Victoria Cross (lLoop Service)",
+        "route_id": "7051_40T9",
+        "route_name": "Hornsby, then all stations to Eastwood, West Ryde, Strathfield and return",
         "trips": [
           {
-            "trip_id": "2794015",
-            "headsign": "Wynyard, Milsons Point, North Sydney, then Victoria Cross (lLoop Service)",
+            "trip_id": "2798114",
+            "headsign": "Hornsby, then all stations to Eastwood, West Ryde, Strathfield",
             "stop_ids": [
-              "206123",
-              "206084",
-              "206085",
-              "206014",
-              "206123"
+              "207759",
+              "207652",
+              "212052",
+              "212050",
+              "211918",
+              "211980",
+              "212111",
+              "212213",
+              "211424",
+              "213511"
+            ]
+          },
+          {
+            "trip_id": "2484162",
+            "headsign": "Strathfield, West Ryde, Eastwood, then all stations to Hornsby",
+            "stop_ids": [
+              "2135215",
+              "211424",
+              "212211",
+              "212112",
+              "211979",
+              "211978",
+              "2120117",
+              "212051",
+              "2076119",
+              "2077277"
             ]
           }
         ]
       }
     ],
-    "97T1": [
+    "66T1": [
       {
-        "route_id": "7051_97T1",
-        "route_name": "Chatswood, all stations to Milsons Pt via Crows Nest and Victoria Cross Stns",
+        "route_id": "7051_66T1",
+        "route_name": "Toongabbie, then all stations to Granville (Loop Service)",
         "trips": [
           {
-            "trip_id": "2731438",
-            "headsign": "Chatswood, all stations to Milsons Pt via Crows Nest and Victoria Cross Stns",
+            "trip_id": "2527843",
+            "headsign": "Toongabbie, then all stations to Granville (Loop Service)",
             "stop_ids": [
-              "2067135",
-              "206444",
-              "2065131",
-              "206515",
-              "2065150",
-              "206095",
-              "206052",
-              "206024",
-              "206123",
-              "200036"
-            ]
-          },
-          {
-            "trip_id": "2701220",
-            "headsign": "Milsons Pt, all station to Chatswood via Victoria Cross and Crows Nest Stns",
-            "stop_ids": [
-              "2000230",
-              "206121",
-              "206023",
-              "206045",
-              "206094",
-              "206511",
-              "206530",
-              "2065147",
-              "206412",
-              "2067137"
+              "214676",
+              "2145556",
+              "2145183",
+              "2145557",
+              "2150114",
+              "2150395",
+              "214288",
+              "2150393",
+              "2150119",
+              "214511",
+              "2145183",
+              "2145555",
+              "214675"
             ]
           }
         ]
@@ -305231,72 +304751,63 @@
         ]
       }
     ],
-    "44T2": [
+    "80L2": [
       {
-        "route_id": "7054_44T2",
-        "route_name": "Strathfield, then all stations to Stanmore, Central and return",
+        "route_id": "7056_80L2",
+        "route_name": "Randwick to Central",
         "trips": [
           {
-            "trip_id": "2676509",
-            "headsign": "Central, Stanmore, then all stations to Strathfield",
+            "trip_id": "1813861",
+            "headsign": "Central to Randwick",
             "stop_ids": [
-              "200039",
-              "204811",
-              "204912",
-              "204927",
-              "213040",
-              "2131110",
-              "213275",
-              "213466",
-              "213511"
+              "201016",
+              "202128",
+              "2031189",
+              "203112",
+              "2031158"
             ]
           },
           {
-            "trip_id": "2676507",
-            "headsign": "Strathfield, then all stations to Stanmore, Central",
+            "trip_id": "1813655",
+            "headsign": "Randwick to Central",
             "stop_ids": [
-              "2135215",
-              "213464",
-              "213268",
-              "213111",
-              "213039",
-              "204918",
-              "204911",
-              "204816",
+              "203135",
+              "203142",
+              "202112",
               "201016"
             ]
           }
         ]
       }
     ],
-    "60T8": [
+    "80L3": [
       {
-        "route_id": "7054_60T8",
-        "route_name": "Sydenham, then Wolli Creek, Int Airport, Domestic Airport, Mascot, Green Square, Central and return",
+        "route_id": "7056_80L3",
+        "route_name": "Kingsford to Central",
         "trips": [
           {
-            "trip_id": "2486194",
-            "headsign": "Central, then Green Square, Mascot, Domestic Airport,  Int Airport, Wolli Creek, Sydenham",
+            "trip_id": "1979432",
+            "headsign": "Central to Kingsford",
             "stop_ids": [
-              "200054",
-              "201715",
-              "202085",
-              "202076",
-              "202083",
-              "220564",
-              "204421"
+              "201016",
+              "202128",
+              "203319",
+              "203320",
+              "203311",
+              "203274",
+              "203245"
             ]
           },
           {
-            "trip_id": "2486193",
-            "headsign": "Sydenham, then Wolli Creek, Int Airport, Domestic Airport, Mascot, Green Square, Central",
+            "trip_id": "1965342",
+            "headsign": "Kingsford to Central",
             "stop_ids": [
-              "204439",
-              "220561",
-              "202083",
-              "202076",
-              "202084",
-              "201511",
+              "203245",
+              "203215",
+              "203351",
+              "203314",
+              "203316",
+              "202112",
               "201016"
             ]
           }
@@ -305330,50 +304841,6 @@
               "212211",
               "212112",
               "2077277"
-            ]
-          }
-        ]
-      }
-    ],
-    "47T2": [
-      {
-        "route_id": "7057_47T2",
-        "route_name": "Strathfield, then all stations to Central and return",
-        "trips": [
-          {
-            "trip_id": "2748424",
-            "headsign": "Central, then all stations to Strathfield",
-            "stop_ids": [
-              "200039",
-              "201646",
-              "204320",
-              "204211",
-              "204811",
-              "204912",
-              "204927",
-              "213040",
-              "2131110",
-              "213275",
-              "213466",
-              "213511"
-            ]
-          },
-          {
-            "trip_id": "2748425",
-            "headsign": "Strathfield, then all stations to Central",
-            "stop_ids": [
-              "2135215",
-              "213464",
-              "213268",
-              "213111",
-              "213039",
-              "204918",
-              "204911",
-              "204816",
-              "204243",
-              "204313",
-              "201646",
-              "201016"
             ]
           }
         ]
@@ -305499,92 +304966,6 @@
         ]
       }
     ],
-    "98T1": [
-      {
-        "route_id": "7057_98T1",
-        "route_name": "Hornsby, then all stations to Chatswood, Wynyard and return",
-        "trips": [
-          {
-            "trip_id": "2794052",
-            "headsign": "Hornsby, then all stations to Chatswood, Wynyard",
-            "stop_ids": [
-              "207760",
-              "2077159",
-              "207611",
-              "207418",
-              "207468",
-              "207311",
-              "207214",
-              "207182",
-              "207056",
-              "206992",
-              "206761",
-              "200036"
-            ]
-          },
-          {
-            "trip_id": "2732600",
-            "headsign": "Wynyard, Chatswood, then all stations to Hornsby",
-            "stop_ids": [
-              "2000230",
-              "2067137",
-              "206982",
-              "207048",
-              "207183",
-              "207212",
-              "207323",
-              "207468",
-              "207416",
-              "207621",
-              "207712",
-              "2077277"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7060_98T1",
-        "route_name": "Hornsby, then all stations to Chatswood, Wynyard and return",
-        "trips": [
-          {
-            "trip_id": "2780141",
-            "headsign": "Hornsby, then all stations to Chatswood, Wynyard",
-            "stop_ids": [
-              "207760",
-              "2077159",
-              "207611",
-              "207418",
-              "207468",
-              "207311",
-              "207214",
-              "207182",
-              "207056",
-              "206992",
-              "206761",
-              "200036"
-            ]
-          },
-          {
-            "trip_id": "2721580",
-            "headsign": "Wynyard, Chatswood, then all stations to Hornsby",
-            "stop_ids": [
-              "2000230",
-              "2067137",
-              "206982",
-              "207048",
-              "207183",
-              "207212",
-              "207323",
-              "207468",
-              "207416",
-              "207621",
-              "207712",
-              "2077277"
-            ]
-          }
-        ]
-      }
-    ],
     "9T3": [
       {
         "route_id": "7063_9T3",
@@ -305701,21 +305082,81 @@
         ]
       }
     ],
-    "2M": [
+    "33T4": [
       {
-        "route_id": "7066_2M",
-        "route_name": "Unknown Long Name",
+        "route_id": "7066_33T4",
+        "route_name": "Cronulla, then all stations to Sutherland and return",
         "trips": [
           {
-            "trip_id": "2790351",
-            "headsign": "Unknown",
+            "trip_id": "2099824",
+            "headsign": "Cronulla, then all stations to Sutherland",
             "stop_ids": [
-              "2204125",
-              "219227",
-              "219527",
-              "2195109",
-              "2196242",
-              "220018"
+              "2232202",
+              "223293",
+              "222792",
+              "222833",
+              "2229197",
+              "2230191",
+              "223021"
+            ]
+          },
+          {
+            "trip_id": "2099890",
+            "headsign": "Sutherland, then all stations to Cronulla",
+            "stop_ids": [
+              "223022",
+              "2230192",
+              "2229196",
+              "222815",
+              "2227104",
+              "2232122",
+              "2232204"
+            ]
+          }
+        ]
+      }
+    ],
+    "34T1": [
+      {
+        "route_id": "7066_34T1",
+        "route_name": "St Marys, then all stations to Granville and return",
+        "trips": [
+          {
+            "trip_id": "2681590",
+            "headsign": "Granville, then all stations to St Marys",
+            "stop_ids": [
+              "214288",
+              "2150393",
+              "2150119",
+              "214511",
+              "2145183",
+              "2145555",
+              "214675",
+              "214732",
+              "2148309",
+              "276772",
+              "276613",
+              "2770380",
+              "2760178"
+            ]
+          },
+          {
+            "trip_id": "2798993",
+            "headsign": "St Marys, then all stations to Granville",
+            "stop_ids": [
+              "2760178",
+              "2770380",
+              "276613",
+              "2767130",
+              "2148376",
+              "214732",
+              "214676",
+              "2145556",
+              "2145183",
+              "2145557",
+              "2150114",
+              "2150395",
+              "2142287"
             ]
           }
         ]
@@ -305742,36 +305183,6 @@
               "204439",
               "2205115",
               "220521"
-            ]
-          }
-        ]
-      }
-    ],
-    "94T1": [
-      {
-        "route_id": "7066_94T1",
-        "route_name": "Gordon, then all stations to Chatswood and return",
-        "trips": [
-          {
-            "trip_id": "2444757",
-            "headsign": "Chatswood, then all stations to Gordon",
-            "stop_ids": [
-              "2067137",
-              "206982",
-              "207048",
-              "207183",
-              "207212"
-            ]
-          },
-          {
-            "trip_id": "2725005",
-            "headsign": "Gordon, then all stations to Chatswood",
-            "stop_ids": [
-              "207214",
-              "207182",
-              "207056",
-              "206992",
-              "2067135"
             ]
           }
         ]
@@ -305823,56 +305234,138 @@
         ]
       }
     ],
-    "9T2": [
+    "1M": [
       {
-        "route_id": "7073_9T2",
-        "route_name": "Leppington, then all stations to Glenfield and return (Loop Service)",
+        "route_id": "7071_1M",
+        "route_name": "Bankstown, all stations to Sydenham and return",
         "trips": [
           {
-            "trip_id": "2701048",
-            "headsign": "Leppington, then all stations to Glenfield and return (Loop Service)",
+            "trip_id": "2799772",
+            "headsign": "Bankstown, all stations to Sydenham",
             "stop_ids": [
-              "216711",
-              "217422",
-              "217938",
-              "217421",
-              "216711"
+              "220080",
+              "2196295",
+              "2195110",
+              "2195118",
+              "219226",
+              "219414",
+              "219321",
+              "219312",
+              "2204118",
+              "2204102",
+              "220450"
+            ]
+          },
+          {
+            "trip_id": "2799773",
+            "headsign": "Sydenham, all stations to Bankstown",
+            "stop_ids": [
+              "220439",
+              "2204101",
+              "220488",
+              "219311",
+              "2193105",
+              "219461",
+              "219227",
+              "219527",
+              "2195109",
+              "2196242",
+              "220018"
             ]
           }
         ]
       }
     ],
-    "72T1": [
+    "35T1": [
       {
-        "route_id": "7077_72T1",
-        "route_name": "Penrith, then all stations to Blacktown and return",
+        "route_id": "7077_35T1",
+        "route_name": "Richmond, then all stations to Blacktown, Parramatta, Granville and return",
         "trips": [
           {
-            "trip_id": "2654736",
-            "headsign": "Blacktown, then all stations to Penrith",
+            "trip_id": "2799294",
+            "headsign": "Granville, Parramatta, Blacktown, then all stations to Richmond",
             "stop_ids": [
-              "2148147",
-              "276772",
-              "276613",
-              "2770380",
-              "2760178",
-              "2747210",
-              "2747351",
-              "275081"
+              "214289",
+              "2150119",
+              "2148307",
+              "2148453",
+              "2763162",
+              "2762106",
+              "2765253",
+              "2765275",
+              "2756418",
+              "2756124",
+              "2756417",
+              "2753654",
+              "2753122"
             ]
           },
           {
-            "trip_id": "2654731",
-            "headsign": "Penrith, then all stations to Blacktown",
+            "trip_id": "2799296",
+            "headsign": "Richmond, then all stations to Blacktown, Parramatta, Granville",
             "stop_ids": [
-              "275078",
-              "2747352",
-              "2747210",
-              "2760178",
-              "2770380",
-              "276613",
-              "2767130",
-              "2148451"
+              "2753122",
+              "2753123",
+              "2756417",
+              "2756124",
+              "2756419",
+              "2765276",
+              "2765253",
+              "2762106",
+              "2763166",
+              "2148516",
+              "2148147",
+              "2150114",
+              "2142287"
+            ]
+          }
+        ]
+      }
+    ],
+    "80T2": [
+      {
+        "route_id": "7077_80T2",
+        "route_name": "Liverpool, then all stations to Fairfield and return",
+        "trips": [
+          {
+            "trip_id": "2603444",
+            "headsign": "Fairfield, then all stations to Liverpool",
+            "stop_ids": [
+              "216529",
+              "216643",
+              "216671",
+              "2170803",
+              "2170588"
+            ]
+          },
+          {
+            "trip_id": "2603441",
+            "headsign": "Liverpool, then all stations to Fairfield",
+            "stop_ids": [
+              "2170805",
+              "2170802",
+              "2166255",
+              "2166242",
+              "216529"
+            ]
+          }
+        ]
+      }
+    ],
+    "9T2": [
+      {
+        "route_id": "7077_9T2",
+        "route_name": "Leppington, Edmondson Park then Glenfield and return (loop service)",
+        "trips": [
+          {
+            "trip_id": "2695196",
+            "headsign": "Leppington, then all stations to Glenfield and return (Loop Service)",
+            "stop_ids": [
+              "216711",
+              "217422",
+              "217938",
+              "217422",
+              "216711"
             ]
           }
         ]
