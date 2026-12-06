@@ -304,6 +304,16 @@
     "isParent": false
   },
   {
+    "id": "200036",
+    "name": "Wynyard Station, York St, Stand N",
+    "lat": "-33.865377",
+    "lon": "151.205704",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "200048",
     "name": "Wynyard Station, York St, Stand P",
     "lat": "-33.864755",
@@ -10848,6 +10858,15 @@
     "name": "Heffron Rd after Bunnerong Rd",
     "lat": "-33.94011",
     "lon": "151.227707",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "203551",
+    "name": "Banks Ave at Westfield Dr",
+    "lat": "-33.943383",
+    "lon": "151.222793",
     "productClass": [
       5
     ]
@@ -22754,6 +22773,24 @@
     ]
   },
   {
+    "id": "207182",
+    "name": "Killara Station, Culworth Ave",
+    "lat": "-33.765872",
+    "lon": "151.16175",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "207183",
+    "name": "Culworth Ave opp Killara Station",
+    "lat": "-33.765815",
+    "lon": "151.161492",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "207185",
     "name": "Werona Ave after Locksley St",
     "lat": "-33.76584",
@@ -34014,6 +34051,15 @@
     ]
   },
   {
+    "id": "209562",
+    "name": "Gilbert St at Belgrave St",
+    "lat": "-33.798331",
+    "lon": "151.284413",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "209563",
     "name": "Stella Maris College, Collingwood St, Stand A",
     "lat": "-33.786885",
@@ -41743,6 +41789,33 @@
     ]
   },
   {
+    "id": "211256",
+    "name": "Bridge Rd at Dorothy St",
+    "lat": "-33.793488",
+    "lon": "151.109072",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211257",
+    "name": "Bridge Rd before Ellen St",
+    "lat": "-33.79218",
+    "lon": "151.107326",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211258",
+    "name": "Bridge Rd at Patricia St",
+    "lat": "-33.793511",
+    "lon": "151.109362",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "211259",
     "name": "Goulding Rd opp Macleay St",
     "lat": "-33.802679",
@@ -42662,6 +42735,33 @@
     "name": "Bridge Rd at Smalls Rd",
     "lat": "-33.79637",
     "lon": "151.112979",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211390",
+    "name": "Bridge Rd opp Brendon St",
+    "lat": "-33.794485",
+    "lon": "151.110408",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211391",
+    "name": "Bridge Rd after Brendon St",
+    "lat": "-33.794526",
+    "lon": "151.110731",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "211392",
+    "name": "Bridge Rd at Flinders Rd",
+    "lat": "-33.795706",
+    "lon": "151.112334",
     "productClass": [
       5
     ]
@@ -45957,33 +46057,6 @@
     "name": "Beecroft Rd after Hannah St",
     "lat": "-33.748775",
     "lon": "151.064158",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "211978",
-    "name": "Wongala Cres opp Beecroft Station",
-    "lat": "-33.749663",
-    "lon": "151.065817",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "211979",
-    "name": "The Crescent opp Cheltenham Station",
-    "lat": "-33.755805",
-    "lon": "151.078007",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "211980",
-    "name": "Cheltenham Station, The Crescent",
-    "lat": "-33.75588",
-    "lon": "151.078429",
     "productClass": [
       5
     ]
@@ -49400,6 +49473,15 @@
     ]
   },
   {
+    "id": "212739",
+    "name": "Olympic Bvd opp Herb Elliot Ave",
+    "lat": "-33.849167",
+    "lon": "151.067551",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "212744",
     "name": "Newington Public School, Newington Bvd",
     "lat": "-33.840818",
@@ -49483,6 +49565,16 @@
     "isParent": false
   },
   {
+    "id": "212771",
+    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 4",
+    "lat": "-33.849504",
+    "lon": "151.067815",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "212772",
     "name": "Sydney Olympic Park, Plaza Terminal, Stand 5A",
     "lat": "-33.84294",
@@ -49507,6 +49599,26 @@
     "name": "Sydney Olympic Park, Plaza Terminal, Stand 8",
     "lat": "-33.843377",
     "lon": "151.062989",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "212775",
+    "name": "Sydney Olympic Park, Plaza Terminal, Stand 7",
+    "lat": "-33.843312",
+    "lon": "151.063306",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "212777",
+    "name": "Sydney Olympic Park, Plaza Terminal, Stand 6",
+    "lat": "-33.842492",
+    "lon": "151.062294",
     "productClass": [
       5
     ],
@@ -51207,6 +51319,15 @@
     "name": "Presbyterian Ladies College, Young St",
     "lat": "-33.881905",
     "lon": "151.114772",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "213275",
+    "name": "Paisley Rd after The Strand",
+    "lat": "-33.882846",
+    "lon": "151.114337",
     "productClass": [
       5
     ]
@@ -53627,15 +53748,6 @@
     "name": "Queen St after Yaralla St",
     "lat": "-33.852724",
     "lon": "151.087192",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "213858",
-    "name": "Rhodes Station, Blaxland Rd",
-    "lat": "-33.830698",
-    "lon": "151.087315",
     "productClass": [
       5
     ]
@@ -72606,6 +72718,24 @@
     ]
   },
   {
+    "id": "217529",
+    "name": "Wallgrove Rd at Momentum Industrial Estate",
+    "lat": "-33.820831",
+    "lon": "150.851752",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "217530",
+    "name": "Wallgrove Rd opp Momentum Industrial Estate",
+    "lat": "-33.821877",
+    "lon": "150.852404",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "217611",
     "name": "Cowpasture Rd before Prairie Vale Rd",
     "lat": "-33.866118",
@@ -74492,7 +74622,7 @@
   },
   {
     "id": "217956",
-    "name": "Tenth before Fourth",
+    "name": "Tenth Ave before Fourth Ave",
     "lat": "-33.932498",
     "lon": "150.80737",
     "productClass": [
@@ -74555,7 +74685,7 @@
   },
   {
     "id": "217965",
-    "name": "Tenth after Fourth",
+    "name": "Tenth Ave after Fourth Ave",
     "lat": "-33.932424",
     "lon": "150.807478",
     "productClass": [
@@ -74603,15 +74733,6 @@
     "name": "Bringelly Rd at Cowpasture Rd",
     "lat": "-33.951924",
     "lon": "150.821295",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "217975",
-    "name": "Eastwood Rd before Anthony Rd",
-    "lat": "-33.964362",
-    "lon": "150.782931",
     "productClass": [
       5
     ]
@@ -75390,69 +75511,6 @@
     "name": "Baltimore St opp Michael Ave",
     "lat": "-33.908974",
     "lon": "151.090168",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219138",
-    "name": "Baltimore St after Indiana Pl",
-    "lat": "-33.906062",
-    "lon": "151.088473",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219140",
-    "name": "Clarence St opp Rudd Park",
-    "lat": "-33.904023",
-    "lon": "151.089934",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219142",
-    "name": "Clarence St at First Ave",
-    "lat": "-33.902938",
-    "lon": "151.092694",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219144",
-    "name": "Rudd Park, First Ave",
-    "lat": "-33.904487",
-    "lon": "151.093353",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219145",
-    "name": "First Ave at Clarence St",
-    "lat": "-33.90325",
-    "lon": "151.092933",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219147",
-    "name": "Rudd Park, Clarence St",
-    "lat": "-33.904215",
-    "lon": "151.089798",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219149",
-    "name": "Baltimore St opp Indiana Pl",
-    "lat": "-33.90603",
-    "lon": "151.088624",
     "productClass": [
       5
     ]
@@ -77051,24 +77109,6 @@
     ]
   },
   {
-    "id": "219473",
-    "name": "First Ave opp Rudd Park",
-    "lat": "-33.904637",
-    "lon": "151.093534",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219474",
-    "name": "First Ave at Seventh Ave",
-    "lat": "-33.905968",
-    "lon": "151.093979",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "219476",
     "name": "Seventh Ave after Third Ave",
     "lat": "-33.905271",
@@ -77219,15 +77259,6 @@
     "name": "Colin St at Lakemba St",
     "lat": "-33.919125",
     "lon": "151.07227",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219526",
-    "name": "The Boulevarde after King Georges Rd",
-    "lat": "-33.9226",
-    "lon": "151.06903",
     "productClass": [
       5
     ]
@@ -114360,26 +114391,6 @@
     ]
   },
   {
-    "id": "229638",
-    "name": "Hamilton Station, Beaumont St, Stand A",
-    "lat": "-32.91808",
-    "lon": "151.748382",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2303136",
-    "name": "Hamilton Station, Beaumont St, Stand C",
-    "lat": "-32.918923",
-    "lon": "151.748003",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
     "id": "229711",
     "name": "Maitland Rd at Elizabeth St",
     "lat": "-32.907018",
@@ -116275,16 +116286,6 @@
     "name": "Newcastle Interchange, Stand B",
     "lat": "-32.924056",
     "lon": "151.758471",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "230246",
-    "name": "Newcastle Interchange, Stand C",
-    "lat": "-32.92428",
-    "lon": "151.758161",
     "productClass": [
       5
     ],
@@ -118527,15 +118528,6 @@
     "name": "Sandgate Rd opp Shortland Public School",
     "lat": "-32.881585",
     "lon": "151.696172",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "230760",
-    "name": "Astra St before Sandgate Rd",
-    "lat": "-32.874016",
-    "lon": "151.702",
     "productClass": [
       5
     ]
@@ -123565,15 +123557,6 @@
     ]
   },
   {
-    "id": "232215",
-    "name": "New England Hwy opp Quarter Sessions Rd",
-    "lat": "-32.812805",
-    "lon": "151.656503",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "232216",
     "name": "John Renshaw Dr opp Kinta Dr",
     "lat": "-32.812326",
@@ -123758,15 +123741,6 @@
     "name": "Beverley Cl at Western Ave",
     "lat": "-32.80997",
     "lon": "151.658001",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "232241",
-    "name": "Thornton Station, Karuah St",
-    "lat": "-32.783333",
-    "lon": "151.640192",
     "productClass": [
       5
     ]
@@ -126616,15 +126590,6 @@
     ]
   },
   {
-    "id": "232671",
-    "name": "Wollombi Rd opp Ravenfield Lane",
-    "lat": "-32.74242",
-    "lon": "151.477222",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "232672",
     "name": "Old Maitland Rd opp James Lane",
     "lat": "-32.75473",
@@ -127633,15 +127598,6 @@
     ]
   },
   {
-    "id": "233059",
-    "name": "Civic Ave before Combo Lane",
-    "lat": "-32.557975",
-    "lon": "151.177682",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "233060",
     "name": "Racecourse Lane at Kanoona Lane",
     "lat": "-32.603261",
@@ -128017,15 +127973,6 @@
     "name": "High St at Nelson St",
     "lat": "-32.682158",
     "lon": "151.392834",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "233444",
-    "name": "Talleyrand Cct before Reginald St",
-    "lat": "-32.669817",
-    "lon": "151.396545",
     "productClass": [
       5
     ]
@@ -128616,15 +128563,6 @@
     ]
   },
   {
-    "id": "233584",
-    "name": "469 Stanhope Rd",
-    "lat": "-32.605362",
-    "lon": "151.383574",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "233585",
     "name": "725 Lambs Valley Rd",
     "lat": "-32.552684",
@@ -128737,62 +128675,6 @@
     "name": "Gresford Rd opp Dungog Rd",
     "lat": "-32.566669",
     "lon": "151.595082",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "242012",
-    "name": "Dungog Station, Coach Stop",
-    "lat": "-32.402645",
-    "lon": "151.759121",
-    "productClass": [
-      7
-    ]
-  },
-  {
-    "id": "242020",
-    "name": "Wallarobba Station",
-    "lat": "-32.496118",
-    "lon": "151.695624",
-    "productClass": [
-      5,
-      1
-    ]
-  },
-  {
-    "id": "242016",
-    "name": "Wallarobba Station",
-    "lat": "-32.496191",
-    "lon": "151.69561",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "242018",
-    "name": "Hilldale Station, Hilldale Rd",
-    "lat": "-32.50357",
-    "lon": "151.650426",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "242054",
-    "name": "Wirragulla Station, Dungog Rd",
-    "lat": "-32.462955",
-    "lon": "151.742394",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "242055",
-    "name": "Martins Creek Station, Grace Ave",
-    "lat": "-32.557389",
-    "lon": "151.617944",
     "productClass": [
       5
     ]
@@ -139639,7 +139521,7 @@
   },
   {
     "id": "255621",
-    "name": "The Northern Rd at Mersey Rd",
+    "name": "The Northern Rd after Mersey Rd",
     "lat": "-33.918756",
     "lon": "150.713889",
     "productClass": [
@@ -139648,7 +139530,7 @@
   },
   {
     "id": "255623",
-    "name": "Dywer Rd opp Findley Rd",
+    "name": "Dwyer Rd opp Findley Rd",
     "lat": "-33.92992",
     "lon": "150.697809",
     "productClass": [
@@ -139756,7 +139638,7 @@
   },
   {
     "id": "255640",
-    "name": "Kelvin Park Dr at Kelvin Park Dr",
+    "name": "Kelvin Park Dr opp Kelvin Park Dr",
     "lat": "-33.936352",
     "lon": "150.740059",
     "productClass": [
@@ -140360,8 +140242,8 @@
   {
     "id": "255796",
     "name": "Springfield Rd after Lukes Ln",
-    "lat": "-33.999615",
-    "lon": "150.76067",
+    "lat": "-33.999839",
+    "lon": "150.760855",
     "productClass": [
       5
     ]
@@ -140369,8 +140251,8 @@
   {
     "id": "255797",
     "name": "Springfield Rd before Curtis Ln",
-    "lat": "-33.997646",
-    "lon": "150.75888",
+    "lat": "-33.997659",
+    "lon": "150.758874",
     "productClass": [
       5
     ]
@@ -140378,8 +140260,8 @@
   {
     "id": "255798",
     "name": "Springfield Rd after Bonnie Field Cl",
-    "lat": "-33.991352",
-    "lon": "150.76096",
+    "lat": "-33.991618",
+    "lon": "150.760413",
     "productClass": [
       5
     ]
@@ -140387,8 +140269,8 @@
   {
     "id": "255799",
     "name": "86 Catherine Fields Rd",
-    "lat": "-33.998016",
-    "lon": "150.7703",
+    "lat": "-33.998349",
+    "lon": "150.770937",
     "productClass": [
       5
     ]
@@ -144791,7 +144673,7 @@
   },
   {
     "id": "256776",
-    "name": "Holdsworth Dr opp Yate Pl",
+    "name": "Holdsworth Dr after Yate Pl",
     "lat": "-34.053045",
     "lon": "150.744921",
     "productClass": [
@@ -150506,7 +150388,7 @@
   },
   {
     "id": "275440",
-    "name": "Matheson Ave before Enfield Ave",
+    "name": "Matheson Ave opp Sunnyside Cres",
     "lat": "-33.584347",
     "lon": "150.715754",
     "productClass": [
@@ -150554,15 +150436,6 @@
     "name": "Grose Vale Rd before Pecks Rd",
     "lat": "-33.583404",
     "lon": "150.714734",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "275447",
-    "name": "Pecks Rd after Grose Vale Rd",
-    "lat": "-33.583966",
-    "lon": "150.713359",
     "productClass": [
       5
     ]
@@ -167247,6 +167120,33 @@
     ]
   },
   {
+    "id": "2060100",
+    "name": "Berry St at Miller St",
+    "lat": "-33.836719",
+    "lon": "151.206883",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2060105",
+    "name": "Berry St after Miller St",
+    "lat": "-33.836846",
+    "lon": "151.207731",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2060113",
+    "name": "Miller St at Berry St",
+    "lat": "-33.836637",
+    "lon": "151.20738",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2065100",
     "name": "Brennan Park, King St",
     "lat": "-33.834166",
@@ -168766,6 +168666,15 @@
     "name": "Anderson St opp Chatswood Presbyterian Church",
     "lat": "-33.794383",
     "lon": "151.18224",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2067137",
+    "name": "Victoria Ave opp Katherine St",
+    "lat": "-33.797403",
+    "lon": "151.179068",
     "productClass": [
       5
     ]
@@ -177801,6 +177710,24 @@
     ]
   },
   {
+    "id": "2112141",
+    "name": "Bridge Rd at Watts Rd",
+    "lat": "-33.791267",
+    "lon": "151.106105",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2112145",
+    "name": "Bridge Rd opp Olive St",
+    "lat": "-33.79215",
+    "lon": "151.107546",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2112150",
     "name": "Quarry Rd before North Rd",
     "lat": "-33.796298",
@@ -178463,6 +178390,15 @@
     "name": "Lumsdaine Ave at Elliott Ave",
     "lat": "-33.811038",
     "lon": "151.135149",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2113106",
+    "name": "Bridge Rd opp Flinders Rd",
+    "lat": "-33.79581",
+    "lon": "151.112172",
     "productClass": [
       5
     ]
@@ -179633,24 +179569,6 @@
     "name": "Cobham Ave opp Parer St",
     "lat": "-33.813851",
     "lon": "151.075273",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2114167",
-    "name": "East Pde opp Denistone Station",
-    "lat": "-33.799178",
-    "lon": "151.086737",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2114168",
-    "name": "Denistone Station, Gordon Cres",
-    "lat": "-33.79921",
-    "lon": "151.087028",
     "productClass": [
       5
     ]
@@ -182833,6 +182751,15 @@
     ]
   },
   {
+    "id": "2122186",
+    "name": "Bridge Rd opp Watts Rd",
+    "lat": "-33.790748",
+    "lon": "151.105607",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2122188",
     "name": "Blaxland Rd opp The Church of Jesus Christ",
     "lat": "-33.798143",
@@ -185354,6 +185281,15 @@
     "name": "Gauthorpe St before Shoreline Dr",
     "lat": "-33.828075",
     "lon": "151.0839",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2138109",
+    "name": "Blaxland Rd opp Rhodes Station (Trackwork)",
+    "lat": "-33.830375",
+    "lon": "151.087548",
     "productClass": [
       5
     ]
@@ -191258,8 +191194,8 @@
   {
     "id": "2145567",
     "name": "Girraween Public School, Bando Rd",
-    "lat": "-33.798744",
-    "lon": "150.949761",
+    "lat": "-33.798668",
+    "lon": "150.95084",
     "productClass": [
       5
     ]
@@ -216079,6 +216015,15 @@
     ]
   },
   {
+    "id": "2170363",
+    "name": "Hume Hwy opp Casula Rd",
+    "lat": "-33.949019",
+    "lon": "150.905851",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2170364",
     "name": "Hume Hwy opp Lang Rd",
     "lat": "-33.94744",
@@ -217880,7 +217825,7 @@
   },
   {
     "id": "2170624",
-    "name": "Beech Rd before Barcelona Rd",
+    "name": "Beech Rd before Barcelona Dr",
     "lat": "-33.947652",
     "lon": "150.881746",
     "productClass": [
@@ -225092,6 +225037,15 @@
     ]
   },
   {
+    "id": "2196260",
+    "name": "Roselands Dr opp Lantern Club",
+    "lat": "-33.936589",
+    "lon": "151.071535",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2196263",
     "name": "Karne St opp Leigh Ave",
     "lat": "-33.939519",
@@ -225564,6 +225518,15 @@
     "name": "Hume Hwy opp Smith Rd",
     "lat": "-33.90484",
     "lon": "151.008107",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2199145",
+    "name": "Rookwood Rd before Brunker Rd",
+    "lat": "-33.898176",
+    "lon": "151.037589",
     "productClass": [
       5
     ]
@@ -231781,6 +231744,15 @@
     ]
   },
   {
+    "id": "2216165",
+    "name": "Bay St after Princes Hwy",
+    "lat": "-33.953049",
+    "lon": "151.138237",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2216177",
     "name": "Bay St opp George St",
     "lat": "-33.954",
@@ -232534,6 +232506,15 @@
     "name": "Bridge St after Forest Rd",
     "lat": "-33.964537",
     "lon": "151.095092",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2220298",
+    "name": "Hurstville Station, Butler Rd",
+    "lat": "-33.968301",
+    "lon": "151.101811",
     "productClass": [
       5
     ]
@@ -267851,8 +267832,8 @@
   {
     "id": "2287241",
     "name": "Woodford St after Frederick St",
-    "lat": "-32.877485",
-    "lon": "151.617647",
+    "lat": "-32.87739",
+    "lon": "151.61772",
     "productClass": [
       5
     ]
@@ -273355,6 +273336,15 @@
     ]
   },
   {
+    "id": "2303136",
+    "name": "Hamilton Station, Beaumont St",
+    "lat": "-32.918923",
+    "lon": "151.748003",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2303137",
     "name": "Beaumont St at Cleary St",
     "lat": "-32.921169",
@@ -278278,15 +278268,6 @@
     ]
   },
   {
-    "id": "2320281",
-    "name": "Telarah Station, Johnson St",
-    "lat": "-32.722687",
-    "lon": "151.540111",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2320284",
     "name": "Anambah Rd before Cagney Rd",
     "lat": "-32.701919",
@@ -279101,24 +279082,6 @@
     "name": "Lovedale Rd opp 724",
     "lat": "-32.741857",
     "lon": "151.388895",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2320406",
-    "name": "Mindaribba Station Carpark, Tocal Rd",
-    "lat": "-32.667782",
-    "lon": "151.585275",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2320407",
-    "name": "Abbot St at Tulloch Ln",
-    "lat": "-32.74046",
-    "lon": "151.563",
     "productClass": [
       5
     ]
@@ -280825,33 +280788,6 @@
     ]
   },
   {
-    "id": "2322208",
-    "name": "Tarro Public School, Anderson Dr",
-    "lat": "-32.809793",
-    "lon": "151.665766",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2322209",
-    "name": "Addison St opp Beresfield Station",
-    "lat": "-32.799718",
-    "lon": "151.658196",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2322210",
-    "name": "Beresfield Station, Addison St",
-    "lat": "-32.799638",
-    "lon": "151.658314",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2322213",
     "name": "Lenaghans Dr after Pacific Mwy",
     "lat": "-32.82031",
@@ -282310,26 +282246,6 @@
     ]
   },
   {
-    "id": "232330",
-    "name": "East Maitland Station",
-    "lat": "-32.74494",
-    "lon": "151.587433",
-    "productClass": [
-      5,
-      1
-    ]
-  },
-  {
-    "id": "2323263",
-    "name": "East Maitland Station",
-    "lat": "-32.744544",
-    "lon": "151.587577",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
     "id": "2323265",
     "name": "East Maitland War Cemetery, Raymond Terrace Rd",
     "lat": "-32.755399",
@@ -282388,15 +282304,6 @@
     "name": "State Emergency Service, Chelmsford Dr (Hail & Ride)",
     "lat": "-32.762243",
     "lon": "151.599063",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2323273",
-    "name": "1424 George Booth Dr",
-    "lat": "-32.846714",
-    "lon": "151.523252",
     "productClass": [
       5
     ]
@@ -282492,15 +282399,6 @@
     ]
   },
   {
-    "id": "2323290",
-    "name": "1395 George Booth Dr",
-    "lat": "-32.849539",
-    "lon": "151.522498",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2323291",
     "name": "East Maitland Station, Melbourne St",
     "lat": "-32.744135",
@@ -282565,9 +282463,18 @@
   },
   {
     "id": "2323305",
-    "name": "Buchanan Rd after John Renshaw Dr",
-    "lat": "-32.829499",
-    "lon": "151.528001",
+    "name": "Buchanan Rd after Hunter Exp overpass",
+    "lat": "-32.826168",
+    "lon": "151.52927",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2323306",
+    "name": "Buchanan Rd before Hunter Exp overpass",
+    "lat": "-32.826187",
+    "lon": "151.52942",
     "productClass": [
       5
     ]
@@ -286641,15 +286548,6 @@
     ]
   },
   {
-    "id": "2330173",
-    "name": "New England Hwy at Mitchell Line of Road",
-    "lat": "-32.64254",
-    "lon": "151.233113",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2330175",
     "name": "New England Hwy at Racecourse Lane",
     "lat": "-32.604209",
@@ -286681,42 +286579,6 @@
     "name": "Cunningham Pde before Forest Ave (Hail & Ride)",
     "lat": "-32.547591",
     "lon": "151.161307",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330182",
-    "name": "424 Glendon Lane",
-    "lat": "-32.586427",
-    "lon": "151.309641",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330183",
-    "name": "Gresford Rd at Roughit Lane",
-    "lat": "-32.545515",
-    "lon": "151.255517",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330184",
-    "name": "273 Glendon Lane",
-    "lat": "-32.590475",
-    "lon": "151.297845",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330185",
-    "name": "Roughit Lane at Gresford Rd",
-    "lat": "-32.545577",
-    "lon": "151.255273",
     "productClass": [
       5
     ]
@@ -286812,15 +286674,6 @@
     ]
   },
   {
-    "id": "2330198",
-    "name": "Singleton Plaza, John St",
-    "lat": "-32.563548",
-    "lon": "151.168977",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2330199",
     "name": "Kelso St at Loder Ave",
     "lat": "-32.573916",
@@ -286861,15 +286714,6 @@
     "name": "Simpson Tce at Allen Ct",
     "lat": "-32.555628",
     "lon": "151.157627",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330205",
-    "name": "Simpson Tce after New England Hwy",
-    "lat": "-32.555403",
-    "lon": "151.157812",
     "productClass": [
       5
     ]
@@ -286947,28 +286791,10 @@
     ]
   },
   {
-    "id": "2330217",
-    "name": "Pioneer Rd after Wattle Ponds Rd (Hail & Ride)",
-    "lat": "-32.537575",
-    "lon": "151.174958",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2330218",
     "name": "Pioneer Rd before Wattle Ponds Rd (Hail & Ride)",
     "lat": "-32.537691",
     "lon": "151.174991",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330220",
-    "name": "Gardner Cct after Bridgman Rd",
-    "lat": "-32.531929",
-    "lon": "151.168538",
     "productClass": [
       5
     ]
@@ -287208,33 +287034,6 @@
     ]
   },
   {
-    "id": "2330267",
-    "name": "Carrington St before Crown St",
-    "lat": "-32.574722",
-    "lon": "151.16611",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330268",
-    "name": "Victoria St after Church St",
-    "lat": "-32.575795",
-    "lon": "151.169937",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330269",
-    "name": "Glenridding Rd after Victoria St",
-    "lat": "-32.572528",
-    "lon": "151.163978",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2330285",
     "name": "Pagan St after Bureen St",
     "lat": "-32.493454",
@@ -287284,33 +287083,6 @@
     "name": "Montrose Property, Jerrys Plains Rd",
     "lat": "-32.525182",
     "lon": "150.949534",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330385",
-    "name": "Bridgman Rd after Sunnyside Lane",
-    "lat": "-32.45367",
-    "lon": "151.18489",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330413",
-    "name": "Retreat Rd at Bridgman Rd",
-    "lat": "-32.516386",
-    "lon": "151.165481",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330464",
-    "name": "60 Jones Reserve Rd",
-    "lat": "-32.49441",
-    "lon": "150.898856",
     "productClass": [
       5
     ]
@@ -287370,208 +287142,10 @@
     ]
   },
   {
-    "id": "2330504",
-    "name": "Maison Dieu Rd after Hambledon Hill Rd",
-    "lat": "-32.551815",
-    "lon": "151.14415",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330505",
-    "name": "Maison Dieu Rd at Hambledon Hill Rd",
-    "lat": "-32.55194",
-    "lon": "151.14404",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330506",
-    "name": "Middle Falbrook Rd Bridge",
-    "lat": "-32.449438",
-    "lon": "151.149587",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330507",
-    "name": "Glennies Creek Rd before Middle Falbrook Rd",
-    "lat": "-32.435053",
-    "lon": "151.139652",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330509",
-    "name": "Pioneer Trails MTB Park, Pioneer Rd",
-    "lat": "-32.542455",
-    "lon": "151.19142",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330511",
-    "name": "Glendon Brook Hall, Glendonbrook Rd",
-    "lat": "-32.509995",
-    "lon": "151.373923",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330513",
-    "name": "Stockyard Creek, Mirannie Rd",
-    "lat": "-32.410323",
-    "lon": "151.367456",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330514",
-    "name": "Brookers Bridge, Mirannie Rd",
-    "lat": "-32.433474",
-    "lon": "151.367279",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330515",
-    "name": "St John the Baptist Anglican Church, Mirannie Rd",
-    "lat": "-32.463933",
-    "lon": "151.331938",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330516",
-    "name": "Mirannie Rd at Hamiltons Crossing Rd",
-    "lat": "-32.507728",
-    "lon": "151.315802",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330517",
-    "name": "Mirannie Rd at Wand Rd",
-    "lat": "-32.507604",
-    "lon": "151.315759",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330518",
-    "name": "Mirannie Rd opp St John the Baptist Church",
-    "lat": "-32.463933",
-    "lon": "151.331844",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330523",
-    "name": "Grainger Cres after Hallett Pl",
-    "lat": "-32.557213",
-    "lon": "151.16098",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330524",
-    "name": "Wakehurst Cr before Mitchell Ave",
-    "lat": "-32.547558",
-    "lon": "151.15631",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330525",
-    "name": "Bower Pde after Wilcox Ave",
-    "lat": "-32.544342",
-    "lon": "151.16354",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330526",
-    "name": "Bower Pde before Wilcox Ave",
-    "lat": "-32.544205",
-    "lon": "151.16351",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2330527",
     "name": "Dominion Ave at Casey Dr",
     "lat": "-32.542713",
     "lon": "151.17381",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330528",
-    "name": "Putty Rd opp Bulga Service Station",
-    "lat": "-32.652564",
-    "lon": "151.020743",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330529",
-    "name": "Bulga Service Station, Putty Rd",
-    "lat": "-32.65236",
-    "lon": "151.020339",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330532",
-    "name": "1091 Jerrys Plains Rd",
-    "lat": "-32.570004",
-    "lon": "151.021273",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330533",
-    "name": "Jerrys Plains Rd at Simpson St",
-    "lat": "-32.569079",
-    "lon": "151.021598",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330534",
-    "name": "Pioneer Rd at Allsop Pl",
-    "lat": "-32.540375",
-    "lon": "151.184266",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2330535",
-    "name": "Pioneer Rd opp Allsop Pl",
-    "lat": "-32.540251",
-    "lon": "151.184489",
     "productClass": [
       5
     ]
@@ -287613,100 +287187,10 @@
     ]
   },
   {
-    "id": "2335143",
-    "name": "Hillbrook Estate, Stanhope Rd",
-    "lat": "-32.594561",
-    "lon": "151.36011",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335144",
-    "name": "Elderslie Community Hall, Elderslie Rd",
-    "lat": "-32.601765",
-    "lon": "151.337012",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335145",
-    "name": "Elderslie Rd opp Elderslie Community Hall",
-    "lat": "-32.601757",
-    "lon": "151.336836",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335146",
-    "name": "Rigby Dr before Peachy Ave",
-    "lat": "-32.679492",
-    "lon": "151.366913",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335147",
-    "name": "Lancaster Vista before Nord Gr",
-    "lat": "-32.682477",
-    "lon": "151.360919",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335148",
-    "name": "Standen Dr at James Rd",
-    "lat": "-32.653986",
-    "lon": "151.321179",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335150",
-    "name": "Lakes Folly Dr at Rusty Lane",
-    "lat": "-32.633757",
-    "lon": "151.379755",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335151",
-    "name": "Pyrus Ave after Radford Pkwy",
-    "lat": "-32.63932",
-    "lon": "151.35843",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335152",
-    "name": "Hanwood Rd at Merewether Cl",
-    "lat": "-32.67998",
-    "lon": "151.33156",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2335154",
     "name": "Stanhope Rd opp Stanhope Tennis Court",
     "lat": "-32.607243",
     "lon": "151.40045",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2335155",
-    "name": "Belford Rd at Pothana Ln turnoff",
-    "lat": "-32.656956",
-    "lon": "151.2887",
     "productClass": [
       5
     ]
@@ -289396,7 +288880,7 @@
   },
   {
     "id": "2500358",
-    "name": "TAFE Illawarra, University Ave",
+    "name": "TAFE NSW Wollongong, University Ave",
     "lat": "-34.411",
     "lon": "150.885639",
     "productClass": [
@@ -297454,8 +296938,8 @@
   {
     "id": "2557100",
     "name": "64 Catherine Fields Rd",
-    "lat": "-33.999283",
-    "lon": "150.77264",
+    "lat": "-33.9995",
+    "lon": "150.773047",
     "productClass": [
       5
     ]
@@ -297463,8 +296947,8 @@
   {
     "id": "2557101",
     "name": "57 Catherine Fields Rd",
-    "lat": "-33.99968",
-    "lon": "150.77313",
+    "lat": "-33.999639",
+    "lon": "150.773085",
     "productClass": [
       5
     ]
@@ -297472,17 +296956,8 @@
   {
     "id": "2557102",
     "name": "Catherine Fields Rd before Centenary Pl",
-    "lat": "-33.994682",
-    "lon": "150.76573",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2557103",
-    "name": "Catherine Fields Rd after Centenary Pl",
-    "lat": "-33.9929",
-    "lon": "150.764",
+    "lat": "-33.996558",
+    "lon": "150.767575",
     "productClass": [
       5
     ]
@@ -297490,8 +296965,8 @@
   {
     "id": "2557104",
     "name": "Springfield Rd before Bonnie Field Cl",
-    "lat": "-33.991753",
-    "lon": "150.7604",
+    "lat": "-33.99173",
+    "lon": "150.76045",
     "productClass": [
       5
     ]
@@ -297499,8 +296974,8 @@
   {
     "id": "2557105",
     "name": "Springfield Rd after Upfield Lane",
-    "lat": "-33.995228",
-    "lon": "150.75816",
+    "lat": "-33.995202",
+    "lon": "150.758161",
     "productClass": [
       5
     ]
@@ -297508,8 +296983,8 @@
   {
     "id": "2557106",
     "name": "Springfield Rd after Curtis Lane",
-    "lat": "-33.99764",
-    "lon": "150.75902",
+    "lat": "-33.99761",
+    "lon": "150.759002",
     "productClass": [
       5
     ]
@@ -297517,8 +296992,8 @@
   {
     "id": "2557107",
     "name": "Springfield Rd before Lukes Lane",
-    "lat": "-34.000034",
-    "lon": "150.76117",
+    "lat": "-33.999838",
+    "lon": "150.761028",
     "productClass": [
       5
     ]
@@ -299577,7 +299052,7 @@
   },
   {
     "id": "2560345",
-    "name": "CrispSparkle Dr opp Claypole St",
+    "name": "Crispsparkle Dr opp Claypole St",
     "lat": "-34.095135",
     "lon": "150.790263",
     "productClass": [
@@ -299631,7 +299106,7 @@
   },
   {
     "id": "2560354",
-    "name": "Cleopatra Dr opp Mary Brookbank School",
+    "name": "Cleopatra Dr opp Mary Brooksbank School",
     "lat": "-34.096542",
     "lon": "150.793721",
     "productClass": [
@@ -299838,7 +299313,7 @@
   },
   {
     "id": "2560378",
-    "name": "Dickens Rd opp Trapley Way",
+    "name": "Dickens Rd opp Tapley Way",
     "lat": "-34.09236",
     "lon": "150.803503",
     "productClass": [
@@ -301179,7 +300654,7 @@
   },
   {
     "id": "2560547",
-    "name": "Hansens Rd at Westmorlands Rd",
+    "name": "Hansens Rd at Westmoreland Rd",
     "lat": "-34.048068",
     "lon": "150.85463",
     "productClass": [
@@ -301964,15 +301439,6 @@
     ]
   },
   {
-    "id": "2560664",
-    "name": "O'Sullivan Rd opp Illawong Rd",
-    "lat": "-34.054624",
-    "lon": "150.830685",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2560665",
     "name": "Woodland Road Reserve, Woodland Rd",
     "lat": "-34.09509",
@@ -302037,7 +301503,7 @@
   },
   {
     "id": "2560682",
-    "name": "Farrow Rd after Blaxland Rd (Hail & Ride)",
+    "name": "Farrow Rd after Blaxland Rd",
     "lat": "-34.064533",
     "lon": "150.807585",
     "productClass": [
@@ -307735,8 +307201,8 @@
   {
     "id": "2570497",
     "name": "Oran Park Dr after Dan Cleary Dr",
-    "lat": "-34.012142",
-    "lon": "150.74089",
+    "lat": "-34.01219",
+    "lon": "150.740941",
     "productClass": [
       5
     ]
@@ -307841,10 +307307,10 @@
     ]
   },
   {
-    "id": "2571106",
-    "name": "Fairway Dr at Ambrose Dr",
-    "lat": "-34.222712",
-    "lon": "150.683047",
+    "id": "2570512",
+    "name": "Oran Park Dr after Peter Brock Dr",
+    "lat": "-34.002457",
+    "lon": "150.739601",
     "productClass": [
       5
     ]
@@ -307998,15 +307464,6 @@
     "name": "Regreme Rd opp Magnolia Dr",
     "lat": "-34.160937",
     "lon": "150.611808",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2571216",
-    "name": "Fairway Dr opp Ambrose Dr",
-    "lat": "-34.222608",
-    "lon": "150.68315",
     "productClass": [
       5
     ]
@@ -314627,15 +314084,6 @@
     ]
   },
   {
-    "id": "2750532",
-    "name": "The Sanctuary Dr at Panorama Ave",
-    "lat": "-33.769218",
-    "lon": "150.645466",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2750534",
     "name": "Nepean St opp Brechin Cl",
     "lat": "-33.762809",
@@ -315060,7 +314508,7 @@
   },
   {
     "id": "2753638",
-    "name": "Clarendon St before Dight St",
+    "name": "Dight St opp Clarendon St",
     "lat": "-33.595978",
     "lon": "150.770266",
     "productClass": [
@@ -316332,7 +315780,7 @@
   },
   {
     "id": "2756255",
-    "name": "Cattai Rd after Millers Rd",
+    "name": "Cattai Rd opp Millers Rd",
     "lat": "-33.56887",
     "lon": "150.896023",
     "productClass": [
@@ -316350,7 +315798,7 @@
   },
   {
     "id": "2756257",
-    "name": "Wisemans Ferry Rd after Halcrows Rd",
+    "name": "Wisemans Ferry Rd opp Halcrows Rd",
     "lat": "-33.55016",
     "lon": "150.918468",
     "productClass": [
@@ -316476,7 +315924,7 @@
   },
   {
     "id": "2756272",
-    "name": "Old Northern Rd before Old Telegraph Rd",
+    "name": "4695 Old Northern Rd",
     "lat": "-33.441678",
     "lon": "150.992064",
     "productClass": [
@@ -316548,7 +315996,7 @@
   },
   {
     "id": "2756280",
-    "name": "Wisemans Ferry Rd before Halcrows Rd",
+    "name": "Wisemans Ferry Rd at Halcrows Rd",
     "lat": "-33.549965",
     "lon": "150.919183",
     "productClass": [
@@ -317052,7 +316500,7 @@
   },
   {
     "id": "2756409",
-    "name": "Spinks Rd after Creek Ridge Rd",
+    "name": "Spinks Rd opp Creek Ridge Rd",
     "lat": "-33.538271",
     "lon": "150.794124",
     "productClass": [
@@ -317511,7 +316959,7 @@
   },
   {
     "id": "2758633",
-    "name": "East Kurrajong Rd before Roberts Creek Rd",
+    "name": "East Kurrajong Rd opp Tennyson Rd",
     "lat": "-33.514192",
     "lon": "150.763435",
     "productClass": [
@@ -321271,7 +320719,7 @@
   },
   {
     "id": "2765109",
-    "name": "Chapman Rd before Commercial Rd",
+    "name": "Chapman Rd at Commercial Rd",
     "lat": "-33.641006",
     "lon": "150.863805",
     "productClass": [
@@ -321316,7 +320764,7 @@
   },
   {
     "id": "2765115",
-    "name": "Boundary Rd after Commercial Rd (Hail & Ride)",
+    "name": "Boundary Rd before Commercial Rd (Hail & Ride)",
     "lat": "-33.652022",
     "lon": "150.877321",
     "productClass": [
@@ -330249,8 +329697,8 @@
   {
     "id": "272919",
     "name": "Adelong Coach Stop",
-    "lat": "-35.30816542",
-    "lon": "148.0635467",
+    "lat": "-35.308165",
+    "lon": "148.063547",
     "productClass": [
       7
     ]
@@ -330276,8 +329724,8 @@
   {
     "id": "2870731",
     "name": "Alectown Coach Stop",
-    "lat": "-32.93313896",
-    "lon": "148.2401641",
+    "lat": "-32.933139",
+    "lon": "148.240164",
     "productClass": [
       7
     ]
@@ -330285,8 +329733,8 @@
   {
     "id": "2425101",
     "name": "Allworth Coach Stop",
-    "lat": "-32.53128058",
-    "lon": "151.9441163",
+    "lat": "-32.531281",
+    "lon": "151.944116",
     "productClass": [
       7
     ]
@@ -330294,8 +329742,8 @@
   {
     "id": "2477393",
     "name": "Alstonville Coach Stop",
-    "lat": "-28.84154274",
-    "lon": "153.4399283",
+    "lat": "-28.841543",
+    "lon": "153.439928",
     "productClass": [
       7
     ]
@@ -330303,7 +329751,7 @@
   {
     "id": "266590",
     "name": "Ardlethan Coach Stop",
-    "lat": "-34.35783077",
+    "lat": "-34.357831",
     "lon": "146.902576",
     "productClass": [
       7
@@ -330312,8 +329760,8 @@
   {
     "id": "266591",
     "name": "Ariah Park Coach Stop",
-    "lat": "-34.34765976",
-    "lon": "147.2209416",
+    "lat": "-34.34766",
+    "lon": "147.220942",
     "productClass": [
       7
     ]
@@ -330330,8 +329778,8 @@
   {
     "id": "234523",
     "name": "Attunga Coach Stop",
-    "lat": "-30.92868973",
-    "lon": "150.8458273",
+    "lat": "-30.92869",
+    "lon": "150.845827",
     "productClass": [
       7
     ]
@@ -330339,8 +329787,8 @@
   {
     "id": "2478673",
     "name": "Ballina Bus Interchange, Tamar St",
-    "lat": "-28.86933347",
-    "lon": "153.5605941",
+    "lat": "-28.869333",
+    "lon": "153.560594",
     "productClass": [
       1
     ]
@@ -330357,8 +329805,8 @@
   {
     "id": "271512",
     "name": "Balranald Coach Stop",
-    "lat": "-34.64065347",
-    "lon": "143.5644311",
+    "lat": "-34.640653",
+    "lon": "143.564431",
     "productClass": [
       7
     ]
@@ -330366,8 +329814,8 @@
   {
     "id": "2479103",
     "name": "Bangalow Coach Stop",
-    "lat": "-28.68654186",
-    "lon": "153.5247993",
+    "lat": "-28.686542",
+    "lon": "153.524799",
     "productClass": [
       7
     ]
@@ -330375,8 +329823,8 @@
   {
     "id": "239612",
     "name": "Baradine Coach Stop",
-    "lat": "-30.94933235",
-    "lon": "149.0664984",
+    "lat": "-30.949332",
+    "lon": "149.066498",
     "productClass": [
       7
     ]
@@ -330384,8 +329832,8 @@
   {
     "id": "266592",
     "name": "Barellan Coach Stop",
-    "lat": "-34.28446112",
-    "lon": "146.5721931",
+    "lat": "-34.284461",
+    "lon": "146.572193",
     "productClass": [
       7
     ]
@@ -330402,8 +329850,8 @@
   {
     "id": "266812",
     "name": "Barmedman Coach Stop",
-    "lat": "-34.14346766",
-    "lon": "147.3864195",
+    "lat": "-34.143468",
+    "lon": "147.38642",
     "productClass": [
       7
     ]
@@ -330411,8 +329859,8 @@
   {
     "id": "364414",
     "name": "Barooga Coach Stop",
-    "lat": "-35.91195078",
-    "lon": "145.6901943",
+    "lat": "-35.911951",
+    "lon": "145.690194",
     "productClass": [
       7
     ]
@@ -330420,8 +329868,8 @@
   {
     "id": "234712",
     "name": "Barraba Coach Stop",
-    "lat": "-30.38031676",
-    "lon": "150.6096278",
+    "lat": "-30.380317",
+    "lon": "150.609628",
     "productClass": [
       7
     ]
@@ -330438,8 +329886,8 @@
   {
     "id": "273017",
     "name": "Batlow Coach Stop",
-    "lat": "-35.52021082",
-    "lon": "148.1471853",
+    "lat": "-35.520211",
+    "lon": "148.147185",
     "productClass": [
       7
     ]
@@ -330447,8 +329895,8 @@
   {
     "id": "266593",
     "name": "Beckom Coach Stop",
-    "lat": "-34.33133934",
-    "lon": "146.9584727",
+    "lat": "-34.331339",
+    "lon": "146.958473",
     "productClass": [
       7
     ]
@@ -330456,8 +329904,8 @@
   {
     "id": "G310035",
     "name": "Beenleigh Station",
-    "lat": "-27.71798887",
-    "lon": "153.2043884",
+    "lat": "-27.717989",
+    "lon": "153.204388",
     "productClass": [
       1
     ]
@@ -330465,8 +329913,8 @@
   {
     "id": "2550748",
     "name": "Bega Coach Stop",
-    "lat": "-36.6738345",
-    "lon": "149.8421446",
+    "lat": "-36.673835",
+    "lon": "149.842145",
     "productClass": [
       7
     ]
@@ -330474,8 +329922,8 @@
   {
     "id": "242294",
     "name": "Belbora Coach Stop",
-    "lat": "-32.01287762",
-    "lon": "152.1784969",
+    "lat": "-32.012878",
+    "lon": "152.178497",
     "productClass": [
       7
     ]
@@ -330501,8 +329949,8 @@
   {
     "id": "2550749",
     "name": "Bemboka Coach Stop",
-    "lat": "-36.62732762",
-    "lon": "149.5687697",
+    "lat": "-36.627328",
+    "lon": "149.56877",
     "productClass": [
       7
     ]
@@ -330510,7 +329958,7 @@
   {
     "id": "2790175",
     "name": "Ben Bullen Coach Stop",
-    "lat": "-33.21880464",
+    "lat": "-33.218805",
     "lon": "150.021406",
     "productClass": [
       7
@@ -330537,8 +329985,8 @@
   {
     "id": "280314",
     "name": "Bendick Murrell Coach Stop",
-    "lat": "-34.15981994",
-    "lon": "148.4457979",
+    "lat": "-34.15982",
+    "lon": "148.445798",
     "productClass": [
       7
     ]
@@ -330555,8 +330003,8 @@
   {
     "id": "262835",
     "name": "Berridale Coach Stop",
-    "lat": "-36.3650656",
-    "lon": "148.8278222",
+    "lat": "-36.365066",
+    "lon": "148.827822",
     "productClass": [
       7
     ]
@@ -330564,8 +330012,8 @@
   {
     "id": "271215",
     "name": "Berrigan Coach Stop",
-    "lat": "-35.65799577",
-    "lon": "145.8121933",
+    "lat": "-35.657996",
+    "lon": "145.812193",
     "productClass": [
       7
     ]
@@ -330582,8 +330030,8 @@
   {
     "id": "24801092",
     "name": "Bexhill Coach Stop",
-    "lat": "-28.76553611",
-    "lon": "153.3449332",
+    "lat": "-28.765536",
+    "lon": "153.344933",
     "productClass": [
       7
     ]
@@ -330591,8 +330039,8 @@
   {
     "id": "248375",
     "name": "Billinudgel Coach Stop",
-    "lat": "-28.50506338",
-    "lon": "153.5283779",
+    "lat": "-28.505063",
+    "lon": "153.528378",
     "productClass": [
       7
     ]
@@ -330600,7 +330048,7 @@
   {
     "id": "258417",
     "name": "Binalong Coach Stop",
-    "lat": "-34.67276962",
+    "lat": "-34.67277",
     "lon": "148.629268",
     "productClass": [
       7
@@ -330609,8 +330057,8 @@
   {
     "id": "240412",
     "name": "Bingara Coach Stop",
-    "lat": "-29.86847485",
-    "lon": "150.5724141",
+    "lat": "-29.868475",
+    "lon": "150.572414",
     "productClass": [
       7
     ]
@@ -330618,8 +330066,8 @@
   {
     "id": "23992",
     "name": "Biniguy Coach Stop",
-    "lat": "-29.53576473",
-    "lon": "150.2054406",
+    "lat": "-29.535765",
+    "lon": "150.205441",
     "productClass": [
       7
     ]
@@ -330627,8 +330075,8 @@
   {
     "id": "2479104",
     "name": "Binna Burra Coach Stop",
-    "lat": "-28.70603056",
-    "lon": "153.4978752",
+    "lat": "-28.706031",
+    "lon": "153.497875",
     "productClass": [
       7
     ]
@@ -330636,7 +330084,7 @@
   {
     "id": "239512",
     "name": "Binnaway Coach Stop",
-    "lat": "-31.55187518",
+    "lat": "-31.551875",
     "lon": "149.378854",
     "productClass": [
       7
@@ -330645,8 +330093,8 @@
   {
     "id": "266594",
     "name": "Binya Coach Stop",
-    "lat": "-34.22935378",
-    "lon": "146.3445143",
+    "lat": "-34.229354",
+    "lon": "146.344514",
     "productClass": [
       7
     ]
@@ -330654,7 +330102,7 @@
   {
     "id": "278510",
     "name": "Blackheath Station",
-    "lat": "-33.63288104",
+    "lat": "-33.632881",
     "lon": "150.284345",
     "productClass": [
       1
@@ -330672,8 +330120,8 @@
   {
     "id": "271313",
     "name": "Blighty Coach Stop",
-    "lat": "-35.59192601",
-    "lon": "145.2876578",
+    "lat": "-35.591926",
+    "lon": "145.287658",
     "productClass": [
       7
     ]
@@ -330681,8 +330129,8 @@
   {
     "id": "287646",
     "name": "Bogan Gate Coach Stop",
-    "lat": "-33.10807733",
-    "lon": "147.8039826",
+    "lat": "-33.108077",
+    "lon": "147.803983",
     "productClass": [
       7
     ]
@@ -330690,8 +330138,8 @@
   {
     "id": "248838",
     "name": "Bogangar Coach Stop",
-    "lat": "-28.33228189",
-    "lon": "153.5698906",
+    "lat": "-28.332282",
+    "lon": "153.569891",
     "productClass": [
       7
     ]
@@ -330708,8 +330156,8 @@
   {
     "id": "237212",
     "name": "Bolivia Coach Stop",
-    "lat": "-29.28955033",
-    "lon": "151.9613656",
+    "lat": "-29.28955",
+    "lon": "151.961366",
     "productClass": [
       7
     ]
@@ -330726,8 +330174,8 @@
   {
     "id": "263226",
     "name": "Bombala Coach Stop",
-    "lat": "-36.91114844",
-    "lon": "149.2403552",
+    "lat": "-36.911148",
+    "lon": "149.240355",
     "productClass": [
       7
     ]
@@ -330735,8 +330183,8 @@
   {
     "id": "2425102",
     "name": "Booral Coach Stop",
-    "lat": "-32.46671149",
-    "lon": "151.9596256",
+    "lat": "-32.466711",
+    "lon": "151.959626",
     "productClass": [
       7
     ]
@@ -330744,8 +330192,8 @@
   {
     "id": "283517",
     "name": "Boppy Mountain Coach Stop",
-    "lat": "-31.5309186",
-    "lon": "146.2833456",
+    "lat": "-31.530919",
+    "lon": "146.283346",
     "productClass": [
       7
     ]
@@ -330762,8 +330210,8 @@
   {
     "id": "2582144",
     "name": "Bowning Coach Stop",
-    "lat": "-34.76797275",
-    "lon": "148.8149158",
+    "lat": "-34.767973",
+    "lon": "148.814916",
     "productClass": [
       7
     ]
@@ -330789,8 +330237,8 @@
   {
     "id": "262614",
     "name": "Bredbo Coach Stop",
-    "lat": "-35.95591083",
-    "lon": "149.1484984",
+    "lat": "-35.955911",
+    "lon": "149.148498",
     "productClass": [
       7
     ]
@@ -330798,8 +330246,8 @@
   {
     "id": "283914",
     "name": "Brewarrina Central",
-    "lat": "-29.96197523",
-    "lon": "146.8613145",
+    "lat": "-29.961975",
+    "lon": "146.861315",
     "productClass": [
       1
     ]
@@ -330825,8 +330273,8 @@
   {
     "id": "247296",
     "name": "Broadwater Coach Stop",
-    "lat": "-29.01008442",
-    "lon": "153.4360082",
+    "lat": "-29.010084",
+    "lon": "153.436008",
     "productClass": [
       7
     ]
@@ -330843,8 +330291,8 @@
   {
     "id": "2880115",
     "name": "Broken Hill Town Coach Stop",
-    "lat": "-31.96018046",
-    "lon": "141.4604194",
+    "lat": "-31.96018",
+    "lon": "141.460419",
     "productClass": [
       7
     ]
@@ -330852,8 +330300,8 @@
   {
     "id": "248376",
     "name": "Brunswick Heads Coach Stop",
-    "lat": "-28.54015863",
-    "lon": "153.5505443",
+    "lat": "-28.540159",
+    "lon": "153.550544",
     "productClass": [
       7
     ]
@@ -330861,7 +330309,7 @@
   {
     "id": "2794107",
     "name": "Bumbaldry Coach Stop",
-    "lat": "-33.9014836",
+    "lat": "-33.901484",
     "lon": "148.466696",
     "productClass": [
       7
@@ -330879,8 +330327,8 @@
   {
     "id": "235912",
     "name": "Bundarra Coach Stop",
-    "lat": "-30.17179185",
-    "lon": "151.0760842",
+    "lat": "-30.171792",
+    "lon": "151.076084",
     "productClass": [
       7
     ]
@@ -330897,8 +330345,8 @@
   {
     "id": "273912",
     "name": "Buronga Coach Stop",
-    "lat": "-34.17118725",
-    "lon": "142.1853467",
+    "lat": "-34.171187",
+    "lon": "142.185347",
     "productClass": [
       7
     ]
@@ -330915,8 +330363,8 @@
   {
     "id": "2577242",
     "name": "Burrawang Public School, Hoddle St",
-    "lat": "-34.5930688",
-    "lon": "150.5161575",
+    "lat": "-34.593069",
+    "lon": "150.516158",
     "productClass": [
       1
     ]
@@ -330924,8 +330372,8 @@
   {
     "id": "2429648",
     "name": "Burrell Creek Coach Stop",
-    "lat": "-31.95205273",
-    "lon": "152.2958803",
+    "lat": "-31.952053",
+    "lon": "152.29588",
     "productClass": [
       7
     ]
@@ -330933,8 +330381,8 @@
   {
     "id": "238614",
     "name": "Burren Junction Coach Stop",
-    "lat": "-30.10359514",
-    "lon": "148.9665032",
+    "lat": "-30.103595",
+    "lon": "148.966503",
     "productClass": [
       7
     ]
@@ -330942,8 +330390,8 @@
   {
     "id": "248377",
     "name": "Burringbar Coach Stop",
-    "lat": "-28.43030326",
-    "lon": "153.4705367",
+    "lat": "-28.430303",
+    "lon": "153.470537",
     "productClass": [
       7
     ]
@@ -330951,7 +330399,7 @@
   {
     "id": "283155",
     "name": "Byrock Coach Stop",
-    "lat": "-30.66321242",
+    "lat": "-30.663212",
     "lon": "146.403679",
     "productClass": [
       7
@@ -330960,8 +330408,8 @@
   {
     "id": "248149",
     "name": "Byron Bay Interchange",
-    "lat": "-28.64481842",
-    "lon": "153.6124669",
+    "lat": "-28.644818",
+    "lon": "153.612467",
     "productClass": [
       1
     ]
@@ -330987,8 +330435,8 @@
   {
     "id": "G26011",
     "name": "Canberra Civic Coach Stop",
-    "lat": "-35.27898742",
-    "lon": "149.1276145",
+    "lat": "-35.278987",
+    "lon": "149.127615",
     "productClass": [
       7
     ]
@@ -331014,8 +330462,8 @@
   {
     "id": "280431",
     "name": "Canowindra Coach Stop",
-    "lat": "-33.56375725",
-    "lon": "148.6598488",
+    "lat": "-33.563757",
+    "lon": "148.659849",
     "productClass": [
       7
     ]
@@ -331023,8 +330471,8 @@
   {
     "id": "284612",
     "name": "Capertee Coach Stop",
-    "lat": "-33.14635064",
-    "lon": "149.9851713",
+    "lat": "-33.146351",
+    "lon": "149.985171",
     "productClass": [
       7
     ]
@@ -331032,8 +330480,8 @@
   {
     "id": "279124",
     "name": "Carcoar Coach Stop",
-    "lat": "-33.61135575",
-    "lon": "149.1404006",
+    "lat": "-33.611356",
+    "lon": "149.140401",
     "productClass": [
       7
     ]
@@ -331041,8 +330489,8 @@
   {
     "id": "271118",
     "name": "Carrathool turnoff Coach Stop",
-    "lat": "-34.46705516",
-    "lon": "145.4169389",
+    "lat": "-34.467055",
+    "lon": "145.416939",
     "productClass": [
       7
     ]
@@ -331079,8 +330527,8 @@
   {
     "id": "284812",
     "name": "Charbon Coach Stop",
-    "lat": "-32.88095148",
-    "lon": "149.9653255",
+    "lat": "-32.880951",
+    "lon": "149.965326",
     "productClass": [
       7
     ]
@@ -331088,8 +330536,8 @@
   {
     "id": "246972",
     "name": "Chatsworth Island Coach Stop",
-    "lat": "-29.38152706",
-    "lon": "153.2338728",
+    "lat": "-29.381527",
+    "lon": "153.233873",
     "productClass": [
       7
     ]
@@ -331097,8 +330545,8 @@
   {
     "id": "2487106",
     "name": "Chinderah Coach Stop",
-    "lat": "-28.23237176",
-    "lon": "153.5567167",
+    "lat": "-28.232372",
+    "lon": "153.556717",
     "productClass": [
       7
     ]
@@ -331106,7 +330554,7 @@
   {
     "id": "284813",
     "name": "Clandulla Coach Stop",
-    "lat": "-32.90369806",
+    "lat": "-32.903698",
     "lon": "149.946259",
     "productClass": [
       7
@@ -331115,8 +330563,8 @@
   {
     "id": "24801095",
     "name": "Clunes Coach Stop",
-    "lat": "-28.73113765",
-    "lon": "153.4060334",
+    "lat": "-28.731138",
+    "lon": "153.406033",
     "productClass": [
       7
     ]
@@ -331133,8 +330581,8 @@
   {
     "id": "234713",
     "name": "Cobbadah Coach Stop",
-    "lat": "-30.23083273",
-    "lon": "150.5781297",
+    "lat": "-30.230833",
+    "lon": "150.57813",
     "productClass": [
       7
     ]
@@ -331142,8 +330590,8 @@
   {
     "id": "G17569",
     "name": "Cobram Station",
-    "lat": "-35.92037386",
-    "lon": "145.6449574",
+    "lat": "-35.920374",
+    "lon": "145.644957",
     "productClass": [
       1
     ]
@@ -331169,8 +330617,8 @@
   {
     "id": "287726",
     "name": "Condobolin Town Coach Stop",
-    "lat": "-33.08998156",
-    "lon": "147.1470945",
+    "lat": "-33.089982",
+    "lon": "147.147095",
     "productClass": [
       7
     ]
@@ -331178,8 +330626,8 @@
   {
     "id": "283158",
     "name": "Coolabah Coach Stop",
-    "lat": "-31.02768081",
-    "lon": "146.7131246",
+    "lat": "-31.027681",
+    "lon": "146.713125",
     "productClass": [
       7
     ]
@@ -331187,8 +330635,8 @@
   {
     "id": "272719",
     "name": "Coolac Coach Stop",
-    "lat": "-34.92888952",
-    "lon": "148.1662743",
+    "lat": "-34.92889",
+    "lon": "148.166274",
     "productClass": [
       7
     ]
@@ -331196,8 +330644,8 @@
   {
     "id": "284312",
     "name": "Coolah Coach Stop",
-    "lat": "-31.82499971",
-    "lon": "149.7185471",
+    "lat": "-31.825",
+    "lon": "149.718547",
     "productClass": [
       7
     ]
@@ -331214,8 +330662,8 @@
   {
     "id": "263081",
     "name": "Cooma Coach Stop",
-    "lat": "-36.23427829",
-    "lon": "149.1267086",
+    "lat": "-36.234278",
+    "lon": "149.126709",
     "productClass": [
       7
     ]
@@ -331223,8 +330671,8 @@
   {
     "id": "235712",
     "name": "Coonabarabran Coach Stop",
-    "lat": "-31.27881542",
-    "lon": "149.2793138",
+    "lat": "-31.278815",
+    "lon": "149.279314",
     "productClass": [
       7
     ]
@@ -331232,8 +330680,8 @@
   {
     "id": "282912",
     "name": "Coonamble Coach Stop",
-    "lat": "-30.95606367",
-    "lon": "148.3890075",
+    "lat": "-30.956064",
+    "lon": "148.389008",
     "productClass": [
       7
     ]
@@ -331250,8 +330698,8 @@
   {
     "id": "2646172",
     "name": "Corowa Coach Stop",
-    "lat": "-35.99874119",
-    "lon": "146.3915205",
+    "lat": "-35.998741",
+    "lon": "146.391521",
     "productClass": [
       7
     ]
@@ -331259,8 +330707,8 @@
   {
     "id": "2460719",
     "name": "Cowper Coach Stop",
-    "lat": "-29.57339122",
-    "lon": "153.0737554",
+    "lat": "-29.573391",
+    "lon": "153.073755",
     "productClass": [
       7
     ]
@@ -331268,8 +330716,8 @@
   {
     "id": "2794108",
     "name": "Cowra Coach Stop",
-    "lat": "-33.83468619",
-    "lon": "148.6887443",
+    "lat": "-33.834686",
+    "lon": "148.688744",
     "productClass": [
       7
     ]
@@ -331277,8 +330725,8 @@
   {
     "id": "284414",
     "name": "Craboon Junction Coach Stop",
-    "lat": "-32.03894868",
-    "lon": "149.4765127",
+    "lat": "-32.038949",
+    "lon": "149.476513",
     "productClass": [
       7
     ]
@@ -331286,8 +330734,8 @@
   {
     "id": "242295",
     "name": "Craven Coach Stop",
-    "lat": "-32.15753726",
-    "lon": "151.9496908",
+    "lat": "-32.157537",
+    "lon": "151.949691",
     "productClass": [
       7
     ]
@@ -331295,8 +330743,8 @@
   {
     "id": "286426",
     "name": "Cudal Coach Stop",
-    "lat": "-33.28666561",
-    "lon": "148.7393787",
+    "lat": "-33.286666",
+    "lon": "148.739379",
     "productClass": [
       7
     ]
@@ -331313,8 +330761,8 @@
   {
     "id": "2790176",
     "name": "Cullen Bullen Coach Stop",
-    "lat": "-33.30016198",
-    "lon": "150.0329813",
+    "lat": "-33.300162",
+    "lon": "150.032981",
     "productClass": [
       7
     ]
@@ -331331,8 +330779,8 @@
   {
     "id": "270686",
     "name": "Darlington Point Coach Stop",
-    "lat": "-34.56784141",
-    "lon": "146.0002669",
+    "lat": "-34.567841",
+    "lon": "146.000267",
     "productClass": [
       7
     ]
@@ -331349,8 +330797,8 @@
   {
     "id": "237112",
     "name": "Deepwater Coach Stop",
-    "lat": "-29.43835648",
-    "lon": "151.8470026",
+    "lat": "-29.438356",
+    "lon": "151.847003",
     "productClass": [
       7
     ]
@@ -331358,8 +330806,8 @@
   {
     "id": "240312",
     "name": "Delungra Coach Stop",
-    "lat": "-29.65408071",
-    "lon": "150.8301862",
+    "lat": "-29.654081",
+    "lon": "150.830186",
     "productClass": [
       7
     ]
@@ -331367,8 +330815,8 @@
   {
     "id": "271052",
     "name": "Deniliquin Coach Stop",
-    "lat": "-35.52868298",
-    "lon": "144.9613225",
+    "lat": "-35.528683",
+    "lon": "144.961323",
     "productClass": [
       7
     ]
@@ -331376,8 +330824,8 @@
   {
     "id": "287727",
     "name": "Derriwong Coach Stop",
-    "lat": "-33.09765286",
-    "lon": "147.3358803",
+    "lat": "-33.097653",
+    "lon": "147.33588",
     "productClass": [
       7
     ]
@@ -331403,8 +330851,8 @@
   {
     "id": "237012",
     "name": "Dundee Coach Stop",
-    "lat": "-29.56944948",
-    "lon": "151.8659197",
+    "lat": "-29.569449",
+    "lon": "151.86592",
     "productClass": [
       7
     ]
@@ -331412,8 +330860,8 @@
   {
     "id": "284415",
     "name": "Dunedoo Coach Stop",
-    "lat": "-32.01580017",
-    "lon": "149.3962298",
+    "lat": "-32.0158",
+    "lon": "149.39623",
     "productClass": [
       7
     ]
@@ -331428,10 +330876,19 @@
     ]
   },
   {
+    "id": "232330",
+    "name": "East Maitland Station",
+    "lat": "-32.74494",
+    "lon": "151.587433",
+    "productClass": [
+      1
+    ]
+  },
+  {
     "id": "G15107",
     "name": "Echuca Coach Stop",
-    "lat": "-36.12403354",
-    "lon": "144.7511014",
+    "lat": "-36.124034",
+    "lon": "144.751101",
     "productClass": [
       7
     ]
@@ -331439,8 +330896,8 @@
   {
     "id": "255184",
     "name": "Eden Coach Stop",
-    "lat": "-37.06571043",
-    "lon": "149.9067159",
+    "lat": "-37.06571",
+    "lon": "149.906716",
     "productClass": [
       7
     ]
@@ -331448,7 +330905,7 @@
   {
     "id": "283614",
     "name": "Emmdale Coach Stop",
-    "lat": "-31.65320753",
+    "lat": "-31.653208",
     "lon": "144.268063",
     "productClass": [
       7
@@ -331457,8 +330914,8 @@
   {
     "id": "287729",
     "name": "Euabalong Coach Stop",
-    "lat": "-33.10907002",
-    "lon": "146.4731797",
+    "lat": "-33.10907",
+    "lon": "146.47318",
     "productClass": [
       7
     ]
@@ -331484,8 +330941,8 @@
   {
     "id": "280645",
     "name": "Eugowra Coach Stop",
-    "lat": "-33.42686757",
-    "lon": "148.3699497",
+    "lat": "-33.426868",
+    "lon": "148.36995",
     "productClass": [
       7
     ]
@@ -331493,8 +330950,8 @@
   {
     "id": "282218",
     "name": "Eumungerie Coach Stop",
-    "lat": "-31.94926963",
-    "lon": "148.6198318",
+    "lat": "-31.94927",
+    "lon": "148.619832",
     "productClass": [
       7
     ]
@@ -331511,8 +330968,8 @@
   {
     "id": "273712",
     "name": "Euston Coach Stop",
-    "lat": "-34.57743477",
-    "lon": "142.7448789",
+    "lat": "-34.577435",
+    "lon": "142.744879",
     "productClass": [
       7
     ]
@@ -331520,7 +330977,7 @@
   {
     "id": "2473116",
     "name": "Evans Head Coach Stop",
-    "lat": "-29.11861816",
+    "lat": "-29.118618",
     "lon": "153.431144",
     "productClass": [
       7
@@ -331547,8 +331004,8 @@
   {
     "id": "271312",
     "name": "Finley Coach Stop",
-    "lat": "-35.63991424",
-    "lon": "145.5794672",
+    "lat": "-35.639914",
+    "lon": "145.579467",
     "productClass": [
       7
     ]
@@ -331565,8 +331022,8 @@
   {
     "id": "258515",
     "name": "Galong Coach Stop",
-    "lat": "-34.60120165",
-    "lon": "148.5576761",
+    "lat": "-34.601202",
+    "lon": "148.557676",
     "productClass": [
       7
     ]
@@ -331574,7 +331031,7 @@
   {
     "id": "270223",
     "name": "Ganmain Coach Stop",
-    "lat": "-34.79447315",
+    "lat": "-34.794473",
     "lon": "147.039069",
     "productClass": [
       7
@@ -331592,8 +331049,8 @@
   {
     "id": "237014",
     "name": "Gibraltar Range Coach Stop",
-    "lat": "-29.51393583",
-    "lon": "152.3126422",
+    "lat": "-29.513936",
+    "lon": "152.312642",
     "productClass": [
       7
     ]
@@ -331602,7 +331059,7 @@
     "id": "236055",
     "name": "Gilgai Coach Stop",
     "lat": "-29.853778",
-    "lon": "151.1173948",
+    "lon": "151.117395",
     "productClass": [
       7
     ]
@@ -331610,7 +331067,7 @@
   {
     "id": "282764",
     "name": "Gilgandra Coach Stop",
-    "lat": "-31.71196896",
+    "lat": "-31.711969",
     "lon": "148.666015",
     "productClass": [
       7
@@ -331619,8 +331076,8 @@
   {
     "id": "283156",
     "name": "Girilambone Coach Stop",
-    "lat": "-31.25016533",
-    "lon": "146.9045643",
+    "lat": "-31.250165",
+    "lon": "146.904564",
     "productClass": [
       7
     ]
@@ -331628,8 +331085,8 @@
   {
     "id": "237013",
     "name": "Glen Innes Coach Stop",
-    "lat": "-29.73823435",
-    "lon": "151.7377441",
+    "lat": "-29.738234",
+    "lon": "151.737744",
     "productClass": [
       7
     ]
@@ -331637,8 +331094,8 @@
   {
     "id": "236574",
     "name": "Glencoe Coach Stop",
-    "lat": "-29.9258992",
-    "lon": "151.7238623",
+    "lat": "-29.925899",
+    "lon": "151.723862",
     "productClass": [
       7
     ]
@@ -331664,8 +331121,8 @@
   {
     "id": "242296",
     "name": "Gloucester Town Coach Stop",
-    "lat": "-32.00677287",
-    "lon": "151.9572067",
+    "lat": "-32.006773",
+    "lon": "151.957207",
     "productClass": [
       7
     ]
@@ -331673,8 +331130,8 @@
   {
     "id": "283915",
     "name": "Gongolgon Coach Stop",
-    "lat": "-30.34949643",
-    "lon": "146.8960336",
+    "lat": "-30.349496",
+    "lon": "146.896034",
     "productClass": [
       7
     ]
@@ -331682,8 +331139,8 @@
   {
     "id": "24801105",
     "name": "Goonellabah Coach Stop",
-    "lat": "-28.81171424",
-    "lon": "153.3447582",
+    "lat": "-28.811714",
+    "lon": "153.344758",
     "productClass": [
       7
     ]
@@ -331718,8 +331175,8 @@
   {
     "id": "240112",
     "name": "Gravesend Coach Stop",
-    "lat": "-29.58384122",
-    "lon": "150.3380561",
+    "lat": "-29.583841",
+    "lon": "150.338056",
     "productClass": [
       7
     ]
@@ -331754,8 +331211,8 @@
   {
     "id": "2652180",
     "name": "Grong Grong Coach Stop",
-    "lat": "-34.74003482",
-    "lon": "146.7828367",
+    "lat": "-34.740035",
+    "lon": "146.782837",
     "productClass": [
       7
     ]
@@ -331764,7 +331221,7 @@
     "id": "282812",
     "name": "Gulargambone Coach Stop",
     "lat": "-31.331092",
-    "lon": "148.4729848",
+    "lon": "148.472985",
     "productClass": [
       7
     ]
@@ -331772,8 +331229,8 @@
   {
     "id": "285214",
     "name": "Gulgong Coach Stop",
-    "lat": "-32.36438841",
-    "lon": "149.5330667",
+    "lat": "-32.364388",
+    "lon": "149.533067",
     "productClass": [
       7
     ]
@@ -331781,8 +331238,8 @@
   {
     "id": "272295",
     "name": "Gundagai Coach Stop",
-    "lat": "-35.06286581",
-    "lon": "148.1011504",
+    "lat": "-35.062866",
+    "lon": "148.10115",
     "productClass": [
       7
     ]
@@ -331808,8 +331265,8 @@
   {
     "id": "236575",
     "name": "Guyra Coach Stop",
-    "lat": "-30.22010905",
-    "lon": "151.6715078",
+    "lat": "-30.220109",
+    "lon": "151.671508",
     "productClass": [
       7
     ]
@@ -331835,8 +331292,8 @@
   {
     "id": "258735",
     "name": "Harden Town Coach Stop",
-    "lat": "-34.55424234",
-    "lon": "148.3672073",
+    "lat": "-34.554242",
+    "lon": "148.367207",
     "productClass": [
       7
     ]
@@ -331844,8 +331301,8 @@
   {
     "id": "248967",
     "name": "Hastings Point Coach Stop",
-    "lat": "-28.3549199",
-    "lon": "153.5726829",
+    "lat": "-28.35492",
+    "lon": "153.572683",
     "productClass": [
       7
     ]
@@ -331853,8 +331310,8 @@
   {
     "id": "271117",
     "name": "Hay Coach Stop",
-    "lat": "-34.52043697",
-    "lon": "144.8379145",
+    "lat": "-34.520437",
+    "lon": "144.837915",
     "productClass": [
       7
     ]
@@ -331871,7 +331328,7 @@
   {
     "id": "283157",
     "name": "Hermidale Coach Stop",
-    "lat": "-31.54680695",
+    "lat": "-31.546807",
     "lon": "146.725961",
     "productClass": [
       7
@@ -331907,8 +331364,8 @@
   {
     "id": "2643122",
     "name": "Howlong Coach Stop",
-    "lat": "-35.9789451",
-    "lon": "146.6254538",
+    "lat": "-35.978945",
+    "lon": "146.625454",
     "productClass": [
       7
     ]
@@ -331916,8 +331373,8 @@
   {
     "id": "285041",
     "name": "Ilford Coach Stop",
-    "lat": "-32.9584116",
-    "lon": "149.8579338",
+    "lat": "-32.958412",
+    "lon": "149.857934",
     "productClass": [
       7
     ]
@@ -331925,8 +331382,8 @@
   {
     "id": "246638",
     "name": "Iluka Coach Stop",
-    "lat": "-29.40840853",
-    "lon": "153.3517852",
+    "lat": "-29.408409",
+    "lon": "153.351785",
     "productClass": [
       7
     ]
@@ -331934,7 +331391,7 @@
   {
     "id": "236056",
     "name": "Inverell Coach Stop",
-    "lat": "-29.77509713",
+    "lat": "-29.775097",
     "lon": "151.110654",
     "productClass": [
       7
@@ -331952,8 +331409,8 @@
   {
     "id": "2460722",
     "name": "Jackadgery Coach Stop",
-    "lat": "-29.5768256",
-    "lon": "152.5503996",
+    "lat": "-29.576826",
+    "lon": "152.5504",
     "productClass": [
       7
     ]
@@ -331961,8 +331418,8 @@
   {
     "id": "271612",
     "name": "Jerilderie Coach Stop",
-    "lat": "-35.35874078",
-    "lon": "145.7397589",
+    "lat": "-35.358741",
+    "lon": "145.739759",
     "productClass": [
       7
     ]
@@ -331979,8 +331436,8 @@
   {
     "id": "G26001",
     "name": "John James Hospital, Strickland Cr",
-    "lat": "-35.31847034",
-    "lon": "149.0957616",
+    "lat": "-35.31847",
+    "lon": "149.095762",
     "productClass": [
       1
     ]
@@ -331997,8 +331454,8 @@
   {
     "id": "284814",
     "name": "Kandos Coach Stop",
-    "lat": "-32.85896889",
-    "lon": "149.9696138",
+    "lat": "-32.858969",
+    "lon": "149.969614",
     "productClass": [
       7
     ]
@@ -332015,8 +331472,8 @@
   {
     "id": "27951301",
     "name": "Kelso Coach Stop",
-    "lat": "-33.41894478",
-    "lon": "149.6068197",
+    "lat": "-33.418945",
+    "lon": "149.60682",
     "productClass": [
       7
     ]
@@ -332051,8 +331508,8 @@
   {
     "id": "2487107",
     "name": "Kingscliff Coach Stop",
-    "lat": "-28.25557674",
-    "lon": "153.5753595",
+    "lat": "-28.255577",
+    "lon": "153.57536",
     "productClass": [
       7
     ]
@@ -332060,8 +331517,8 @@
   {
     "id": "280716",
     "name": "Koorawatha Coach Stop",
-    "lat": "-34.03885651",
-    "lon": "148.5544249",
+    "lat": "-34.038857",
+    "lon": "148.554425",
     "productClass": [
       7
     ]
@@ -332087,8 +331544,8 @@
   {
     "id": "2429651",
     "name": "Krambach Coach Stop",
-    "lat": "-32.05147155",
-    "lon": "152.2601679",
+    "lat": "-32.051472",
+    "lon": "152.260168",
     "productClass": [
       7
     ]
@@ -332106,7 +331563,7 @@
     "id": "267214",
     "name": "Lake Cargelligo Coach Stop",
     "lat": "-33.299112",
-    "lon": "146.3742219",
+    "lon": "146.374222",
     "productClass": [
       7
     ]
@@ -332114,8 +331571,8 @@
   {
     "id": "264912",
     "name": "Laurel Hill Coach Stop",
-    "lat": "-35.60415115",
-    "lon": "148.0937244",
+    "lat": "-35.604151",
+    "lon": "148.093724",
     "productClass": [
       7
     ]
@@ -332132,8 +331589,8 @@
   {
     "id": "270552",
     "name": "Leeton Town Coach Stop",
-    "lat": "-34.55719445",
-    "lon": "146.4109073",
+    "lat": "-34.557194",
+    "lon": "146.410907",
     "productClass": [
       7
     ]
@@ -332141,8 +331598,8 @@
   {
     "id": "2478676",
     "name": "Lennox Head Coach Stop",
-    "lat": "-28.79751721",
-    "lon": "153.5930451",
+    "lat": "-28.797517",
+    "lon": "153.593045",
     "productClass": [
       7
     ]
@@ -332150,8 +331607,8 @@
   {
     "id": "283412",
     "name": "Lightning Ridge Coach Stop",
-    "lat": "-29.42706513",
-    "lon": "147.9803366",
+    "lat": "-29.427065",
+    "lon": "147.980337",
     "productClass": [
       7
     ]
@@ -332159,8 +331616,8 @@
   {
     "id": "2324313",
     "name": "Limeburners Creek Coach Stop",
-    "lat": "-32.6056407",
-    "lon": "151.8957148",
+    "lat": "-32.605641",
+    "lon": "151.895715",
     "productClass": [
       7
     ]
@@ -332168,8 +331625,8 @@
   {
     "id": "24801093",
     "name": "Lismore Historic Railway Station",
-    "lat": "-28.8101255",
-    "lon": "153.2689283",
+    "lat": "-28.810126",
+    "lon": "153.268928",
     "productClass": [
       1
     ]
@@ -332177,7 +331634,7 @@
   {
     "id": "24801094",
     "name": "Lismore Transit Centre, Molesworth St",
-    "lat": "-28.80899634",
+    "lat": "-28.808996",
     "lon": "153.275582",
     "productClass": [
       1
@@ -332195,8 +331652,8 @@
   {
     "id": "236576",
     "name": "Llangothlin Coach Stop",
-    "lat": "-30.12907186",
-    "lon": "151.6845357",
+    "lat": "-30.129072",
+    "lon": "151.684536",
     "productClass": [
       7
     ]
@@ -332213,8 +331670,8 @@
   {
     "id": "265628",
     "name": "Lockhart Coach Stop",
-    "lat": "-35.22082493",
-    "lon": "146.7163812",
+    "lat": "-35.220825",
+    "lon": "146.716381",
     "productClass": [
       7
     ]
@@ -332231,8 +331688,8 @@
   {
     "id": "28001321",
     "name": "Lucknow Coach Stop",
-    "lat": "-33.34733926",
-    "lon": "149.1633967",
+    "lat": "-33.347339",
+    "lon": "149.163397",
     "productClass": [
       7
     ]
@@ -332240,8 +331697,8 @@
   {
     "id": "285040",
     "name": "Lue Coach Stop",
-    "lat": "-32.65622961",
-    "lon": "149.8461292",
+    "lat": "-32.65623",
+    "lon": "149.846129",
     "productClass": [
       7
     ]
@@ -332249,8 +331706,8 @@
   {
     "id": "279730",
     "name": "Lyndhurst Coach Stop",
-    "lat": "-33.67330561",
-    "lon": "149.0476548",
+    "lat": "-33.673306",
+    "lon": "149.047655",
     "productClass": [
       7
     ]
@@ -332276,8 +331733,8 @@
   {
     "id": "246373",
     "name": "Maclean Coach Stop",
-    "lat": "-29.45458483",
-    "lon": "153.1970841",
+    "lat": "-29.454585",
+    "lon": "153.197084",
     "productClass": [
       7
     ]
@@ -332294,8 +331751,8 @@
   {
     "id": "279223",
     "name": "Mandurama Coach Stop",
-    "lat": "-33.64882069",
-    "lon": "149.0754198",
+    "lat": "-33.648821",
+    "lon": "149.07542",
     "productClass": [
       7
     ]
@@ -332303,8 +331760,8 @@
   {
     "id": "286556",
     "name": "Manildra Coach Stop",
-    "lat": "-33.18647875",
-    "lon": "148.6944077",
+    "lat": "-33.186479",
+    "lon": "148.694408",
     "productClass": [
       7
     ]
@@ -332312,8 +331769,8 @@
   {
     "id": "234622",
     "name": "Manilla Coach Stop",
-    "lat": "-30.74964668",
-    "lon": "150.7209144",
+    "lat": "-30.749647",
+    "lon": "150.720914",
     "productClass": [
       7
     ]
@@ -332330,8 +331787,8 @@
   {
     "id": "271051",
     "name": "Mathoura Coach Stop",
-    "lat": "-35.81294053",
-    "lon": "144.9026724",
+    "lat": "-35.812941",
+    "lon": "144.902672",
     "productClass": [
       7
     ]
@@ -332339,8 +331796,8 @@
   {
     "id": "2652179",
     "name": "Matong Coach Stop",
-    "lat": "-34.7677688",
-    "lon": "146.9188383",
+    "lat": "-34.767769",
+    "lon": "146.918838",
     "productClass": [
       7
     ]
@@ -332348,7 +331805,7 @@
   {
     "id": "27951302",
     "name": "Meadow Flat Coach Stop",
-    "lat": "-33.43471866",
+    "lat": "-33.434719",
     "lon": "149.920718",
     "productClass": [
       7
@@ -332375,8 +331832,8 @@
   {
     "id": "284212",
     "name": "Mendooran Coach Stop",
-    "lat": "-31.82317043",
-    "lon": "149.1223328",
+    "lat": "-31.82317",
+    "lon": "149.122333",
     "productClass": [
       7
     ]
@@ -332393,8 +331850,8 @@
   {
     "id": "2548141",
     "name": "Merimbula Coach Stop",
-    "lat": "-36.88777238",
-    "lon": "149.9090148",
+    "lat": "-36.887772",
+    "lon": "149.909015",
     "productClass": [
       7
     ]
@@ -332411,7 +331868,7 @@
   {
     "id": "2620339",
     "name": "Michelago Coach Stop",
-    "lat": "-35.70265318",
+    "lat": "-35.702653",
     "lon": "149.15829",
     "productClass": [
       7
@@ -332429,8 +331886,8 @@
   {
     "id": "G44245",
     "name": "Mildura Base Hospital Stop 2",
-    "lat": "-34.1850685",
-    "lon": "142.1432098",
+    "lat": "-34.185069",
+    "lon": "142.14321",
     "productClass": [
       1
     ]
@@ -332438,8 +331895,8 @@
   {
     "id": "G17976",
     "name": "Mildura Station",
-    "lat": "-34.18172558",
-    "lon": "142.1627357",
+    "lat": "-34.181726",
+    "lon": "142.162736",
     "productClass": [
       1
     ]
@@ -332492,8 +331949,8 @@
   {
     "id": "273112",
     "name": "Moama Coach Stop",
-    "lat": "-36.11432111",
-    "lon": "144.7561331",
+    "lat": "-36.114321",
+    "lon": "144.756133",
     "productClass": [
       7
     ]
@@ -332501,7 +331958,7 @@
   {
     "id": "286684",
     "name": "Molong Historic Railway Station",
-    "lat": "-33.0926059",
+    "lat": "-33.092606",
     "lon": "148.871441",
     "productClass": [
       1
@@ -332510,8 +331967,8 @@
   {
     "id": "248378",
     "name": "Mooball Coach Stop",
-    "lat": "-28.44158861",
-    "lon": "153.4918646",
+    "lat": "-28.441589",
+    "lon": "153.491865",
     "productClass": [
       7
     ]
@@ -332537,8 +331994,8 @@
   {
     "id": "240036",
     "name": "Moree Town Coach Stop",
-    "lat": "-29.46124228",
-    "lon": "149.8403144",
+    "lat": "-29.461242",
+    "lon": "149.840314",
     "productClass": [
       7
     ]
@@ -332555,8 +332012,8 @@
   {
     "id": "2429649",
     "name": "Mount George turnoff Coach Stop",
-    "lat": "-31.89777505",
-    "lon": "152.3149381",
+    "lat": "-31.897775",
+    "lon": "152.314938",
     "productClass": [
       7
     ]
@@ -332564,8 +332021,8 @@
   {
     "id": "2790177",
     "name": "Mount Lambie Coach Stop",
-    "lat": "-33.45409374",
-    "lon": "149.9875627",
+    "lat": "-33.454094",
+    "lon": "149.987563",
     "productClass": [
       7
     ]
@@ -332582,8 +332039,8 @@
   {
     "id": "285042",
     "name": "Mudgee Station",
-    "lat": "-32.60108104",
-    "lon": "149.5876574",
+    "lat": "-32.601081",
+    "lon": "149.587657",
     "productClass": [
       1
     ]
@@ -332591,8 +332048,8 @@
   {
     "id": "285039",
     "name": "Mudgee Town Coach Stop",
-    "lat": "-32.59042509",
-    "lon": "149.5849225",
+    "lat": "-32.590425",
+    "lon": "149.584923",
     "productClass": [
       7
     ]
@@ -332618,8 +332075,8 @@
   {
     "id": "264729",
     "name": "Mulwala Coach Stop",
-    "lat": "-35.98917303",
-    "lon": "146.0052734",
+    "lat": "-35.989173",
+    "lon": "146.005273",
     "productClass": [
       7
     ]
@@ -332627,8 +332084,8 @@
   {
     "id": "2582143",
     "name": "Murrumbateman Coach Stop",
-    "lat": "-34.96917584",
-    "lon": "149.0306055",
+    "lat": "-34.969176",
+    "lon": "149.030606",
     "productClass": [
       7
     ]
@@ -332654,8 +332111,8 @@
   {
     "id": "2484133",
     "name": "Murwillumbah Historic Railway Station",
-    "lat": "-28.32987842",
-    "lon": "153.4024336",
+    "lat": "-28.329878",
+    "lon": "153.402434",
     "productClass": [
       1
     ]
@@ -332663,8 +332120,8 @@
   {
     "id": "272294",
     "name": "Muttama Coach Stop",
-    "lat": "-34.80414247",
-    "lon": "148.1179221",
+    "lat": "-34.804142",
+    "lon": "148.117922",
     "productClass": [
       7
     ]
@@ -332708,8 +332165,8 @@
   {
     "id": "282614",
     "name": "Nevertire Coach Stop",
-    "lat": "-31.83747419",
-    "lon": "147.7168366",
+    "lat": "-31.837474",
+    "lon": "147.716837",
     "productClass": [
       7
     ]
@@ -332727,8 +332184,8 @@
   {
     "id": "263123",
     "name": "Nimmitabel Coach Stop",
-    "lat": "-36.51357866",
-    "lon": "149.2837157",
+    "lat": "-36.513579",
+    "lon": "149.283716",
     "productClass": [
       7
     ]
@@ -332736,8 +332193,8 @@
   {
     "id": "282578",
     "name": "Nyngan Coach Stop",
-    "lat": "-31.56290971",
-    "lon": "147.1968688",
+    "lat": "-31.56291",
+    "lon": "147.196869",
     "productClass": [
       7
     ]
@@ -332754,8 +332211,8 @@
   {
     "id": "287524",
     "name": "Ootha Coach Stop",
-    "lat": "-33.12131148",
-    "lon": "147.4481061",
+    "lat": "-33.121311",
+    "lon": "147.448106",
     "productClass": [
       7
     ]
@@ -332772,8 +332229,8 @@
   {
     "id": "G300413",
     "name": "Palm Beach Coach Stop",
-    "lat": "-28.12063585",
-    "lon": "153.4722952",
+    "lat": "-28.120636",
+    "lon": "153.472295",
     "productClass": [
       7
     ]
@@ -332781,8 +332238,8 @@
   {
     "id": "246374",
     "name": "Palmers Island Public School, Yamba Rd",
-    "lat": "-29.42034906",
-    "lon": "153.2888482",
+    "lat": "-29.420349",
+    "lon": "153.288848",
     "productClass": [
       1
     ]
@@ -332790,8 +332247,8 @@
   {
     "id": "2549160",
     "name": "Pambula Coach Stop",
-    "lat": "-36.93029402",
-    "lon": "149.8751049",
+    "lat": "-36.930294",
+    "lon": "149.875105",
     "productClass": [
       7
     ]
@@ -332817,8 +332274,8 @@
   {
     "id": "286955",
     "name": "Peak Hill Coach Stop",
-    "lat": "-32.72561987",
-    "lon": "148.1910457",
+    "lat": "-32.72562",
+    "lon": "148.191046",
     "productClass": [
       7
     ]
@@ -332844,8 +332301,8 @@
   {
     "id": "2444412",
     "name": "Port Macquarie Coach Stop",
-    "lat": "-31.43436173",
-    "lon": "152.9071434",
+    "lat": "-31.434362",
+    "lon": "152.907143",
     "productClass": [
       7
     ]
@@ -332853,8 +332310,8 @@
   {
     "id": "284747",
     "name": "Portland Coach Stop",
-    "lat": "-33.35282593",
-    "lon": "149.9794443",
+    "lat": "-33.352826",
+    "lon": "149.979444",
     "productClass": [
       7
     ]
@@ -332862,8 +332319,8 @@
   {
     "id": "284746",
     "name": "Portland East Coach Stop",
-    "lat": "-33.35606068",
-    "lon": "149.9948625",
+    "lat": "-33.356061",
+    "lon": "149.994863",
     "productClass": [
       7
     ]
@@ -332871,8 +332328,8 @@
   {
     "id": "248968",
     "name": "Pottsville Coach Stop",
-    "lat": "-28.38454088",
-    "lon": "153.5670416",
+    "lat": "-28.384541",
+    "lon": "153.567042",
     "productClass": [
       7
     ]
@@ -332907,8 +332364,8 @@
   {
     "id": "27951303",
     "name": "Raglan Coach Stop",
-    "lat": "-33.42225318",
-    "lon": "149.6472597",
+    "lat": "-33.422253",
+    "lon": "149.64726",
     "productClass": [
       7
     ]
@@ -332916,8 +332373,8 @@
   {
     "id": "2324314",
     "name": "Raymond Terrace Coach Stop",
-    "lat": "-32.76430768",
-    "lon": "151.7438927",
+    "lat": "-32.764308",
+    "lon": "151.743893",
     "productClass": [
       7
     ]
@@ -332925,8 +332382,8 @@
   {
     "id": "2577241",
     "name": "Robertson Coach Stop",
-    "lat": "-34.58930722",
-    "lon": "150.5978025",
+    "lat": "-34.589307",
+    "lon": "150.597803",
     "productClass": [
       7
     ]
@@ -332934,8 +332391,8 @@
   {
     "id": "G16969",
     "name": "Robinvale Station",
-    "lat": "-34.58422713",
-    "lon": "142.7699567",
+    "lat": "-34.584227",
+    "lon": "142.769957",
     "productClass": [
       1
     ]
@@ -332961,8 +332418,8 @@
   {
     "id": "285038",
     "name": "Running Stream Coach Stop",
-    "lat": "-33.03152201",
-    "lon": "149.9008153",
+    "lat": "-33.031522",
+    "lon": "149.900815",
     "productClass": [
       7
     ]
@@ -332979,8 +332436,8 @@
   {
     "id": "284913",
     "name": "Rylstone Coach Stop",
-    "lat": "-32.79862051",
-    "lon": "149.9706678",
+    "lat": "-32.798621",
+    "lon": "149.970668",
     "productClass": [
       7
     ]
@@ -332988,8 +332445,8 @@
   {
     "id": "284912",
     "name": "Rylstone Hospital Coach Stop",
-    "lat": "-32.80377602",
-    "lon": "149.9745224",
+    "lat": "-32.803776",
+    "lon": "149.974522",
     "productClass": [
       7
     ]
@@ -333051,8 +332508,8 @@
   {
     "id": "2486281",
     "name": "South Tweed Heads Coach Stop",
-    "lat": "-28.19523671",
-    "lon": "153.5432006",
+    "lat": "-28.195237",
+    "lon": "153.543201",
     "productClass": [
       7
     ]
@@ -333069,8 +332526,8 @@
   {
     "id": "28001320",
     "name": "Spring Hill Coach Stop",
-    "lat": "-33.39880068",
-    "lon": "149.1525236",
+    "lat": "-33.398801",
+    "lon": "149.152524",
     "productClass": [
       7
     ]
@@ -333087,8 +332544,8 @@
   {
     "id": "272512",
     "name": "Stockinbingal Coach Stop",
-    "lat": "-34.50032267",
-    "lon": "147.8806896",
+    "lat": "-34.500323",
+    "lon": "147.88069",
     "productClass": [
       7
     ]
@@ -333096,8 +332553,8 @@
   {
     "id": "242297",
     "name": "Stratford Coach Stop",
-    "lat": "-32.11756882",
-    "lon": "151.9378434",
+    "lat": "-32.117569",
+    "lon": "151.937843",
     "productClass": [
       7
     ]
@@ -333114,8 +332571,8 @@
   {
     "id": "2425103",
     "name": "Stroud Coach Stop",
-    "lat": "-32.40397378",
-    "lon": "151.9675223",
+    "lat": "-32.403974",
+    "lon": "151.967522",
     "productClass": [
       7
     ]
@@ -333124,7 +332581,7 @@
     "id": "241533",
     "name": "Stroud Road Coach Stop",
     "lat": "-32.345128",
-    "lon": "151.9296226",
+    "lon": "151.929623",
     "productClass": [
       7
     ]
@@ -333141,7 +332598,7 @@
   {
     "id": "2481159",
     "name": "Suffolk Park Coach Stop",
-    "lat": "-28.68751157",
+    "lat": "-28.687512",
     "lon": "153.608081",
     "productClass": [
       7
@@ -333150,8 +332607,8 @@
   {
     "id": "G42171",
     "name": "Surfers Paradise Coach Stop",
-    "lat": "-27.9970199",
-    "lon": "153.4285219",
+    "lat": "-27.99702",
+    "lon": "153.428522",
     "productClass": [
       7
     ]
@@ -333231,8 +332688,8 @@
   {
     "id": "266617",
     "name": "Temora Coach Stop",
-    "lat": "-34.44685956",
-    "lon": "147.5340188",
+    "lat": "-34.44686",
+    "lon": "147.534019",
     "productClass": [
       7
     ]
@@ -333240,8 +332697,8 @@
   {
     "id": "237213",
     "name": "Tenterfield Coach Stop",
-    "lat": "-29.05548315",
-    "lon": "152.0195488",
+    "lat": "-29.055483",
+    "lon": "152.019549",
     "productClass": [
       7
     ]
@@ -333267,8 +332724,8 @@
   {
     "id": "23691",
     "name": "Tingha Coach Stop",
-    "lat": "-29.95594856",
-    "lon": "151.2119088",
+    "lat": "-29.955949",
+    "lon": "151.211909",
     "productClass": [
       7
     ]
@@ -333276,8 +332733,8 @@
   {
     "id": "271425",
     "name": "Tocumwal Coach Stop",
-    "lat": "-35.81180484",
-    "lon": "145.5674575",
+    "lat": "-35.811805",
+    "lon": "145.567458",
     "productClass": [
       7
     ]
@@ -333285,8 +332742,8 @@
   {
     "id": "286954",
     "name": "Tomingley Coach Stop",
-    "lat": "-32.57132382",
-    "lon": "148.2219291",
+    "lat": "-32.571324",
+    "lon": "148.221929",
     "productClass": [
       7
     ]
@@ -333294,8 +332751,8 @@
   {
     "id": "282339",
     "name": "Trangie Coach Stop",
-    "lat": "-32.03156332",
-    "lon": "147.9846331",
+    "lat": "-32.031563",
+    "lon": "147.984633",
     "productClass": [
       7
     ]
@@ -333303,8 +332760,8 @@
   {
     "id": "266930",
     "name": "Tullibigeal Coach Stop",
-    "lat": "-33.42152631",
-    "lon": "146.7281466",
+    "lat": "-33.421526",
+    "lon": "146.728147",
     "productClass": [
       7
     ]
@@ -333312,8 +332769,8 @@
   {
     "id": "265324",
     "name": "Tumbarumba Coach Stop",
-    "lat": "-35.77588523",
-    "lon": "148.0092226",
+    "lat": "-35.775885",
+    "lon": "148.009223",
     "productClass": [
       7
     ]
@@ -333321,8 +332778,8 @@
   {
     "id": "272952",
     "name": "Tumblong Coach Stop",
-    "lat": "-35.13605721",
-    "lon": "148.0097478",
+    "lat": "-35.136057",
+    "lon": "148.009748",
     "productClass": [
       7
     ]
@@ -333330,8 +332787,8 @@
   {
     "id": "272025",
     "name": "Tumut Coach Stop",
-    "lat": "-35.30140474",
-    "lon": "148.2226609",
+    "lat": "-35.301405",
+    "lon": "148.222661",
     "productClass": [
       7
     ]
@@ -333339,8 +332796,8 @@
   {
     "id": "248593",
     "name": "Tweed Mall, Wharf St",
-    "lat": "-28.1721485",
-    "lon": "153.5433827",
+    "lat": "-28.172149",
+    "lon": "153.543383",
     "productClass": [
       1
     ]
@@ -333348,8 +332805,8 @@
   {
     "id": "2460721",
     "name": "Tyndale Coach Stop",
-    "lat": "-29.56492167",
-    "lon": "153.1431798",
+    "lat": "-29.564922",
+    "lon": "153.14318",
     "productClass": [
       7
     ]
@@ -333366,8 +332823,8 @@
   {
     "id": "266929",
     "name": "Ungarie Coach Stop",
-    "lat": "-33.63923008",
-    "lon": "146.9740016",
+    "lat": "-33.63923",
+    "lon": "146.974002",
     "productClass": [
       7
     ]
@@ -333375,8 +332832,8 @@
   {
     "id": "234621",
     "name": "Upper Manilla Coach Stop",
-    "lat": "-30.63251929",
-    "lon": "150.6719051",
+    "lat": "-30.632519",
+    "lon": "150.671905",
     "productClass": [
       7
     ]
@@ -333393,8 +332850,8 @@
   {
     "id": "264517",
     "name": "Urana Coach Stop",
-    "lat": "-35.33043216",
-    "lon": "146.2657684",
+    "lat": "-35.330432",
+    "lon": "146.265768",
     "productClass": [
       7
     ]
@@ -333447,17 +332904,26 @@
   {
     "id": "283212",
     "name": "Walgett Coach Stop",
-    "lat": "-30.02370475",
-    "lon": "148.1176234",
+    "lat": "-30.023705",
+    "lon": "148.117623",
     "productClass": [
       7
     ]
   },
   {
+    "id": "242020",
+    "name": "Wallarobba Station",
+    "lat": "-32.496118",
+    "lon": "151.695624",
+    "productClass": [
+      1
+    ]
+  },
+  {
     "id": "258812",
     "name": "Wallendbeen Coach Stop",
-    "lat": "-34.52920474",
-    "lon": "148.1622965",
+    "lat": "-34.529205",
+    "lon": "148.162297",
     "productClass": [
       7
     ]
@@ -333492,8 +332958,8 @@
   {
     "id": "2477433",
     "name": "Wardell Coach Stop",
-    "lat": "-28.95019831",
-    "lon": "153.4651984",
+    "lat": "-28.950198",
+    "lon": "153.465198",
     "productClass": [
       7
     ]
@@ -333501,8 +332967,8 @@
   {
     "id": "242298",
     "name": "Wards River Coach Stop",
-    "lat": "-32.22074764",
-    "lon": "151.9370588",
+    "lat": "-32.220748",
+    "lon": "151.937059",
     "productClass": [
       7
     ]
@@ -333510,8 +332976,8 @@
   {
     "id": "240212",
     "name": "Warialda Coach Stop",
-    "lat": "-29.5421778",
-    "lon": "150.5703245",
+    "lat": "-29.542178",
+    "lon": "150.570325",
     "productClass": [
       7
     ]
@@ -333519,8 +332985,8 @@
   {
     "id": "240213",
     "name": "Warialda Rail Coach Stop",
-    "lat": "-29.58160878",
-    "lon": "150.5372301",
+    "lat": "-29.581609",
+    "lon": "150.53723",
     "productClass": [
       7
     ]
@@ -333528,8 +332994,8 @@
   {
     "id": "282458",
     "name": "Warren Coach Stop",
-    "lat": "-31.70100372",
-    "lon": "147.8350175",
+    "lat": "-31.701004",
+    "lon": "147.835018",
     "productClass": [
       7
     ]
@@ -333546,8 +333012,8 @@
   {
     "id": "238827",
     "name": "Wee Waa Coach Stop",
-    "lat": "-30.22480546",
-    "lon": "149.4447636",
+    "lat": "-30.224805",
+    "lon": "149.444764",
     "productClass": [
       7
     ]
@@ -333582,8 +333048,8 @@
   {
     "id": "267113",
     "name": "West Wyalong Coach Stop",
-    "lat": "-33.92379016",
-    "lon": "147.2052574",
+    "lat": "-33.92379",
+    "lon": "147.205257",
     "productClass": [
       7
     ]
@@ -333601,8 +333067,8 @@
   {
     "id": "270551",
     "name": "Whitton Coach Stop",
-    "lat": "-34.5177268",
-    "lon": "146.1828615",
+    "lat": "-34.517727",
+    "lon": "146.182862",
     "productClass": [
       7
     ]
@@ -333610,8 +333076,8 @@
   {
     "id": "283613",
     "name": "Wilcannia Coach Stop",
-    "lat": "-31.55819114",
-    "lon": "143.3777038",
+    "lat": "-31.558191",
+    "lon": "143.377704",
     "productClass": [
       7
     ]
@@ -333646,8 +333112,8 @@
   {
     "id": "2429650",
     "name": "Wingham Town Coach Stop",
-    "lat": "-31.86918327",
-    "lon": "152.3745754",
+    "lat": "-31.869183",
+    "lon": "152.374575",
     "productClass": [
       7
     ]
@@ -333664,7 +333130,7 @@
   {
     "id": "2477434",
     "name": "Wollongbar Coach Stop",
-    "lat": "-28.82599501",
+    "lat": "-28.825995",
     "lon": "153.414798",
     "productClass": [
       7
@@ -333682,8 +333148,8 @@
   {
     "id": "2550747",
     "name": "Wolumla Coach Stop",
-    "lat": "-36.83006102",
-    "lon": "149.8133342",
+    "lat": "-36.830061",
+    "lon": "149.813334",
     "productClass": [
       7
     ]
@@ -333691,8 +333157,8 @@
   {
     "id": "272920",
     "name": "Wondalga Coach Stop",
-    "lat": "-35.4085383",
-    "lon": "148.1210965",
+    "lat": "-35.408538",
+    "lon": "148.121097",
     "productClass": [
       7
     ]
@@ -333700,8 +333166,8 @@
   {
     "id": "247297",
     "name": "Woodburn Coach Stop",
-    "lat": "-29.07128587",
-    "lon": "153.3439139",
+    "lat": "-29.071286",
+    "lon": "153.343914",
     "productClass": [
       7
     ]
@@ -333709,7 +333175,7 @@
   {
     "id": "279324",
     "name": "Woodstock Coach Stop",
-    "lat": "-33.74367479",
+    "lat": "-33.743675",
     "lon": "148.84829",
     "productClass": [
       7
@@ -333727,8 +333193,8 @@
   {
     "id": "267112",
     "name": "Wyalong Coach Stop",
-    "lat": "-33.92591426",
-    "lon": "147.2424048",
+    "lat": "-33.925914",
+    "lon": "147.242405",
     "productClass": [
       7
     ]
@@ -333736,8 +333202,8 @@
   {
     "id": "246454",
     "name": "Yamba Coach Stop",
-    "lat": "-29.43823411",
-    "lon": "153.3566291",
+    "lat": "-29.438234",
+    "lon": "153.356629",
     "productClass": [
       7
     ]
@@ -333754,8 +333220,8 @@
   {
     "id": "270312",
     "name": "Yanco Coach Stop",
-    "lat": "-34.60398307",
-    "lon": "146.4098246",
+    "lat": "-34.603983",
+    "lon": "146.409825",
     "productClass": [
       7
     ]
@@ -333763,8 +333229,8 @@
   {
     "id": "287525",
     "name": "Yarrabandai Coach Stop",
-    "lat": "-33.12879161",
-    "lon": "147.5768836",
+    "lat": "-33.128792",
+    "lon": "147.576884",
     "productClass": [
       7
     ]
@@ -333772,8 +333238,8 @@
   {
     "id": "G37630",
     "name": "Yarrawonga Coach Stop",
-    "lat": "-36.01313305",
-    "lon": "146.0048837",
+    "lat": "-36.013133",
+    "lon": "146.004884",
     "productClass": [
       7
     ]
@@ -333781,8 +333247,8 @@
   {
     "id": "235825",
     "name": "Yarrowyck Coach Stop",
-    "lat": "-30.47557807",
-    "lon": "151.3762719",
+    "lat": "-30.475578",
+    "lon": "151.376272",
     "productClass": [
       7
     ]
@@ -333799,8 +333265,8 @@
   {
     "id": "2582142",
     "name": "Yass Town Coach Stop",
-    "lat": "-34.83993249",
-    "lon": "148.9107249",
+    "lat": "-34.839932",
+    "lon": "148.910725",
     "productClass": [
       7
     ]
@@ -333808,8 +333274,8 @@
   {
     "id": "2681123",
     "name": "Yenda Coach Stop",
-    "lat": "-34.25007128",
-    "lon": "146.1950256",
+    "lat": "-34.250071",
+    "lon": "146.195026",
     "productClass": [
       7
     ]
@@ -333826,8 +333292,8 @@
   {
     "id": "27951300",
     "name": "Yetholme Coach Stop",
-    "lat": "-33.44649062",
-    "lon": "149.8291017",
+    "lat": "-33.446491",
+    "lon": "149.829102",
     "productClass": [
       7
     ]
@@ -333835,8 +333301,8 @@
   {
     "id": "259455",
     "name": "Young Coach Stop",
-    "lat": "-34.31145951",
-    "lon": "148.2975546",
+    "lat": "-34.31146",
+    "lon": "148.297555",
     "productClass": [
       7
     ]
