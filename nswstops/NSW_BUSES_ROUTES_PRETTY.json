@@ -1,6 +1,6 @@
 {
   "transport_mode": "Buses",
-  "generated_at": "2026-12-12T06:21:18.624191496Z",
+  "generated_at": "2026-12-16T21:32:10.676718305Z",
   "routes": {
     "160": [
       {
@@ -43796,97 +43796,6 @@
         ]
       }
     ],
-    "2283": [
-      {
-        "route_id": "2450_2283",
-        "route_name": "Merewether High School to Lions Park",
-        "trips": [
-          {
-            "trip_id": "2791150",
-            "headsign": "Merewether High School to Lions Park",
-            "stop_ids": [
-              "229255",
-              "229217",
-              "229260",
-              "229218",
-              "229223",
-              "229264",
-              "230530",
-              "230531",
-              "230515",
-              "2299130",
-              "2299122",
-              "2299124",
-              "229925",
-              "2299106",
-              "229926",
-              "229927",
-              "230443",
-              "232219",
-              "232273",
-              "232211",
-              "2322119",
-              "2322167",
-              "2322121",
-              "232260",
-              "2322160",
-              "232242",
-              "232270",
-              "232271",
-              "232272",
-              "2323262",
-              "232318",
-              "2323118",
-              "232377",
-              "232356",
-              "232357",
-              "232358",
-              "232359",
-              "232360",
-              "232026",
-              "232027",
-              "232028",
-              "232029",
-              "232014",
-              "232033",
-              "232034",
-              "232035",
-              "232036",
-              "232037",
-              "2320199",
-              "2320371",
-              "2320372",
-              "2320382",
-              "2320249",
-              "2320212",
-              "232057",
-              "2320211",
-              "232058",
-              "2320177",
-              "2320178",
-              "2320179",
-              "2320180",
-              "2320181",
-              "2320182",
-              "2320183",
-              "2320163",
-              "2320236",
-              "2320393",
-              "2320246",
-              "232170",
-              "232132",
-              "2321104",
-              "232134",
-              "232171",
-              "233431",
-              "233422",
-              "233413",
-              "233530"
-            ]
-          }
-        ]
-      }
-    ],
     "2331": [
       {
         "route_id": "2450_2331",
@@ -66979,62 +66888,6 @@
             ]
           }
         ]
-      },
-      {
-        "route_id": "2507_2",
-        "route_name": "Glebe to Sydney Olympic Park via Hunters Hill",
-        "trips": [
-          {
-            "trip_id": "2591375",
-            "headsign": "Glebe to Sydney Olympic Park via Hunters Hill",
-            "stop_ids": [
-              "203775",
-              "203722",
-              "203738",
-              "203815",
-              "203921",
-              "203923",
-              "204718",
-              "204721",
-              "211025",
-              "211027",
-              "211079",
-              "211143",
-              "211145",
-              "2111101",
-              "211284",
-              "2112129",
-              "2112136",
-              "213813",
-              "212769"
-            ]
-          },
-          {
-            "trip_id": "2551172",
-            "headsign": "Sydney Olympic Park to Glebe via Hunters Hill",
-            "stop_ids": [
-              "212769",
-              "213845",
-              "2112137",
-              "2112128",
-              "211282",
-              "2111102",
-              "211114",
-              "211117",
-              "211161",
-              "211019",
-              "211021",
-              "204713",
-              "204716",
-              "203913",
-              "203916",
-              "203812",
-              "203713",
-              "203715",
-              "203775"
-            ]
-          }
-        ]
       }
     ],
     "S351": [
@@ -73059,56 +72912,6 @@
             ]
           }
         ]
-      },
-      {
-        "route_id": "2510_6",
-        "route_name": "Sutherland to Sydney Olympic Park",
-        "trips": [
-          {
-            "trip_id": "2546392",
-            "headsign": "Sutherland to Sydney Olympic Park",
-            "stop_ids": [
-              "2232202",
-              "2232207",
-              "223490",
-              "223451",
-              "223453",
-              "223444",
-              "223476",
-              "223479",
-              "223480",
-              "221189",
-              "221115",
-              "220011",
-              "2200361",
-              "2200363",
-              "219947",
-              "212777"
-            ]
-          },
-          {
-            "trip_id": "1911800",
-            "headsign": "Sydney Olympic Park to Sutherland",
-            "stop_ids": [
-              "212777",
-              "2199145",
-              "2200147",
-              "2200361",
-              "220023",
-              "2211107",
-              "221158",
-              "2234229",
-              "2234163",
-              "2234166",
-              "2234193",
-              "223446",
-              "223448",
-              "223449",
-              "2232130",
-              "2232264"
-            ]
-          }
-        ]
       }
     ],
     "65": [
@@ -73511,56 +73314,6 @@
               "250033",
               "250034",
               "250081"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "2510_7",
-        "route_name": "Cronulla to Sydney Olympic Park",
-        "trips": [
-          {
-            "trip_id": "2687308",
-            "headsign": "Cronulla to Sydney Olympic Park",
-            "stop_ids": [
-              "223070",
-              "222933",
-              "222895",
-              "222873",
-              "222878",
-              "222483",
-              "222495",
-              "222162",
-              "222150",
-              "2220298",
-              "220925",
-              "2196260",
-              "219561",
-              "2190226",
-              "2190174",
-              "212775"
-            ]
-          },
-          {
-            "trip_id": "2805954",
-            "headsign": "Sydney Olympic Park to Cronulla",
-            "stop_ids": [
-              "212775",
-              "2190218",
-              "2190225",
-              "219554",
-              "2196260",
-              "220916",
-              "2220298",
-              "222134",
-              "2221136",
-              "222450",
-              "222480",
-              "222867",
-              "222872",
-              "222814",
-              "222943",
-              "223070"
             ]
           }
         ]
@@ -74240,7 +73993,7 @@
         "route_name": "Dural to Sydney Olympic Park via Telopea Shops",
         "trips": [
           {
-            "trip_id": "2730682",
+            "trip_id": "2742836",
             "headsign": "Dural to Sydney Olympic Park via Telopea Shops",
             "stop_ids": [
               "215898",
@@ -74263,7 +74016,7 @@
             ]
           },
           {
-            "trip_id": "2725514",
+            "trip_id": "2742842",
             "headsign": "Sydney Olympic Park to Dural via Telopea Shops",
             "stop_ids": [
               "212774",
@@ -96222,9 +95975,35 @@
         "route_name": "Corrimal to Bulli (Loop Service)",
         "trips": [
           {
-            "trip_id": "2688300",
+            "trip_id": "2776282",
             "headsign": "Corrimal to Bulli (Loop Service)",
             "stop_ids": [
+              "2500301",
+              "250028",
+              "250029",
+              "2500326",
+              "2500317",
+              "2500314",
+              "250014",
+              "250015",
+              "250016",
+              "250017",
+              "250018",
+              "2519119",
+              "251911",
+              "251912",
+              "251913",
+              "251914",
+              "251915",
+              "251916",
+              "251917",
+              "251918",
+              "251919",
+              "251920",
+              "251818",
+              "251819",
+              "2518102",
+              "2518136",
               "2518119",
               "2518105",
               "2518118",
@@ -96274,33 +96053,7 @@
               "2518110",
               "2518111",
               "2518112",
-              "251817",
-              "251826",
-              "251827",
-              "251828",
-              "251921",
-              "251922",
-              "251923",
-              "251924",
-              "251925",
-              "251926",
-              "251927",
-              "251928",
-              "251929",
-              "251930",
-              "250039",
-              "250040",
-              "250041",
-              "2500324",
-              "250043",
-              "2500374",
-              "250011",
-              "2500328",
-              "250033",
-              "250034",
-              "2500410",
-              "2500301",
-              "250028"
+              "251817"
             ]
           }
         ]
@@ -96421,7 +96174,7 @@
         "route_name": "Smith's Hill HS to Bulli via Corrimal",
         "trips": [
           {
-            "trip_id": "2670972",
+            "trip_id": "2671040",
             "headsign": "Smith's Hill HS to Bulli via Corrimal",
             "stop_ids": [
               "2500316",
@@ -96440,34 +96193,7 @@
               "251920",
               "251818",
               "251819",
-              "2518102",
-              "2518119",
-              "2518105",
-              "2518118",
-              "2518117",
-              "2518115",
-              "2518114",
-              "2518113",
-              "251767",
-              "251772",
-              "251783",
-              "251742",
-              "251743",
-              "251744",
-              "251759",
-              "251760",
-              "251766",
-              "251729",
-              "251617",
-              "251618",
-              "251619",
-              "251632",
-              "251633",
-              "251635",
-              "251636",
-              "251637",
-              "251638",
-              "251639"
+              "2518102"
             ]
           }
         ]
@@ -96563,7 +96289,7 @@
         "route_name": "Bellambi to Keira High and Wollongong High",
         "trips": [
           {
-            "trip_id": "2670930",
+            "trip_id": "2671144",
             "headsign": "Keira High and Wollongong High to Bellambi",
             "stop_ids": [
               "2519119",
@@ -97201,7 +96927,7 @@
         "route_name": "Central Railway Square to Green Square (Loop Service)",
         "trips": [
           {
-            "trip_id": "2660110",
+            "trip_id": "2812664",
             "headsign": "Central Railway Square to Green Square (Loop Service)",
             "stop_ids": [
               "200062",
@@ -97218,11 +96944,13 @@
               "201734",
               "201744",
               "201745",
-              "201760",
+              "201731",
+              "201718",
               "201750",
               "201733",
               "201735",
               "201736",
+              "201774",
               "201738",
               "201755",
               "201624",
@@ -140784,7 +140512,7 @@
         "route_name": "St Marys School to Blacksmiths",
         "trips": [
           {
-            "trip_id": "2806093",
+            "trip_id": "2806098",
             "headsign": "St. Marys High, Gateshead to Soldiers Rd & Karog St",
             "stop_ids": [
               "229034",
@@ -156326,7 +156054,7 @@
             ]
           },
           {
-            "trip_id": "2805014",
+            "trip_id": "2805024",
             "headsign": "Leppington to Campbelltown Hospital via Oran Park",
             "stop_ids": [
               "217938",
@@ -158703,27 +158431,6 @@
         "route_name": "North Lambton to Callaghan College Wallsend Campus",
         "trips": [
           {
-            "trip_id": "2715527",
-            "headsign": "Callaghan College, Wallsend Campus to Percy & George St",
-            "stop_ids": [
-              "2287352",
-              "2287183",
-              "2287182",
-              "2287173",
-              "2287172",
-              "2287169",
-              "2287156",
-              "229918",
-              "229934",
-              "229935",
-              "229937",
-              "229938",
-              "229939",
-              "229940",
-              "229958"
-            ]
-          },
-          {
             "trip_id": "2626026",
             "headsign": "Percy & George St to Callaghan College, Wallsend Campus",
             "stop_ids": [
@@ -160296,7 +160003,7 @@
         "route_name": "Callaghan College Wallsend Campus to Shortland",
         "trips": [
           {
-            "trip_id": "2626015",
+            "trip_id": "2715966",
             "headsign": "Callaghan College, Wallsend Campus to Marton St, Shortland",
             "stop_ids": [
               "2287352",
@@ -208821,7 +208528,7 @@
         "route_name": "Hills Showground to Sydney Olympic Park via Baulkham Hills Junction",
         "trips": [
           {
-            "trip_id": "2725449",
+            "trip_id": "2742849",
             "headsign": "Hills Showground to Sydney Olympic Park via Baulkham Hills Junction",
             "stop_ids": [
               "2154399",
@@ -215458,9 +215165,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208218",
               "208219",
               "208220",
@@ -246747,7 +246452,7 @@
         "route_name": "Eastgardens to Rosebery (Loop Service)",
         "trips": [
           {
-            "trip_id": "2802372",
+            "trip_id": "2802564",
             "headsign": "Eastgardens to Rosebery (Loop Service)",
             "stop_ids": [
               "203513",
@@ -248133,7 +247838,7 @@
             ]
           },
           {
-            "trip_id": "2802241",
+            "trip_id": "2802248",
             "headsign": "Sydney Airport Domestic to Bondi Junction",
             "stop_ids": [
               "202067",
@@ -249791,7 +249496,7 @@
         "route_name": "Little Bay to City Museum (Loop Service)",
         "trips": [
           {
-            "trip_id": "2791431",
+            "trip_id": "2645878",
             "headsign": "Little Bay to City Museum (Loop Service)",
             "stop_ids": [
               "203525",
@@ -249806,7 +249511,6 @@
               "203285",
               "203215",
               "203351",
-              "2000191",
               "2000283",
               "2000167",
               "2000320",
@@ -249894,7 +249598,7 @@
         "route_name": "La Perouse to City Museum (Express Service)",
         "trips": [
           {
-            "trip_id": "2791421",
+            "trip_id": "2645875",
             "headsign": "La Perouse to City Museum (Express Service)",
             "stop_ids": [
               "203572",
@@ -249906,7 +249610,6 @@
               "203253",
               "203254",
               "203290",
-              "2000191",
               "2000283",
               "2000167",
               "2000320",
@@ -250311,60 +250014,6 @@
               "2036116",
               "2036117",
               "2036119"
-            ]
-          }
-        ]
-      }
-    ],
-    "4": [
-      {
-        "route_id": "2509_4",
-        "route_name": "Maroubra Beach to Sydney Olympic Park",
-        "trips": [
-          {
-            "trip_id": "2804771",
-            "headsign": "Maroubra Beach to Sydney Olympic Park",
-            "stop_ids": [
-              "203595",
-              "2035146",
-              "203577",
-              "203580",
-              "203551",
-              "203552",
-              "202042",
-              "2216124",
-              "2216140",
-              "221674",
-              "2207166",
-              "2207184",
-              "2208125",
-              "219411",
-              "213347",
-              "2135206",
-              "212739"
-            ]
-          },
-          {
-            "trip_id": "2804813",
-            "headsign": "Sydney Olympic Park to Maroubra Beach",
-            "stop_ids": [
-              "212771",
-              "2135205",
-              "213314",
-              "219417",
-              "220614",
-              "2207121",
-              "2207170",
-              "2216165",
-              "2216138",
-              "2216120",
-              "202046",
-              "203553",
-              "203525",
-              "203581",
-              "203584",
-              "2035152",
-              "203560"
             ]
           }
         ]
@@ -258510,7 +258159,7 @@
         "route_name": "Bankstown to Hurstville via Padstow",
         "trips": [
           {
-            "trip_id": "2663025",
+            "trip_id": "2672162",
             "headsign": "Bankstown to Hurstville via Padstow",
             "stop_ids": [
               "2200112",
@@ -267572,70 +267221,6 @@
         ]
       }
     ],
-    "1B": [
-      {
-        "route_id": "2514_1B",
-        "route_name": "Warriewood to Sydney Olympic Park",
-        "trips": [
-          {
-            "trip_id": "2750718",
-            "headsign": "Sydney Olympic Park to Warriewood",
-            "stop_ids": [
-              "212767",
-              "213854",
-              "213845",
-              "211269",
-              "2112247",
-              "2112234",
-              "211396",
-              "2113206",
-              "2113207",
-              "2073135",
-              "207319",
-              "207544",
-              "2075114",
-              "2075120",
-              "207548",
-              "208450",
-              "210163",
-              "210395",
-              "210339",
-              "210378",
-              "210380",
-              "210143"
-            ]
-          },
-          {
-            "trip_id": "2767507",
-            "headsign": "Warriewood to Sydney Olympic Park",
-            "stop_ids": [
-              "210120",
-              "210320",
-              "210321",
-              "210339",
-              "2103102",
-              "2101100",
-              "208450",
-              "207554",
-              "2075109",
-              "2075111",
-              "207558",
-              "2073134",
-              "2073148",
-              "2113201",
-              "2113202",
-              "211398",
-              "211263",
-              "2112208",
-              "211268",
-              "213813",
-              "213855",
-              "212767"
-            ]
-          }
-        ]
-      }
-    ],
     "210": [
       {
         "route_id": "2514_210",
@@ -271515,9 +271100,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208218",
               "208219",
               "208220",
@@ -273462,9 +273045,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208219",
               "208220",
               "208221",
@@ -273579,9 +273160,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208219",
               "208220",
               "208221",
@@ -274039,9 +273618,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208218",
               "208219",
               "208220",
@@ -274564,9 +274141,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208218",
               "208219",
               "208220",
@@ -274966,9 +274541,7 @@
               "208212",
               "208213",
               "208214",
-              "208215",
               "208216",
-              "208217",
               "208218",
               "208219",
               "208220",
@@ -301407,6 +300980,34 @@
         ]
       }
     ],
+    "33T8": [
+      {
+        "route_id": "7016_33T8",
+        "route_name": "Glenfield, Revesby, Padstow, Sydenham and return",
+        "trips": [
+          {
+            "trip_id": "2814242",
+            "headsign": "Glenfield, Revesby, Padstow, Sydenham",
+            "stop_ids": [
+              "216711",
+              "221281",
+              "221115",
+              "220439"
+            ]
+          },
+          {
+            "trip_id": "2332253",
+            "headsign": "Sydenham, Padstow,  Revesby, Glenfield",
+            "stop_ids": [
+              "220421",
+              "2211107",
+              "221261",
+              "216712"
+            ]
+          }
+        ]
+      }
+    ],
     "10HU": [
       {
         "route_id": "7024_10HU",
@@ -301439,7 +301040,7 @@
         "route_name": "Muswellbrook, then all stations to Maitland and return",
         "trips": [
           {
-            "trip_id": "2713824",
+            "trip_id": "2711150",
             "headsign": "Maitland, then all stations to Muswellbrook",
             "stop_ids": [
               "232021",
@@ -301460,6 +301061,138 @@
               "233414",
               "232136",
               "232021"
+            ]
+          }
+        ]
+      }
+    ],
+    "19HU": [
+      {
+        "route_id": "7024_19HU",
+        "route_name": "Dungog all stations to Maitland, Victoria Street, then all stations to Beresfield, Warabrook, then all stations to Newcastle Interchange and return",
+        "trips": [
+          {
+            "trip_id": "2712502",
+            "headsign": "Dungog all stations to Maitland, Victoria Street, then all stations to Beresfield, Warabrook, then all stations to Newcastle Interchange",
+            "stop_ids": [
+              "242012",
+              "242054",
+              "242016",
+              "242018",
+              "242055",
+              "242122",
+              "2320406",
+              "2320281",
+              "232021",
+              "232321",
+              "232329",
+              "232241",
+              "2322210",
+              "230814",
+              "229811",
+              "229638",
+              "230234"
+            ]
+          }
+        ]
+      }
+    ],
+    "1HU": [
+      {
+        "route_id": "7024_1HU",
+        "route_name": "Telarah, all stations to Newcastle Interchange and return",
+        "trips": [
+          {
+            "trip_id": "2712528",
+            "headsign": "Newcastle Interchange, then all stations to Telarah",
+            "stop_ids": [
+              "230246",
+              "229638",
+              "229842",
+              "230813",
+              "230760",
+              "2322119",
+              "2322208",
+              "2322209",
+              "232241",
+              "232329",
+              "232321",
+              "2323263",
+              "2320407",
+              "232021",
+              "2320281"
+            ]
+          },
+          {
+            "trip_id": "2712519",
+            "headsign": "Telarah, then all stations to Newcastle Interchange",
+            "stop_ids": [
+              "2320281",
+              "232021",
+              "232012",
+              "2323263",
+              "232321",
+              "232329",
+              "232241",
+              "2322210",
+              "2322207",
+              "232213",
+              "230760",
+              "230814",
+              "229811",
+              "229638",
+              "230234"
+            ]
+          }
+        ]
+      }
+    ],
+    "28HU": [
+      {
+        "route_id": "7024_28HU",
+        "route_name": "Muswellbrook, All to Maitland, then Victoria Street All to Beresfield, then Warabrook All to Newcastle and return",
+        "trips": [
+          {
+            "trip_id": "2713806",
+            "headsign": "Muswellbrook, All to Maitland, then Victoria Street All to Beresfield, then Warabrook All to Newcastle",
+            "stop_ids": [
+              "233320",
+              "233012",
+              "233539",
+              "233414",
+              "232136",
+              "232021",
+              "232321",
+              "232329",
+              "232241",
+              "2322210",
+              "230814",
+              "229811",
+              "229638",
+              "230234"
+            ]
+          }
+        ]
+      }
+    ],
+    "4HU": [
+      {
+        "route_id": "7024_4HU",
+        "route_name": "Dungog, then all stations to Maitland and return",
+        "trips": [
+          {
+            "trip_id": "2712206",
+            "headsign": "Maitland, then all stations to Dungog",
+            "stop_ids": [
+              "232021",
+              "2320281",
+              "2320406",
+              "242125",
+              "242055",
+              "242018",
+              "242016",
+              "242054",
+              "242012"
             ]
           }
         ]
@@ -301613,19 +301346,16 @@
         ]
       }
     ],
-    "12T9": [
+    "44T2": [
       {
-        "route_id": "7057_12T9",
-        "route_name": "Unknown Long Name",
+        "route_id": "7054_44T2",
+        "route_name": "Strathfield, then all stations to Stanmore, Central and return",
         "trips": [
           {
-            "trip_id": "2803722",
-            "headsign": "Unknown",
+            "trip_id": "2676509",
+            "headsign": "Central, Stanmore, then all stations to Strathfield",
             "stop_ids": [
               "200039",
-              "201646",
-              "204320",
-              "204211",
               "204811",
               "204912",
               "204927",
@@ -301633,10 +301363,51 @@
               "2131110",
               "213275",
               "213466",
-              "213511",
-              "213718",
-              "213835",
-              "2138109"
+              "213511"
+            ]
+          },
+          {
+            "trip_id": "2676507",
+            "headsign": "Strathfield, then all stations to Stanmore, Central",
+            "stop_ids": [
+              "2135215",
+              "213464",
+              "213268",
+              "213111",
+              "213039",
+              "204918",
+              "204911",
+              "204816",
+              "201016"
+            ]
+          }
+        ]
+      }
+    ],
+    "12T9": [
+      {
+        "route_id": "7057_12T9",
+        "route_name": "Unknown Long Name",
+        "trips": [
+          {
+            "trip_id": "2803724",
+            "headsign": "Unknown",
+            "stop_ids": [
+              "213879",
+              "213828",
+              "2137112",
+              "2135215",
+              "213464",
+              "213268",
+              "213111",
+              "213039",
+              "204918",
+              "204911",
+              "204816",
+              "204243",
+              "204313",
+              "201646",
+              "201016"
             ]
           }
         ]
@@ -301686,6 +301457,27 @@
         ]
       }
     ],
+    "5T1": [
+      {
+        "route_id": "7057_5T1",
+        "route_name": "Unknown Long Name",
+        "trips": [
+          {
+            "trip_id": "2815408",
+            "headsign": "Unknown",
+            "stop_ids": [
+              "2150114",
+              "2150395",
+              "214288",
+              "2142279",
+              "2144223",
+              "214197",
+              "212766"
+            ]
+          }
+        ]
+      }
+    ],
     "92T9": [
       {
         "route_id": "7057_92T9",
@@ -301703,6 +301495,48 @@
       }
     ],
     "98T1": [
+      {
+        "route_id": "7057_98T1",
+        "route_name": "Hornsby, then all stations to Chatswood, Wynyard and return",
+        "trips": [
+          {
+            "trip_id": "2790509",
+            "headsign": "Hornsby, then all stations to Chatswood, Wynyard",
+            "stop_ids": [
+              "207760",
+              "2077159",
+              "207611",
+              "207418",
+              "207468",
+              "207311",
+              "207214",
+              "207182",
+              "207056",
+              "206992",
+              "2067135",
+              "200036"
+            ]
+          },
+          {
+            "trip_id": "2735219",
+            "headsign": "Wynyard, Chatswood, then all stations to Hornsby",
+            "stop_ids": [
+              "2000230",
+              "2067137",
+              "206982",
+              "207048",
+              "207183",
+              "207212",
+              "207323",
+              "207468",
+              "207416",
+              "207621",
+              "207712",
+              "2077277"
+            ]
+          }
+        ]
+      },
       {
         "route_id": "7060_98T1",
         "route_name": "Hornsby, then all stations to Chatswood, Wynyard and return",
@@ -301909,152 +301743,6 @@
               "2209108",
               "220811",
               "220439"
-            ]
-          }
-        ]
-      }
-    ],
-    "33T4": [
-      {
-        "route_id": "7066_33T4",
-        "route_name": "Cronulla, then all stations to Sutherland and return",
-        "trips": [
-          {
-            "trip_id": "2099844",
-            "headsign": "Cronulla, then all stations to Sutherland",
-            "stop_ids": [
-              "2232202",
-              "223293",
-              "222792",
-              "222833",
-              "2229197",
-              "2230191",
-              "223021"
-            ]
-          },
-          {
-            "trip_id": "2099890",
-            "headsign": "Sutherland, then all stations to Cronulla",
-            "stop_ids": [
-              "223022",
-              "2230192",
-              "2229196",
-              "222815",
-              "2227104",
-              "2232122",
-              "2232204"
-            ]
-          }
-        ]
-      }
-    ],
-    "42T4": [
-      {
-        "route_id": "7066_42T4",
-        "route_name": "Cronulla, then all stations to Sutherland, Hurstville and return",
-        "trips": [
-          {
-            "trip_id": "2697254",
-            "headsign": "Cronulla, then all stations to Sutherland, Hurstville",
-            "stop_ids": [
-              "223022",
-              "2230192",
-              "2229196",
-              "222815",
-              "2227104",
-              "2232122",
-              "2232204",
-              "222028"
-            ]
-          },
-          {
-            "trip_id": "2697252",
-            "headsign": "Hurstville, Sutherland, then all stations to Cronulla",
-            "stop_ids": [
-              "2220123",
-              "2232202",
-              "223293",
-              "222792",
-              "222833",
-              "2229197",
-              "2230191",
-              "223021"
-            ]
-          }
-        ]
-      }
-    ],
-    "43T4": [
-      {
-        "route_id": "7066_43T4",
-        "route_name": "Sutherland, then all stations to Hurstville and return",
-        "trips": [
-          {
-            "trip_id": "2684248",
-            "headsign": "Hurstville, then all stations to Sutherland",
-            "stop_ids": [
-              "2220123",
-              "222298",
-              "2223285",
-              "2223277",
-              "2226105",
-              "222668",
-              "2232203"
-            ]
-          },
-          {
-            "trip_id": "2684247",
-            "headsign": "Sutherland, then all stations to Hurstville",
-            "stop_ids": [
-              "2232204",
-              "222680",
-              "2226105",
-              "222316",
-              "2223285",
-              "222284",
-              "222028"
-            ]
-          }
-        ]
-      }
-    ],
-    "1M": [
-      {
-        "route_id": "7071_1M",
-        "route_name": "Bankstown, all stations to Sydenham and return",
-        "trips": [
-          {
-            "trip_id": "2810339",
-            "headsign": "Bankstown, all stations to Sydenham",
-            "stop_ids": [
-              "220080",
-              "2196295",
-              "2195110",
-              "2195118",
-              "219226",
-              "219417",
-              "219321",
-              "219312",
-              "2204118",
-              "2204102",
-              "220450"
-            ]
-          },
-          {
-            "trip_id": "2810340",
-            "headsign": "Sydenham, all stations to Bankstown",
-            "stop_ids": [
-              "220439",
-              "2204101",
-              "220488",
-              "219311",
-              "2193105",
-              "219411",
-              "219227",
-              "219527",
-              "2195109",
-              "2196242",
-              "220018"
             ]
           }
         ]

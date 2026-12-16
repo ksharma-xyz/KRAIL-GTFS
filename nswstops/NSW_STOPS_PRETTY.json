@@ -10827,15 +10827,6 @@
     ]
   },
   {
-    "id": "203551",
-    "name": "Banks Ave at Westfield Dr",
-    "lat": "-33.943383",
-    "lon": "151.222793",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "203552",
     "name": "Wentworth Ave after Page St",
     "lat": "-33.939776",
@@ -12222,15 +12213,6 @@
     ]
   },
   {
-    "id": "203775",
-    "name": "Federal Rd opp Pope Paul VI Reserve",
-    "lat": "-33.871957",
-    "lon": "151.180125",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "203776",
     "name": "Minogue Crescent Reserve, Minogue Cres",
     "lat": "-33.880485",
@@ -12631,6 +12613,15 @@
     "name": "Darling St at Waterloo St",
     "lat": "-33.864629",
     "lon": "151.168752",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "203952",
+    "name": "Crescent St at Robert St",
+    "lat": "-33.866461",
+    "lon": "151.175253",
     "productClass": [
       5
     ]
@@ -25006,7 +24997,7 @@
   },
   {
     "id": "207550",
-    "name": "Ku-Ring-Gai Wildflower Gardens, Mona Vale Rd",
+    "name": "Ku-ring-gai Wildflower Gardens, Mona Vale Rd",
     "lat": "-33.710217",
     "lon": "151.174558",
     "productClass": [
@@ -27954,28 +27945,10 @@
     ]
   },
   {
-    "id": "208215",
-    "name": "21 Wyanna St",
-    "lat": "-33.618039",
-    "lon": "151.13457",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "208216",
     "name": "39 Wyanna St",
     "lat": "-33.618686",
     "lon": "151.13292",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "208217",
-    "name": "59 Wyanna St",
-    "lat": "-33.618218",
-    "lon": "151.131691",
     "productClass": [
       5
     ]
@@ -49427,15 +49400,6 @@
     ]
   },
   {
-    "id": "212739",
-    "name": "Olympic Bvd opp Herb Elliot Ave",
-    "lat": "-33.849167",
-    "lon": "151.067551",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "212744",
     "name": "Newington Public School, Newington Bvd",
     "lat": "-33.840818",
@@ -49499,30 +49463,20 @@
     ]
   },
   {
+    "id": "212766",
+    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1A",
+    "lat": "-33.849733",
+    "lon": "151.068303",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "212767",
     "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1B",
     "lat": "-33.850096",
     "lon": "151.068585",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212769",
-    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 2",
-    "lat": "-33.849857",
-    "lon": "151.06803",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212771",
-    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 4",
-    "lat": "-33.849504",
-    "lon": "151.067815",
     "productClass": [
       5
     ],
@@ -49553,26 +49507,6 @@
     "name": "Sydney Olympic Park, Plaza Terminal, Stand 8",
     "lat": "-33.843377",
     "lon": "151.062989",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212775",
-    "name": "Sydney Olympic Park, Plaza Terminal, Stand 7",
-    "lat": "-33.843312",
-    "lon": "151.063306",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212777",
-    "name": "Sydney Olympic Park, Plaza Terminal, Stand 6",
-    "lat": "-33.842492",
-    "lon": "151.062294",
     "productClass": [
       5
     ],
@@ -63283,7 +63217,7 @@
   },
   {
     "id": "215764",
-    "name": "Cattai Ridge Rd at Post Office Rd",
+    "name": "Cattai Ridge Rd after Post Office Rd",
     "lat": "-33.617964",
     "lon": "151.003999",
     "productClass": [
@@ -79743,15 +79677,6 @@
     ]
   },
   {
-    "id": "220018",
-    "name": "Bankstown Station, Restwell St",
-    "lat": "-33.918642",
-    "lon": "151.035008",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "220019",
     "name": "Stanley St after Leonard St",
     "lat": "-33.920818",
@@ -80104,97 +80029,6 @@
     "productClass": [
       5
     ]
-  },
-  {
-    "id": "220010",
-    "name": "Bankstown Station",
-    "lat": "-33.917865",
-    "lon": "151.034687",
-    "productClass": [
-      5,
-      2,
-      1
-    ]
-  },
-  {
-    "id": "220080",
-    "name": "Bankstown Station",
-    "lat": "-33.918061",
-    "lon": "151.035756",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200343",
-    "name": "Bankstown Station, Stand G",
-    "lat": "-33.917984",
-    "lon": "151.035727",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200373",
-    "name": "Bankstown Station, Stand C",
-    "lat": "-33.918205",
-    "lon": "151.034321",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200374",
-    "name": "Bankstown Station, Stand B",
-    "lat": "-33.918187",
-    "lon": "151.034574",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200375",
-    "name": "Bankstown Station, Stand A",
-    "lat": "-33.918161",
-    "lon": "151.034953",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200376",
-    "name": "Bankstown Station, Stand D",
-    "lat": "-33.918391",
-    "lon": "151.034134",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200377",
-    "name": "Bankstown Station, Stand E",
-    "lat": "-33.918361",
-    "lon": "151.034466",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2200378",
-    "name": "Bankstown Station, Stand F",
-    "lat": "-33.918343",
-    "lon": "151.034787",
-    "productClass": [
-      5
-    ],
-    "isParent": false
   },
   {
     "id": "220082",
@@ -80579,15 +80413,6 @@
     "name": "Marrickville Rd before Illawarra Rd",
     "lat": "-33.910799",
     "lon": "151.156765",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "220450",
-    "name": "Sydenham Station, Railway Pde",
-    "lat": "-33.913943",
-    "lon": "151.16671",
     "productClass": [
       5
     ]
@@ -89008,16 +88833,6 @@
     "name": "Hurstville Station, Ormonde Pde, Stand J",
     "lat": "-33.967861",
     "lon": "151.102844",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2220123",
-    "name": "Hurstville Station, Ormonde Pde, Stand P",
-    "lat": "-33.968221",
-    "lon": "151.103413",
     "productClass": [
       5
     ],
@@ -110766,8 +110581,8 @@
   {
     "id": "228729",
     "name": "Wallsend Aged Care Facility, Longworth Ave",
-    "lat": "-32.899623",
-    "lon": "151.677176",
+    "lat": "-32.899886",
+    "lon": "151.677249",
     "productClass": [
       5
     ]
@@ -110910,8 +110725,8 @@
   {
     "id": "228745",
     "name": "Longworth Ave opp Wallsend Aged Care Facility",
-    "lat": "-32.899692",
-    "lon": "151.67695",
+    "lat": "-32.900345",
+    "lon": "151.676942",
     "productClass": [
       5
     ]
@@ -114328,6 +114143,36 @@
     ]
   },
   {
+    "id": "229638",
+    "name": "Hamilton Station, Beaumont St, Stand A",
+    "lat": "-32.91808",
+    "lon": "151.748382",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "230311",
+    "name": "Hamilton Station, Beaumont St, Stand B",
+    "lat": "-32.918576",
+    "lon": "151.748071",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2303136",
+    "name": "Hamilton Station, Beaumont St, Stand C",
+    "lat": "-32.918923",
+    "lon": "151.748003",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "229711",
     "name": "Maitland Rd at Elizabeth St",
     "lat": "-32.907018",
@@ -116363,26 +116208,6 @@
     "productClass": [
       5
     ]
-  },
-  {
-    "id": "230311",
-    "name": "Hamilton Station, Beaumont St, Stand B",
-    "lat": "-32.918576",
-    "lon": "151.748071",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2303136",
-    "name": "Hamilton Station, Beaumont St, Stand C",
-    "lat": "-32.918923",
-    "lon": "151.748003",
-    "productClass": [
-      5
-    ],
-    "isParent": false
   },
   {
     "id": "230312",
@@ -118495,6 +118320,15 @@
     "name": "Sandgate Rd opp Shortland Public School",
     "lat": "-32.881585",
     "lon": "151.696172",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "230760",
+    "name": "Astra St before Sandgate Rd",
+    "lat": "-32.874016",
+    "lon": "151.702",
     "productClass": [
       5
     ]
@@ -123693,6 +123527,15 @@
     ]
   },
   {
+    "id": "232241",
+    "name": "Thornton Station, Karuah St",
+    "lat": "-32.783333",
+    "lon": "151.640192",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "232242",
     "name": "Railway Ave at Rockleigh St",
     "lat": "-32.782622",
@@ -128622,6 +128465,62 @@
     "name": "Gresford Rd opp Dungog Rd",
     "lat": "-32.566669",
     "lon": "151.595082",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "242012",
+    "name": "Dungog Station, Coach Stop",
+    "lat": "-32.402645",
+    "lon": "151.759121",
+    "productClass": [
+      7
+    ]
+  },
+  {
+    "id": "242020",
+    "name": "Wallarobba Station",
+    "lat": "-32.496118",
+    "lon": "151.695624",
+    "productClass": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "242016",
+    "name": "Wallarobba Station",
+    "lat": "-32.496191",
+    "lon": "151.69561",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "242018",
+    "name": "Hilldale Station, Hilldale Rd",
+    "lat": "-32.50357",
+    "lon": "151.650426",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "242054",
+    "name": "Wirragulla Station, Dungog Rd",
+    "lat": "-32.462955",
+    "lon": "151.742394",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "242055",
+    "name": "Martins Creek Station, Grace Ave",
+    "lat": "-32.557389",
+    "lon": "151.617944",
     "productClass": [
       5
     ]
@@ -147334,7 +147233,7 @@
   },
   {
     "id": "274848",
-    "name": "Verdelho Way before Cabernet Cct",
+    "name": "Verdelho Way after Bordeaux Pl",
     "lat": "-33.800083",
     "lon": "150.744467",
     "productClass": [
@@ -163732,6 +163631,44 @@
     "name": "Wentworth Ave after Elizabeth St",
     "lat": "-33.878891",
     "lon": "151.210075",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2000348",
+    "name": "Hyde Park Event Interchange, Elizabeth St, Stand B",
+    "lat": "-33.872101",
+    "lon": "151.210168",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000349",
+    "name": "Hyde Park Event Interchange, Elizabeth St, Stand C",
+    "lat": "-33.871434",
+    "lon": "151.210265",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000350",
+    "name": "Hyde Park Event Interchange, College St",
+    "lat": "-33.871958",
+    "lon": "151.212943",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2000353",
+    "name": "Hyde Park Event Interchange, Park St",
+    "lat": "-33.873531",
+    "lon": "151.212077",
     "productClass": [
       5
     ]
@@ -185254,6 +185191,15 @@
     ]
   },
   {
+    "id": "2141286",
+    "name": "Lidcombe Station, Church St",
+    "lat": "-33.862714",
+    "lon": "151.04345",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2141173",
     "name": "Lidcombe Station, Church St, Stand A",
     "lat": "-33.863396",
@@ -186885,6 +186831,15 @@
     ]
   },
   {
+    "id": "2142279",
+    "name": "Clyde Station, Berry St",
+    "lat": "-33.835187",
+    "lon": "151.017404",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2142281",
     "name": "Delany College, Bennalong St",
     "lat": "-33.83321",
@@ -187686,13 +187641,23 @@
     ]
   },
   {
-    "id": "2144223",
+    "id": "2144236",
     "name": "Auburn Station, Rawson St",
+    "lat": "-33.849424",
+    "lon": "151.033548",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2144223",
+    "name": "Auburn Station, Rawson St, Stand E",
     "lat": "-33.849364",
     "lon": "151.033711",
     "productClass": [
       5
-    ]
+    ],
+    "isParent": false
   },
   {
     "id": "2144225",
@@ -196128,6 +196093,24 @@
     ]
   },
   {
+    "id": "2150393",
+    "name": "Harris Park Station, Station St East",
+    "lat": "-33.821968",
+    "lon": "151.008026",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2150395",
+    "name": "Station St at Marion St",
+    "lat": "-33.822223",
+    "lon": "151.008097",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2150396",
     "name": "Pitt St after Great Western Hwy",
     "lat": "-33.817826",
@@ -199389,7 +199372,7 @@
   },
   {
     "id": "2153486",
-    "name": "Unaipon Ave before Mawson Ave",
+    "name": "Unaipon Ave at Mawson Ave",
     "lat": "-33.728899",
     "lon": "150.943298",
     "productClass": [
@@ -203681,7 +203664,7 @@
   },
   {
     "id": "2155502",
-    "name": "Adelphi St before Hassett Pl",
+    "name": "Adelphi St at Hassett Pl",
     "lat": "-33.680992",
     "lon": "150.91612",
     "productClass": [
@@ -224618,15 +224601,6 @@
     ]
   },
   {
-    "id": "2196260",
-    "name": "Roselands Dr opp Lantern Club",
-    "lat": "-33.936589",
-    "lon": "151.071535",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2196263",
     "name": "Karne St opp Leigh Ave",
     "lat": "-33.939519",
@@ -225099,15 +225073,6 @@
     "name": "Hume Hwy opp Smith Rd",
     "lat": "-33.90484",
     "lon": "151.008107",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2199145",
-    "name": "Rookwood Rd before Brunker Rd",
-    "lat": "-33.898176",
-    "lon": "151.037589",
     "productClass": [
       5
     ]
@@ -226535,6 +226500,87 @@
     "productClass": [
       5
     ]
+  },
+  {
+    "id": "220010",
+    "name": "Bankstown Station",
+    "lat": "-33.917865",
+    "lon": "151.034687",
+    "productClass": [
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "2200343",
+    "name": "Bankstown Station, Stand G",
+    "lat": "-33.917984",
+    "lon": "151.035727",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200373",
+    "name": "Bankstown Station, Stand C",
+    "lat": "-33.918205",
+    "lon": "151.034321",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200374",
+    "name": "Bankstown Station, Stand B",
+    "lat": "-33.918187",
+    "lon": "151.034574",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200375",
+    "name": "Bankstown Station, Stand A",
+    "lat": "-33.918161",
+    "lon": "151.034953",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200376",
+    "name": "Bankstown Station, Stand D",
+    "lat": "-33.918391",
+    "lon": "151.034134",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200377",
+    "name": "Bankstown Station, Stand E",
+    "lat": "-33.918361",
+    "lon": "151.034466",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2200378",
+    "name": "Bankstown Station, Stand F",
+    "lat": "-33.918343",
+    "lon": "151.034787",
+    "productClass": [
+      5
+    ],
+    "isParent": false
   },
   {
     "id": "2200344",
@@ -231325,15 +231371,6 @@
     ]
   },
   {
-    "id": "2216165",
-    "name": "Bay St after Princes Hwy",
-    "lat": "-33.953049",
-    "lon": "151.138237",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2216177",
     "name": "Bay St opp George St",
     "lat": "-33.954",
@@ -232087,15 +232124,6 @@
     "name": "Bridge St after Forest Rd",
     "lat": "-33.964537",
     "lon": "151.095092",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2220298",
-    "name": "Hurstville Station, Butler Rd",
-    "lat": "-33.968301",
-    "lon": "151.101811",
     "productClass": [
       5
     ]
@@ -233166,15 +233194,6 @@
     "name": "Jannali Public School, Sutherland Rd",
     "lat": "-34.018495",
     "lon": "151.061514",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2226105",
-    "name": "Como Station, Como Pde",
-    "lat": "-34.004582",
-    "lon": "151.067786",
     "productClass": [
       5
     ]
@@ -277786,6 +277805,15 @@
     ]
   },
   {
+    "id": "2320281",
+    "name": "Telarah Station, Johnson St",
+    "lat": "-32.722687",
+    "lon": "151.540111",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2320284",
     "name": "Anambah Rd before Cagney Rd",
     "lat": "-32.701919",
@@ -278600,6 +278628,24 @@
     "name": "Lovedale Rd opp 724",
     "lat": "-32.741857",
     "lon": "151.388895",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2320406",
+    "name": "Mindaribba Station Carpark, Tocal Rd",
+    "lat": "-32.667782",
+    "lon": "151.585275",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2320407",
+    "name": "Abbot St at Tulloch Ln",
+    "lat": "-32.74046",
+    "lon": "151.563",
     "productClass": [
       5
     ]
@@ -280306,6 +280352,33 @@
     ]
   },
   {
+    "id": "2322208",
+    "name": "Tarro Public School, Anderson Dr",
+    "lat": "-32.809793",
+    "lon": "151.665766",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2322209",
+    "name": "Addison St opp Beresfield Station",
+    "lat": "-32.799718",
+    "lon": "151.658196",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2322210",
+    "name": "Beresfield Station, Addison St",
+    "lat": "-32.799638",
+    "lon": "151.658314",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2322213",
     "name": "Lenaghans Dr after Pacific Mwy",
     "lat": "-32.82031",
@@ -281762,6 +281835,26 @@
     "productClass": [
       5
     ]
+  },
+  {
+    "id": "232330",
+    "name": "East Maitland Station",
+    "lat": "-32.74494",
+    "lon": "151.587433",
+    "productClass": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "2323263",
+    "name": "East Maitland Station",
+    "lat": "-32.744544",
+    "lon": "151.587577",
+    "productClass": [
+      5
+    ],
+    "isParent": false
   },
   {
     "id": "2323265",
@@ -302704,7 +302797,7 @@
   },
   {
     "id": "2566206",
-    "name": "Elizabeth McRae opp Hotham",
+    "name": "Elizabeth McRae Ave opp Hotham Rd",
     "lat": "-34.03761",
     "lon": "150.85103",
     "productClass": [
@@ -302821,7 +302914,7 @@
   },
   {
     "id": "2566246",
-    "name": "Central Park Dr opp Dorrigo Cres",
+    "name": "Central Park Dr before Dorrigo Cres",
     "lat": "-34.018411",
     "lon": "150.83963",
     "productClass": [
@@ -303820,7 +303913,7 @@
   },
   {
     "id": "2567214",
-    "name": "Governor Dr after Flintlock Dr",
+    "name": "Governor Dr after Castlemaine Cct",
     "lat": "-34.022665",
     "lon": "150.721136",
     "productClass": [
@@ -305476,7 +305569,7 @@
   },
   {
     "id": "2570272",
-    "name": "Cobbitty Public School, School Grounds, Cobbitty Rd",
+    "name": "Cobbitty Public School, Cobbitty Rd",
     "lat": "-34.015483",
     "lon": "150.685401",
     "productClass": [
@@ -305773,9 +305866,18 @@
   },
   {
     "id": "2570328",
-    "name": "Coates Park Rd at Cut Hill Rd",
+    "name": "Coates Park Rd after Cut Hill Rd",
     "lat": "-33.980422",
     "lon": "150.672464",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2570329",
+    "name": "Coates Park Rd at Cut Hill Rd",
+    "lat": "-33.980951",
+    "lon": "150.672551",
     "productClass": [
       5
     ]
@@ -306537,15 +306639,6 @@
     ]
   },
   {
-    "id": "2570431",
-    "name": "Cobbitty Public School, Cobbitty Rd",
-    "lat": "-34.015422",
-    "lon": "150.686175",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2570432",
     "name": "Cobbitty Rd opp Cobbitty Public School",
     "lat": "-34.015317",
@@ -307069,7 +307162,7 @@
   },
   {
     "id": "2571403",
-    "name": "Fairway Dr before Stirling Dr",
+    "name": "Fairway Dr at Kirkwood Ch",
     "lat": "-34.22592",
     "lon": "150.68097",
     "productClass": [
@@ -320435,7 +320528,7 @@
   },
   {
     "id": "2765149",
-    "name": "Nelson Rd before Flower St",
+    "name": "Nelson Rd at Flower St",
     "lat": "-33.664753",
     "lon": "150.903676",
     "productClass": [
@@ -322001,7 +322094,7 @@
   },
   {
     "id": "2765386",
-    "name": "Mt Carmel Dr opp Lipizzan St",
+    "name": "Mount Carmel Dr opp Lipizzan St",
     "lat": "-33.645791",
     "lon": "150.893139",
     "productClass": [
@@ -322037,7 +322130,7 @@
   },
   {
     "id": "2765393",
-    "name": "Mt Carmel Dr opp Hackney St",
+    "name": "Mount Carmel Dr opp Hackney Ave",
     "lat": "-33.648345",
     "lon": "150.891169",
     "productClass": [
@@ -322784,7 +322877,7 @@
   },
   {
     "id": "2765485",
-    "name": "Mt Carmel Dr opp Mount Carmel Village",
+    "name": "Mount Carmel Dr opp Carmel Village",
     "lat": "-33.658363",
     "lon": "150.881776",
     "productClass": [
@@ -330302,15 +330395,6 @@
     ]
   },
   {
-    "id": "232330",
-    "name": "East Maitland Station",
-    "lat": "-32.74494",
-    "lon": "151.587433",
-    "productClass": [
-      1
-    ]
-  },
-  {
     "id": "G15107",
     "name": "Echuca Coach Stop",
     "lat": "-36.124034",
@@ -331671,6 +331755,15 @@
     ]
   },
   {
+    "id": "2800216",
+    "name": "Orange East Fork Station",
+    "lat": "-33.299655",
+    "lon": "149.101511",
+    "productClass": [
+      1
+    ]
+  },
+  {
     "id": "G300413",
     "name": "Palm Beach Coach Stop",
     "lat": "-28.120636",
@@ -332352,15 +332445,6 @@
     "lon": "148.117623",
     "productClass": [
       7
-    ]
-  },
-  {
-    "id": "242020",
-    "name": "Wallarobba Station",
-    "lat": "-32.496118",
-    "lon": "151.695624",
-    "productClass": [
-      1
     ]
   },
   {
