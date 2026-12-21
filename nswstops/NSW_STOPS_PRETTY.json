@@ -10366,6 +10366,33 @@
     ]
   },
   {
+    "id": "203463",
+    "name": "Dolphin St before Arden St (Temporary)",
+    "lat": "-33.918723",
+    "lon": "151.256522",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "203464",
+    "name": "Dolphin St before Brook St",
+    "lat": "-33.918601",
+    "lon": "151.2553",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "203465",
+    "name": "Brook St before Coogee Bay Rd",
+    "lat": "-33.920287",
+    "lon": "151.254542",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "203466",
     "name": "Carr St opp Berwick St",
     "lat": "-33.922076",
@@ -23975,7 +24002,7 @@
   },
   {
     "id": "207422",
-    "name": "Warrawee Function Centre, Pacific Hwy",
+    "name": "The Warrawee Club, Pacific Hwy",
     "lat": "-33.726186",
     "lon": "151.119774",
     "productClass": [
@@ -24029,7 +24056,7 @@
   },
   {
     "id": "207428",
-    "name": "Bobbin Head Rd opp Turramurra Bowling Club",
+    "name": "Bobbin Head Rd opp Club Turramurra",
     "lat": "-33.719335",
     "lon": "151.143543",
     "productClass": [
@@ -24128,7 +24155,7 @@
   },
   {
     "id": "207439",
-    "name": "Curagal Playing Fields, Bobbin Head Rd",
+    "name": "Curagul Playing Fields, Bobbin Head Rd",
     "lat": "-33.698532",
     "lon": "151.148431",
     "productClass": [
@@ -24439,7 +24466,7 @@
   },
   {
     "id": "207477",
-    "name": "Ku-ring-gai Creative Arts High School, Bobbin Head Rd",
+    "name": "Ku-ring-gai High School, Bobbin Head Rd",
     "lat": "-33.691907",
     "lon": "151.152046",
     "productClass": [
@@ -24475,7 +24502,7 @@
   },
   {
     "id": "207481",
-    "name": "Bobbin Head Rd opp Southern Cross Nursing Home",
+    "name": "Bobbin Head Rd opp Southern Cross Residential Care",
     "lat": "-33.700598",
     "lon": "151.148261",
     "productClass": [
@@ -24484,7 +24511,7 @@
   },
   {
     "id": "207482",
-    "name": "North Turramurra Golf Links, Bobbin Head Rd",
+    "name": "North Turramurra Golf Course, Bobbin Head Rd",
     "lat": "-33.701859",
     "lon": "151.147996",
     "productClass": [
@@ -24574,7 +24601,7 @@
   },
   {
     "id": "207492",
-    "name": "Turramurra Bowling Club, Bobbin Head Rd",
+    "name": "Club Turramurra, Bobbin Head Rd",
     "lat": "-33.719312",
     "lon": "151.143864",
     "productClass": [
@@ -24583,7 +24610,7 @@
   },
   {
     "id": "207493",
-    "name": "Kissing Point Rd at Boyd St",
+    "name": "Kissing Point Rd opp Turramurra Plaza",
     "lat": "-33.734545",
     "lon": "151.127533",
     "productClass": [
@@ -25447,7 +25474,7 @@
   },
   {
     "id": "207617",
-    "name": "Fox Valley Rd opp Field Pl",
+    "name": "Fox Valley Rd before Field Pl",
     "lat": "-33.727691",
     "lon": "151.117991",
     "productClass": [
@@ -25717,7 +25744,7 @@
   },
   {
     "id": "207654",
-    "name": "Bramblewood Retirement Village, Denman Pde",
+    "name": "Denman Pde opp Normanhurst Boys High School",
     "lat": "-33.720074",
     "lon": "151.100512",
     "productClass": [
@@ -25888,7 +25915,7 @@
   },
   {
     "id": "207673",
-    "name": "Retaval Preparatory School, Fox Valley Rd",
+    "name": "Fox Valley Rd opp Cyrus Ave",
     "lat": "-33.730037",
     "lon": "151.106728",
     "productClass": [
@@ -25897,7 +25924,7 @@
   },
   {
     "id": "207674",
-    "name": "Fox Valley Rd opp Strone Ave",
+    "name": "Fox Valley Rd after Strone Ave",
     "lat": "-33.731107",
     "lon": "151.104175",
     "productClass": [
@@ -25996,7 +26023,7 @@
   },
   {
     "id": "207688",
-    "name": "Seventh Day Adventist Church, Fox Valley Rd",
+    "name": "Wahroonga Adventist School, Fox Valley Rd",
     "lat": "-33.732072",
     "lon": "151.101954",
     "productClass": [
@@ -26014,7 +26041,7 @@
   },
   {
     "id": "207690",
-    "name": "Fox Valley Rd opp Retaval Preparatory School",
+    "name": "Fox Valley Rd after Cyrus Ave",
     "lat": "-33.729606",
     "lon": "151.107244",
     "productClass": [
@@ -26035,15 +26062,6 @@
     "name": "Fox Valley Rd after Amaroo Ave",
     "lat": "-33.727754",
     "lon": "151.112993",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "207693",
-    "name": "Fox Valley Rd before Field Pl",
-    "lat": "-33.72754",
-    "lon": "151.11646",
     "productClass": [
       5
     ]
@@ -46399,7 +46417,7 @@
   },
   {
     "id": "212067",
-    "name": "62 Norman Ave",
+    "name": "58 Norman Ave",
     "lat": "-33.712207",
     "lon": "151.084562",
     "productClass": [
@@ -46408,7 +46426,7 @@
   },
   {
     "id": "212068",
-    "name": "Norman Ave opp 62",
+    "name": "36 Norman Ave",
     "lat": "-33.714154",
     "lon": "151.084567",
     "productClass": [
@@ -46462,7 +46480,7 @@
   },
   {
     "id": "212074",
-    "name": "29 Dartford Rd",
+    "name": "Dartford Rd before Judson Rd",
     "lat": "-33.719989",
     "lon": "151.086957",
     "productClass": [
@@ -46615,7 +46633,7 @@
   },
   {
     "id": "212093",
-    "name": "Sefton Rd opp Lockerbie Rd",
+    "name": "Sefton Rd after Lockerbie Rd",
     "lat": "-33.721893",
     "lon": "151.085955",
     "productClass": [
@@ -49477,36 +49495,6 @@
     "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1B",
     "lat": "-33.850096",
     "lon": "151.068585",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212772",
-    "name": "Sydney Olympic Park, Plaza Terminal, Stand 5A",
-    "lat": "-33.84294",
-    "lon": "151.062648",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212773",
-    "name": "Sydney Olympic Park, Plaza Terminal, Stand 5B",
-    "lat": "-33.843095",
-    "lon": "151.06277",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "212774",
-    "name": "Sydney Olympic Park, Plaza Terminal, Stand 8",
-    "lat": "-33.843377",
-    "lon": "151.062989",
     "productClass": [
       5
     ],
@@ -53728,15 +53716,6 @@
     "name": "Walker St opp Meredith Ave",
     "lat": "-33.82452",
     "lon": "151.088079",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "213879",
-    "name": "Blaxland Rd opp Rhodes Station",
-    "lat": "-33.830615",
-    "lon": "151.087496",
     "productClass": [
       5
     ]
@@ -74563,6 +74542,24 @@
     ]
   },
   {
+    "id": "217963",
+    "name": "Sixth Ave after Nemean Rd",
+    "lat": "-33.942745",
+    "lon": "150.79634",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "217964",
+    "name": "Kelly St before Little St",
+    "lat": "-33.939182",
+    "lon": "150.793867",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "217965",
     "name": "Tenth Ave after Fourth Ave",
     "lat": "-33.932424",
@@ -74621,15 +74618,6 @@
     "name": "Bringelly Rd at Dickson Rd",
     "lat": "-33.949636",
     "lon": "150.801116",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "217977",
-    "name": "83 Dwyer Rd",
-    "lat": "-33.986184",
-    "lon": "150.783018",
     "productClass": [
       5
     ]
@@ -74747,6 +74735,24 @@
     "name": "Edmondson Ave at Weetjella Rd",
     "lat": "-33.91541",
     "lon": "150.81549",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "217997",
+    "name": "Eleventh Ave, opp St Anthony's of Padua College",
+    "lat": "-33.92954",
+    "lon": "150.8081",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "217998",
+    "name": "Leppington High School",
+    "lat": "-33.959656",
+    "lon": "150.809406",
     "productClass": [
       5
     ]
@@ -80438,6 +80444,16 @@
     "isParent": false
   },
   {
+    "id": "2204125",
+    "name": "Sydenham Station, Railway Pde, Stand C",
+    "lat": "-33.914309",
+    "lon": "151.166169",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "220422",
     "name": "Marrickville Rd opp Marrickville Library",
     "lat": "-33.908971",
@@ -81066,6 +81082,15 @@
     "name": "Turrella St opp Turrella Station",
     "lat": "-33.929928",
     "lon": "151.140873",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "220533",
+    "name": "Princes Hwy after Subway Rd",
+    "lat": "-33.944094",
+    "lon": "151.142099",
     "productClass": [
       5
     ]
@@ -123383,15 +123408,6 @@
     ]
   },
   {
-    "id": "232223",
-    "name": "Lenaghans Dr opp 141 (Hail & Ride)",
-    "lat": "-32.845622",
-    "lon": "151.632926",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "232224",
     "name": "John Arthur Ave at Malthus Cl (Hail & Ride)",
     "lat": "-32.771599",
@@ -128294,15 +128310,6 @@
     "name": "Fleet St at Bridge St (Hail & Ride)",
     "lat": "-32.661104",
     "lon": "151.351745",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "233577",
-    "name": "Branxton Golf Club, Cessnock Rd",
-    "lat": "-32.659779",
-    "lon": "151.353166",
     "productClass": [
       5
     ]
@@ -163636,6 +163643,36 @@
     ]
   },
   {
+    "id": "2000346",
+    "name": "Hyde Park Event Interchange, College St, Stand D",
+    "lat": "-33.872838",
+    "lon": "151.212823",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000350",
+    "name": "Hyde Park Event Interchange, College St, Stand E",
+    "lat": "-33.871958",
+    "lon": "151.212943",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000347",
+    "name": "Hyde Park Event Interchange, Elizabeth St, Stand A",
+    "lat": "-33.87294",
+    "lon": "151.210057",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "2000348",
     "name": "Hyde Park Event Interchange, Elizabeth St, Stand B",
     "lat": "-33.872101",
@@ -163654,15 +163691,6 @@
       5
     ],
     "isParent": false
-  },
-  {
-    "id": "2000350",
-    "name": "Hyde Park Event Interchange, College St",
-    "lat": "-33.871958",
-    "lon": "151.212943",
-    "productClass": [
-      5
-    ]
   },
   {
     "id": "2000353",
@@ -169747,7 +169775,7 @@
   },
   {
     "id": "2074140",
-    "name": "Turramurra Shops, Kissing Point Rd",
+    "name": "Turramurra Plaza, Kissing Point Rd",
     "lat": "-33.734012",
     "lon": "151.127673",
     "productClass": [
@@ -169855,7 +169883,7 @@
   },
   {
     "id": "2074155",
-    "name": "Barwon Ave opp Ulm Ave",
+    "name": "Barwon Ave at Nancy Bird Ave",
     "lat": "-33.75063",
     "lon": "151.10677",
     "productClass": [
@@ -169909,7 +169937,7 @@
   },
   {
     "id": "2074162",
-    "name": "Bobbin Head Rd opp Ku-ring-gai Creative Arts High School",
+    "name": "Bobbin Head Rd opp Ku-ring-gai High School",
     "lat": "-33.691784",
     "lon": "151.151874",
     "productClass": [
@@ -170952,15 +170980,6 @@
     ]
   },
   {
-    "id": "2076182",
-    "name": "Wahroonga Adventist School, Fox Valley Rd",
-    "lat": "-33.734742",
-    "lon": "151.100005",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2076189",
     "name": "Hampden Ave before Boundary Rd",
     "lat": "-33.70809",
@@ -171691,7 +171710,7 @@
   },
   {
     "id": "2077153",
-    "name": "Yardley Ave opp Our Lady of The Rosary Catholic School",
+    "name": "Yardley Ave opp Our Lady of The Rosary School",
     "lat": "-33.713174",
     "lon": "151.10337",
     "productClass": [
@@ -171709,7 +171728,7 @@
   },
   {
     "id": "2077156",
-    "name": "Our Lady Of The Rosary Catholic School, Yardley Ave",
+    "name": "Our Lady of The Rosary School, Yardley Ave",
     "lat": "-33.713256",
     "lon": "151.103428",
     "productClass": [
@@ -180461,7 +180480,7 @@
   },
   {
     "id": "2120103",
-    "name": "Quarter Sessions Rd before Warigal Dr",
+    "name": "Quarter Sessions Rd before Warrigal Dr",
     "lat": "-33.710806",
     "lon": "151.072775",
     "productClass": [
@@ -180515,7 +180534,7 @@
   },
   {
     "id": "2120110",
-    "name": "Westleigh Shops, Duffy Ave",
+    "name": "Westleigh Village, Duffy Ave",
     "lat": "-33.720513",
     "lon": "151.068572",
     "productClass": [
@@ -180623,7 +180642,7 @@
   },
   {
     "id": "2120123",
-    "name": "Duffy Ave opp Westleigh Shops",
+    "name": "Duffy Ave opp Westleigh Village",
     "lat": "-33.720627",
     "lon": "151.068488",
     "productClass": [
@@ -181127,7 +181146,7 @@
   },
   {
     "id": "2120217",
-    "name": "Wood St after Bellevue St",
+    "name": "Thornleigh Marketplace, Wood St",
     "lat": "-33.7318",
     "lon": "151.0823",
     "productClass": [
@@ -184844,15 +184863,6 @@
     "name": "Gauthorpe St before Shoreline Dr",
     "lat": "-33.828075",
     "lon": "151.0839",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2138109",
-    "name": "Blaxland Rd opp Rhodes Station (Trackwork)",
-    "lat": "-33.830375",
-    "lon": "151.087548",
     "productClass": [
       5
     ]
@@ -205527,7 +205537,7 @@
   },
   {
     "id": "2159107",
-    "name": "61-65 Bay Rd",
+    "name": "65 Bay Rd",
     "lat": "-33.614452",
     "lon": "151.101796",
     "productClass": [
@@ -228284,24 +228294,6 @@
     ]
   },
   {
-    "id": "2207267",
-    "name": "Slade Rd before Devon Rd",
-    "lat": "-33.932251",
-    "lon": "151.12523",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2207268",
-    "name": "Slade Rd at Hartill Law Ave",
-    "lat": "-33.931857",
-    "lon": "151.126007",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2208102",
     "name": "Homer St at Beaconsfield Ave",
     "lat": "-33.933088",
@@ -232142,6 +232134,15 @@
     "name": "Westfield Hurstville, Cross St",
     "lat": "-33.96618",
     "lon": "151.103948",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2220302",
+    "name": "Hurstville Fire Station, Butler Rd",
+    "lat": "-33.968042",
+    "lon": "151.101992",
     "productClass": [
       5
     ]
@@ -262120,15 +262121,6 @@
     ]
   },
   {
-    "id": "2282102",
-    "name": "King St after Howard St",
-    "lat": "-32.975408",
-    "lon": "151.645593",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2282103",
     "name": "The Esplanade at James St",
     "lat": "-32.97707",
@@ -262169,15 +262161,6 @@
     "name": "Macquarie Dr before Glad Gunson Dr",
     "lat": "-32.988176",
     "lon": "151.637767",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2282108",
-    "name": "Macquarie Dr at Harkins St",
-    "lat": "-32.990383",
-    "lon": "151.63586",
     "productClass": [
       5
     ]
@@ -282275,15 +282258,6 @@
     "name": "Tipperary Dr at Kilshanny Ave (Hail & Ride)",
     "lat": "-32.774675",
     "lon": "151.585978",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2323360",
-    "name": "Brunswick St before Guide Lane (Hail & Ride)",
-    "lat": "-32.755755",
-    "lon": "151.590861",
     "productClass": [
       5
     ]
@@ -307179,6 +307153,15 @@
     ]
   },
   {
+    "id": "2571405",
+    "name": "Wilton High School",
+    "lat": "-34.211437",
+    "lon": "150.67805",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2571406",
     "name": "Pembroke Pde before Oxenbridge Ave",
     "lat": "-34.233489",
@@ -329333,8 +329316,8 @@
   {
     "id": "2479103",
     "name": "Bangalow Coach Stop",
-    "lat": "-28.686542",
-    "lon": "153.524799",
+    "lat": "-28.68608",
+    "lon": "153.52644",
     "productClass": [
       7
     ]
@@ -333389,6 +333372,15 @@
     "name": "Taronga Zoo Wharf",
     "lat": "-33.8463431",
     "lon": "151.2395142",
+    "productClass": [
+      9
+    ]
+  },
+  {
+    "id": "2000468",
+    "name": "Walsh Bay Wharf",
+    "lat": "-33.854438",
+    "lon": "151.207025",
     "productClass": [
       9
     ]
