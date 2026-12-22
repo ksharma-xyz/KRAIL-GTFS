@@ -177,7 +177,18 @@ runs:
       env:
         GH_TOKEN: ${{ inputs.github-token }}
       run: |
-        existing=$(gh pr list --label auto-generated-gtfs --state open --json number -q '.[0].number' || echo "")
+        # An open data PR only blocks a new one while it is fresh. On 26 Nov 2026 the checks never
+        # started on KRAIL #2135, so auto-merge waited forever, every later refresh skipped, and the
+        # app shipped old stops for weeks. A PR still open after a day is replaced by today's data.
+        open_prs=$(gh pr list --label auto-generated-gtfs --state open --json number,createdAt)
+        stuck=$(echo "$open_prs" | jq -r '.[] | select((now - (.createdAt | fromdateiso8601)) > 86400) | .number')
+        existing=$(echo "$open_prs" | jq -r '[.[] | select((now - (.createdAt | fromdateiso8601)) <= 86400)][0].number // empty')
+
+        for pr in $stuck; do
+          echo "::warning::KRAIL data PR #$pr was open for over a day. Closing it for a new one. If its checks failed, the new one will fail the same way: read them."
+          gh pr close "$pr" --comment "Closing: open for over a day without merging, which blocks newer stops data. Replaced by a PR with today's data. If the checks failed here, read why before the next one."
+        done
+
         echo "existing_pr=$existing" >> $GITHUB_OUTPUT
         if [[ -n "$existing" ]]; then
           echo "⚠️  Found existing auto-generated PR #$existing - skipping new PR creation"
