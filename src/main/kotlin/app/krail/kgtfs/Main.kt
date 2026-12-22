@@ -1,6 +1,7 @@
 package app.krail.kgtfs
 
 import app.krail.kgtfs.filter.BusStopsFilter.filterOutBusStandData
+import app.krail.kgtfs.filter.LightRailStopFilter.processLightRailData
 import app.krail.kgtfs.filter.SydneyFerryFilter.processSydneyFerryData
 import app.krail.kgtfs.io.NswStopsJsonIO.writeStopData
 import app.krail.kgtfs.io.writeParkRideData
@@ -37,6 +38,7 @@ suspend fun processStops(nswData: List<StopJson>) {
     nswData
         .let { filterOutBusStandData(it, preserveChildren = true) }
         .let(::processSydneyFerryData)
+        .let(::processLightRailData)
         .let {
             writeStopData(it)
             writeParkRideData(it)

@@ -49,6 +49,11 @@ object SydneyFerryFilter {
         // Barangaroo. Wharf 1's id is routable and wharf 2's is not, so the pair collapses
         // onto wharf 1.
         "2000442" to FerryStopReplacement("2000441", "Barangaroo Wharf"),
+
+        // Rose Bay. The feed has a second wharf there, "Rose Bay Public Wharf", under one of two ids
+        // that it swaps between. Its board is empty; every Rose Bay ferry is on 20291.
+        "202972" to FerryStopReplacement("20291", "Rose Bay Wharf"),
+        "202973" to FerryStopReplacement("20291", "Rose Bay Wharf"),
     )
 
     /**
