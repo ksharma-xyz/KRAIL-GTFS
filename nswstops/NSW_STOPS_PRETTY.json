@@ -4247,6 +4247,15 @@
     ]
   },
   {
+    "id": "202076",
+    "name": "Sydney Domestic Airport, Keith Smith Ave",
+    "lat": "-33.93307",
+    "lon": "151.17845",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "202077",
     "name": "Sydney Airport, Terminal 1 International",
     "lat": "-33.936275",
@@ -4278,6 +4287,15 @@
     "name": "Wentworth Ave at Alfred Lane",
     "lat": "-33.93405",
     "lon": "151.197498",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "202083",
+    "name": "Sydney Airport, International Terminal (T1), Arrival Ct",
+    "lat": "-33.935337",
+    "lon": "151.165745",
     "productClass": [
       5
     ]
@@ -4496,6 +4514,15 @@
     "name": "Oxford St opp Glenmore Rd",
     "lat": "-33.883753",
     "lon": "151.221656",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "202156",
+    "name": "Moore Park Bus Interchange",
+    "lat": "-33.89071",
+    "lon": "151.22191",
     "productClass": [
       5
     ]
@@ -4806,6 +4833,15 @@
     "name": "Bronte Rd at Allens Pde",
     "lat": "-33.894149",
     "lon": "151.249919",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "202220",
+    "name": "York Rd after Oxford St",
+    "lat": "-33.890886",
+    "lon": "151.241928",
     "productClass": [
       5
     ]
@@ -5202,6 +5238,15 @@
       5
     ],
     "isParent": false
+  },
+  {
+    "id": "202250",
+    "name": "York Rd before Oxford St",
+    "lat": "-33.890962",
+    "lon": "151.241776",
+    "productClass": [
+      5
+    ]
   },
   {
     "id": "202252",
@@ -14727,15 +14772,6 @@
     ]
   },
   {
-    "id": "204638",
-    "name": "Parkview Rd opp Campbell Park",
-    "lat": "-33.853598",
-    "lon": "151.136829",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "204639",
     "name": "Allison Park, Blackwall Point Rd",
     "lat": "-33.852059",
@@ -17398,15 +17434,6 @@
     "name": "Wenona Girls School, Walker St",
     "lat": "-33.833878",
     "lon": "151.20979",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "206094",
-    "name": "Waverton Station, Crows Nest Rd",
-    "lat": "-33.837018",
-    "lon": "151.198083",
     "productClass": [
       5
     ]
@@ -49501,6 +49528,36 @@
     "isParent": false
   },
   {
+    "id": "212772",
+    "name": "Sydney Olympic Park, Plaza Terminal, Stand 5A",
+    "lat": "-33.84294",
+    "lon": "151.062648",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "212773",
+    "name": "Sydney Olympic Park, Plaza Terminal, Stand 5B",
+    "lat": "-33.843095",
+    "lon": "151.06277",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "212774",
+    "name": "Sydney Olympic Park, Plaza Terminal, Stand 8",
+    "lat": "-33.843377",
+    "lon": "151.062989",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "212778",
     "name": "Pierre de Coubertin Park, Newington Bvd",
     "lat": "-33.835567",
@@ -66476,6 +66533,15 @@
     ]
   },
   {
+    "id": "216313",
+    "name": "Wattle Ave at Waterside Cres",
+    "lat": "-33.88452",
+    "lon": "150.962241",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "216316",
     "name": "Hume Hwy at Tillet Pde",
     "lat": "-33.891644",
@@ -77135,6 +77201,15 @@
     "name": "Colin St at Lakemba St",
     "lat": "-33.919125",
     "lon": "151.07227",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "219526",
+    "name": "The Boulevarde after King Georges Rd",
+    "lat": "-33.9226",
+    "lon": "151.06903",
     "productClass": [
       5
     ]
@@ -88858,6 +88933,16 @@
     "name": "Hurstville Station, Ormonde Pde, Stand J",
     "lat": "-33.967861",
     "lon": "151.102844",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2220123",
+    "name": "Hurstville Station, Ormonde Pde, Stand P",
+    "lat": "-33.968221",
+    "lon": "151.103413",
     "productClass": [
       5
     ],
@@ -130355,6 +130440,24 @@
     ]
   },
   {
+    "id": "250533",
+    "name": "Flinders St opp Port Kembla North Station",
+    "lat": "-34.473208",
+    "lon": "150.88771",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "250534",
+    "name": "Port Kembla North Station, Flinders St",
+    "lat": "-34.473042",
+    "lon": "150.887723",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "250538",
     "name": "Springhill Rd before Entry Rd",
     "lat": "-34.45584",
@@ -132391,6 +132494,26 @@
     ]
   },
   {
+    "id": "251550",
+    "name": "Thirroul Station",
+    "lat": "-34.3184243988",
+    "lon": "150.918652366",
+    "productClass": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "251593",
+    "name": "Thirroul Station",
+    "lat": "-34.318013",
+    "lon": "150.91872",
+    "productClass": [
+      5
+    ],
+    "isParent": false
+  },
+  {
     "id": "251611",
     "name": "Princes Hwy opp Bulli Public School",
     "lat": "-34.326741",
@@ -132643,6 +132766,15 @@
     ]
   },
   {
+    "id": "251658",
+    "name": "Bulli Station, Franklin Ave",
+    "lat": "-34.334643",
+    "lon": "150.914861",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "251659",
     "name": "Princes Hwy opp Point St",
     "lat": "-34.329525",
@@ -132656,6 +132788,15 @@
     "name": "Lawrence Hargrave Dr after George Ave",
     "lat": "-34.324412",
     "lon": "150.912444",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "251661",
+    "name": "Franklin Ave opp Bulli Station",
+    "lat": "-34.334604",
+    "lon": "150.915212",
     "productClass": [
       5
     ]
@@ -133583,6 +133724,15 @@
     "name": "Bellambi Station, Union St",
     "lat": "-34.362669",
     "lon": "150.910724",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "251867",
+    "name": "Brompton Rd at Union St",
+    "lat": "-34.362625",
+    "lon": "150.909484",
     "productClass": [
       5
     ]
@@ -163877,6 +164027,15 @@
     "isParent": false
   },
   {
+    "id": "2021108",
+    "name": "Sydney Cricket Ground, Driver Ave",
+    "lat": "-33.89102",
+    "lon": "151.223485",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2023100",
     "name": "Victoria Rd opp Rivers St",
     "lat": "-33.882047",
@@ -166891,15 +167050,6 @@
     ]
   },
   {
-    "id": "2065131",
-    "name": "St Leonards Station, Pacific Hwy (NightRide)",
-    "lat": "-33.823221",
-    "lon": "151.194545",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2065132",
     "name": "Pacific Hwy before Falcon St",
     "lat": "-33.827007",
@@ -166976,24 +167126,6 @@
     "name": "Ernest St after Miller St",
     "lat": "-33.826926",
     "lon": "151.208755",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2065147",
-    "name": "Herbert St at Pacific Hwy",
-    "lat": "-33.823207",
-    "lon": "151.193662",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2065150",
-    "name": "Milner Cres at Shirley Rd",
-    "lat": "-33.831924",
-    "lon": "151.192753",
     "productClass": [
       5
     ]
@@ -212061,6 +212193,15 @@
     ]
   },
   {
+    "id": "2166255",
+    "name": "Railway Pde before Cabramatta Rd W",
+    "lat": "-33.895859",
+    "lon": "150.938261",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2166257",
     "name": "Avenel St after Sackville St",
     "lat": "-33.881703",
@@ -215593,6 +215734,15 @@
     "name": "Hume Hwy after Kurrajong Rd",
     "lat": "-33.949795",
     "lon": "150.904965",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2170363",
+    "name": "Hume Hwy opp Casula Rd",
+    "lat": "-33.949019",
+    "lon": "150.905851",
     "productClass": [
       5
     ]
@@ -233200,6 +233350,15 @@
     ]
   },
   {
+    "id": "2226105",
+    "name": "Como Station, Como Pde",
+    "lat": "-34.004582",
+    "lon": "151.067786",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2226113",
     "name": "Tudar Rd at Jefferson Cres",
     "lat": "-34.014704",
@@ -237678,6 +237837,15 @@
     "name": "Wheatley Rd after Giles St",
     "lat": "-34.056557",
     "lon": "151.035299",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2233259",
+    "name": "Waterfall Station, Access Rd, McKell Ave",
+    "lat": "-34.135244",
+    "lon": "150.99522",
     "productClass": [
       5
     ]
@@ -289607,6 +289775,15 @@
     ]
   },
   {
+    "id": "2518149",
+    "name": "Bellambi Lane at Brompton Rd",
+    "lat": "-34.362436",
+    "lon": "150.909123",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2518153",
     "name": "Alpini Park, Caldwell Ave",
     "lat": "-34.38177",
@@ -294388,15 +294565,6 @@
     ]
   },
   {
-    "id": "2529244",
-    "name": "Shell Cove Shopping Centre",
-    "lat": "-34.58831",
-    "lon": "150.86576",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2529246",
     "name": "Cove Bvd opp Whitsunday Dr",
     "lat": "-34.59016",
@@ -294424,24 +294592,6 @@
     ]
   },
   {
-    "id": "2529249",
-    "name": "Harbour bvd before Aquatic Dr",
-    "lat": "-34.5866",
-    "lon": "150.86379",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2529250",
-    "name": "Harbour Bvd after Aquatic Dr",
-    "lat": "-34.58658",
-    "lon": "150.86358",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2529251",
     "name": "Southern Cross Bvd after Cove Bvd",
     "lat": "-34.591556",
@@ -294455,6 +294605,24 @@
     "name": "Southern Cross Bvd after Killalea Dr",
     "lat": "-34.595486",
     "lon": "150.852808",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2529254",
+    "name": "Harbour Blvd after Cove Blvd",
+    "lat": "-34.5879",
+    "lon": "150.86436",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2529255",
+    "name": "Harbour Blvd before Cove Blvd",
+    "lat": "-34.587975",
+    "lon": "150.86462",
     "productClass": [
       5
     ]
@@ -296489,6 +296657,15 @@
     "name": "Austin Ave at Rangoon Rd",
     "lat": "-34.628124",
     "lon": "150.855225",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2533323",
+    "name": "Eddy St before Bong Bong St",
+    "lat": "-34.672957",
+    "lon": "150.853766",
     "productClass": [
       5
     ]
@@ -332828,10 +333005,29 @@
     ]
   },
   {
+    "id": "2000202",
+    "name": "Paddy's Markets Light Rail",
+    "lat": "-33.879306",
+    "lon": "151.202727",
+    "productClass": [
+      4
+    ]
+  },
+  {
     "id": "2000253",
     "name": "Paddy's Markets Light Rail",
     "lat": "-33.879306",
     "lon": "151.202727",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000200",
+    "name": "Capitol Square Light Rail",
+    "lat": "-33.879759",
+    "lon": "151.205653",
     "productClass": [
       4
     ]
@@ -332843,7 +333039,8 @@
     "lon": "151.205653",
     "productClass": [
       4
-    ]
+    ],
+    "isParent": false
   },
   {
     "id": "2000257",
@@ -332855,10 +333052,29 @@
     ]
   },
   {
+    "id": "2000204",
+    "name": "Convention Centre Light Rail",
+    "lat": "-33.87263",
+    "lon": "151.198122",
+    "productClass": [
+      4
+    ]
+  },
+  {
     "id": "2000262",
     "name": "Convention Centre Light Rail",
     "lat": "-33.87263",
     "lon": "151.198122",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2000203",
+    "name": "Exhibition Centre Light Rail",
+    "lat": "-33.877215",
+    "lon": "151.199654",
     "productClass": [
       4
     ]
@@ -332870,6 +333086,16 @@
     "lon": "151.199654",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "200953",
+    "name": "Wentworth Park Light Rail",
+    "lat": "-33.874386",
+    "lon": "151.194011",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332877,6 +333103,16 @@
     "name": "Wentworth Park Light Rail",
     "lat": "-33.874386",
     "lon": "151.194011",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "200952",
+    "name": "Bank Street Light Rail",
+    "lat": "-33.870881",
+    "lon": "151.192321",
     "productClass": [
       4
     ]
@@ -332888,6 +333124,16 @@
     "lon": "151.192321",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "200948",
+    "name": "John Street Square Light Rail",
+    "lat": "-33.867384",
+    "lon": "151.192052",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332895,6 +333141,16 @@
     "name": "John Street Square Light Rail",
     "lat": "-33.867384",
     "lon": "151.192052",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "200947",
+    "name": "The Star Light Rail",
+    "lat": "-33.867396",
+    "lon": "151.195111",
     "productClass": [
       4
     ]
@@ -332906,6 +333162,16 @@
     "lon": "151.195111",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "200946",
+    "name": "Pyrmont Bay Light Rail",
+    "lat": "-33.86918",
+    "lon": "151.19768",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332913,6 +333179,16 @@
     "name": "Pyrmont Bay Light Rail",
     "lat": "-33.86918",
     "lon": "151.19768",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "203756",
+    "name": "Jubilee Park Light Rail",
+    "lat": "-33.875391",
+    "lon": "151.178764",
     "productClass": [
       4
     ]
@@ -332924,6 +333200,16 @@
     "lon": "151.178764",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "203755",
+    "name": "Glebe Light Rail",
+    "lat": "-33.877186",
+    "lon": "151.187361",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332931,6 +333217,16 @@
     "name": "Glebe Light Rail",
     "lat": "-33.877186",
     "lon": "151.187361",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "203817",
+    "name": "Rozelle Bay Light Rail",
+    "lat": "-33.871822",
+    "lon": "151.172699",
     "productClass": [
       4
     ]
@@ -332942,6 +333238,16 @@
     "lon": "151.172699",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204089",
+    "name": "Lilyfield Light Rail",
+    "lat": "-33.874166",
+    "lon": "151.164846",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332949,6 +333255,16 @@
     "name": "Lilyfield Light Rail",
     "lat": "-33.874166",
     "lon": "151.164846",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204093",
+    "name": "Taverners Hill Light Rail",
+    "lat": "-33.889302",
+    "lon": "151.145237",
     "productClass": [
       4
     ]
@@ -332960,6 +333276,16 @@
     "lon": "151.145237",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204092",
+    "name": "Marion Light Rail",
+    "lat": "-33.883848",
+    "lon": "151.145107",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332967,6 +333293,16 @@
     "name": "Marion Light Rail",
     "lat": "-33.883848",
     "lon": "151.145107",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204091",
+    "name": "Hawthorne Light Rail",
+    "lat": "-33.879724",
+    "lon": "151.147127",
     "productClass": [
       4
     ]
@@ -332978,6 +333314,16 @@
     "lon": "151.147127",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204090",
+    "name": "Leichhardt North Light Rail",
+    "lat": "-33.874982",
+    "lon": "151.15387",
+    "productClass": [
+      4
     ]
   },
   {
@@ -332985,6 +333331,16 @@
     "name": "Leichhardt North Light Rail",
     "lat": "-33.874982",
     "lon": "151.15387",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "204950",
+    "name": "Lewisham West Light Rail",
+    "lat": "-33.893991",
+    "lon": "151.143238",
     "productClass": [
       4
     ]
@@ -332996,7 +333352,8 @@
     "lon": "151.143238",
     "productClass": [
       4
-    ]
+    ],
+    "isParent": false
   },
   {
     "id": "220363",
@@ -333008,10 +333365,29 @@
     ]
   },
   {
+    "id": "220355",
+    "name": "Dulwich Grove Light Rail",
+    "lat": "-33.905023",
+    "lon": "151.139048",
+    "productClass": [
+      4
+    ]
+  },
+  {
     "id": "220364",
     "name": "Dulwich Grove Light Rail",
     "lat": "-33.905023",
     "lon": "151.139048",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "220322",
+    "name": "Arlington Light Rail",
+    "lat": "-33.901814",
+    "lon": "151.138122",
     "productClass": [
       4
     ]
@@ -333023,6 +333399,16 @@
     "lon": "151.138122",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "220320",
+    "name": "Waratah Mills Light Rail",
+    "lat": "-33.898792",
+    "lon": "151.140142",
+    "productClass": [
+      4
     ]
   },
   {
@@ -333032,7 +333418,8 @@
     "lon": "151.140142",
     "productClass": [
       4
-    ]
+    ],
+    "isParent": false
   },
   {
     "id": "20461",
@@ -333318,15 +333705,6 @@
     "name": "Pyrmont Bay Wharf",
     "lat": "-33.868196",
     "lon": "151.198805",
-    "productClass": [
-      9
-    ]
-  },
-  {
-    "id": "202973",
-    "name": "Rose Bay Public Wharf",
-    "lat": "-33.87094819",
-    "lon": "151.2621217",
     "productClass": [
       9
     ]
@@ -335146,15 +335524,6 @@
     ]
   },
   {
-    "id": "251550",
-    "name": "Thirroul Station",
-    "lat": "-34.3184243988",
-    "lon": "150.918652366",
-    "productClass": [
-      1
-    ]
-  },
-  {
     "id": "200070",
     "name": "Town Hall Station",
     "lat": "-33.8735963257",
@@ -335607,10 +335976,29 @@
     ]
   },
   {
+    "id": "2300133",
+    "name": "Civic Light Rail",
+    "lat": "-32.92698595",
+    "lon": "151.7717531",
+    "productClass": [
+      4
+    ]
+  },
+  {
     "id": "2300123",
     "name": "Civic Light Rail",
     "lat": "-32.92698595",
     "lon": "151.7717531",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2300136",
+    "name": "Newcastle Beach Light Rail",
+    "lat": "-32.92748177",
+    "lon": "151.7862563",
     "productClass": [
       4
     ]
@@ -335622,6 +336010,16 @@
     "lon": "151.7862563",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2300130",
+    "name": "Honeysuckle Light Rail",
+    "lat": "-32.92646601",
+    "lon": "151.765837",
+    "productClass": [
+      4
     ]
   },
   {
@@ -335629,6 +336027,16 @@
     "name": "Honeysuckle Light Rail",
     "lat": "-32.92646601",
     "lon": "151.765837",
+    "productClass": [
+      4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2300135",
+    "name": "Queens Wharf Light Rail",
+    "lat": "-32.92632516",
+    "lon": "151.7816357",
     "productClass": [
       4
     ]
@@ -335640,6 +336048,16 @@
     "lon": "151.7816357",
     "productClass": [
       4
+    ],
+    "isParent": false
+  },
+  {
+    "id": "2300134",
+    "name": "Crown Street Light Rail",
+    "lat": "-32.92637363",
+    "lon": "151.7772088",
+    "productClass": [
+      4
     ]
   },
   {
@@ -335649,7 +336067,8 @@
     "lon": "151.7772088",
     "productClass": [
       4
-    ]
+    ],
+    "isParent": false
   },
   {
     "id": "2000168",
