@@ -1,6 +1,6 @@
 {
   "transport_mode": "Buses",
-  "generated_at": "2026-12-26T17:57:15.552758536Z",
+  "generated_at": "2026-12-31T20:25:09.767683024Z",
   "routes": {
     "160": [
       {
@@ -527,7 +527,7 @@
         "route_name": "Cessnock to Morisset via Kurri Kurri",
         "trips": [
           {
-            "trip_id": "2713848",
+            "trip_id": "2824970",
             "headsign": "Cessnock to Morisset via Kurri Kurri",
             "stop_ids": [
               "232511",
@@ -572,7 +572,7 @@
             ]
           },
           {
-            "trip_id": "2631128",
+            "trip_id": "2824977",
             "headsign": "Morisset to Cessnock via Kurri Kurri",
             "stop_ids": [
               "226449",
@@ -246297,64 +246297,6 @@
         ]
       }
     ],
-    "329X": [
-      {
-        "route_id": "2509_329X",
-        "route_name": "Watsons Bay to City Circular Quay",
-        "trips": [
-          {
-            "trip_id": "2353936",
-            "headsign": "City Circular Quay to Watsons Bay",
-            "stop_ids": [
-              "2000147",
-              "200068",
-              "200081",
-              "2000167",
-              "201154",
-              "201113",
-              "201126",
-              "202715",
-              "202819",
-              "202949",
-              "2030140",
-              "2030134",
-              "203062",
-              "203063",
-              "203064",
-              "203065",
-              "203066",
-              "203067",
-              "203068",
-              "203069"
-            ]
-          },
-          {
-            "trip_id": "2353933",
-            "headsign": "Watsons Bay to City Circular Quay",
-            "stop_ids": [
-              "203070",
-              "203071",
-              "203072",
-              "203073",
-              "203074",
-              "203075",
-              "203076",
-              "203077",
-              "2030136",
-              "2030142",
-              "202955",
-              "202833",
-              "202726",
-              "201083",
-              "201084",
-              "200057",
-              "2000421",
-              "200059"
-            ]
-          }
-        ]
-      }
-    ],
     "333": [
       {
         "route_id": "2509_333",
@@ -300148,46 +300090,6 @@
         ]
       }
     ],
-    "41CN": [
-      {
-        "route_id": "7025_41CN",
-        "route_name": "Newcastle, then all stations to Fassifern and return",
-        "trips": [
-          {
-            "trip_id": "2808565",
-            "headsign": "Fassifern, then all stations to Newcastle",
-            "stop_ids": [
-              "228331",
-              "228425",
-              "2284128",
-              "228431",
-              "228524",
-              "228912",
-              "228965",
-              "229268",
-              "230311",
-              "230234"
-            ]
-          },
-          {
-            "trip_id": "2808567",
-            "headsign": "Newcastle, then all stations to Fassifern",
-            "stop_ids": [
-              "230246",
-              "230311",
-              "229268",
-              "2289103",
-              "228913",
-              "228523",
-              "228432",
-              "228421",
-              "228447",
-              "228331"
-            ]
-          }
-        ]
-      }
-    ],
     "14SC": [
       {
         "route_id": "7030_14SC",
@@ -300266,51 +300168,62 @@
         ]
       }
     ],
-    "27T1": [
+    "48T1": [
       {
-        "route_id": "7051_27T1",
-        "route_name": "Blacktown, then Parramatta, Olympic Park and return",
+        "route_id": "7051_48T1",
+        "route_name": "Wynyard, Milsons Point, North Sydney, then Victoria Cross (lLoop Service)",
         "trips": [
           {
-            "trip_id": "2818356",
-            "headsign": "Blacktown, then Parramatta, Olympic Park",
+            "trip_id": "2825708",
+            "headsign": "Wynyard, Milsons Point, North Sydney, then Victoria Cross (lLoop Service)",
             "stop_ids": [
-              "2148376",
-              "2150114",
-              "212766"
-            ]
-          },
-          {
-            "trip_id": "2818350",
-            "headsign": "Olympic Park, then Parramatta, Blacktown",
-            "stop_ids": [
-              "212766",
-              "2150119",
-              "2148451"
+              "2000230",
+              "206123",
+              "206014",
+              "206085",
+              "206014",
+              "206123",
+              "200036"
             ]
           }
         ]
       }
     ],
-    "6T1": [
+    "97T1": [
       {
-        "route_id": "7051_6T1",
-        "route_name": "Parramatta, then Olympic Park and return",
+        "route_id": "7051_97T1",
+        "route_name": "Chatswood, all stations to Milsons Pt via Crows Nest and Victoria Cross Stns",
         "trips": [
           {
-            "trip_id": "2817782",
-            "headsign": "Olympic Park, then Parramatta",
+            "trip_id": "2825730",
+            "headsign": "Chatswood, all stations to Milsons Pt via Crows Nest and Victoria Cross Stns",
             "stop_ids": [
-              "212766",
-              "2150119"
+              "2067135",
+              "206444",
+              "2065131",
+              "206515",
+              "2065150",
+              "206095",
+              "206085",
+              "206024",
+              "206123",
+              "200036"
             ]
           },
           {
-            "trip_id": "2817779",
-            "headsign": "Parramatta, then Olympic Park",
+            "trip_id": "2701220",
+            "headsign": "Milsons Pt, all station to Chatswood via Victoria Cross and Crows Nest Stns",
             "stop_ids": [
-              "2150114",
-              "212766"
+              "2000230",
+              "206121",
+              "206023",
+              "206045",
+              "206094",
+              "206511",
+              "206530",
+              "2065147",
+              "206412",
+              "2067137"
             ]
           }
         ]
@@ -300356,44 +300269,6 @@
             "stop_ids": [
               "2000426",
               "202267"
-            ]
-          }
-        ]
-      }
-    ],
-    "44T2": [
-      {
-        "route_id": "7054_44T2",
-        "route_name": "Strathfield, then all stations to Stanmore, Central and return",
-        "trips": [
-          {
-            "trip_id": "2676509",
-            "headsign": "Central, Stanmore, then all stations to Strathfield",
-            "stop_ids": [
-              "200039",
-              "204811",
-              "204912",
-              "204927",
-              "213040",
-              "2131110",
-              "213275",
-              "213466",
-              "213511"
-            ]
-          },
-          {
-            "trip_id": "2676507",
-            "headsign": "Strathfield, then all stations to Stanmore, Central",
-            "stop_ids": [
-              "2135215",
-              "213464",
-              "213268",
-              "213111",
-              "213039",
-              "204918",
-              "204911",
-              "204816",
-              "201016"
             ]
           }
         ]
@@ -300454,122 +300329,6 @@
               "202084",
               "201511",
               "201016"
-            ]
-          }
-        ]
-      }
-    ],
-    "47T2": [
-      {
-        "route_id": "7057_47T2",
-        "route_name": "Strathfield, then all stations to Central and return",
-        "trips": [
-          {
-            "trip_id": "2748424",
-            "headsign": "Central, then all stations to Strathfield",
-            "stop_ids": [
-              "200039",
-              "201646",
-              "204320",
-              "204211",
-              "204811",
-              "204912",
-              "204927",
-              "213040",
-              "2131110",
-              "213275",
-              "213466",
-              "213511"
-            ]
-          },
-          {
-            "trip_id": "2748425",
-            "headsign": "Strathfield, then all stations to Central",
-            "stop_ids": [
-              "2135215",
-              "213464",
-              "213268",
-              "213111",
-              "213039",
-              "204918",
-              "204911",
-              "204816",
-              "204243",
-              "204313",
-              "201646",
-              "201016"
-            ]
-          }
-        ]
-      }
-    ],
-    "5T1": [
-      {
-        "route_id": "7057_5T1",
-        "route_name": "Unknown Long Name",
-        "trips": [
-          {
-            "trip_id": "2815408",
-            "headsign": "Unknown",
-            "stop_ids": [
-              "2150114",
-              "2150395",
-              "214288",
-              "2142279",
-              "2144223",
-              "214197",
-              "212766"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7060_5T1",
-        "route_name": "Unknown Long Name",
-        "trips": [
-          {
-            "trip_id": "2822153",
-            "headsign": "Unknown",
-            "stop_ids": [
-              "212767",
-              "2141286",
-              "2144236",
-              "2142279",
-              "214288",
-              "2150393",
-              "2150119"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7066_5T1",
-        "route_name": "Parramatta, then all stations to Olympic Park (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2825048",
-            "headsign": "Parramatta, then all stations to Olympic Park (Loop Service)",
-            "stop_ids": [
-              "2150114",
-              "2150395",
-              "214288",
-              "2142279",
-              "2144223",
-              "214197",
-              "212766"
-            ]
-          },
-          {
-            "trip_id": "2825046",
-            "headsign": "Unknown",
-            "stop_ids": [
-              "212767",
-              "2141286",
-              "2144236",
-              "2142279",
-              "214288",
-              "2150393",
-              "2150119"
             ]
           }
         ]
@@ -300662,23 +300421,6 @@
             "trip_id": "2732572",
             "headsign": "Hawkesbury River, then Cowan, Berowra",
             "stop_ids": [
-              "208326",
-              "208140",
-              "208111"
-            ]
-          }
-        ]
-      },
-      {
-        "route_id": "7081_50CN",
-        "route_name": "Berowra, then Cowan, Hawkesbury River (Loop Service)",
-        "trips": [
-          {
-            "trip_id": "2498228",
-            "headsign": "Berowra, then Cowan, Hawkesbury River (Loop Service)",
-            "stop_ids": [
-              "208164",
-              "208141",
               "208326",
               "208140",
               "208111"
@@ -300902,33 +300644,6 @@
         ]
       }
     ],
-    "29T1": [
-      {
-        "route_id": "7066_29T1",
-        "route_name": "Unknown Long Name",
-        "trips": [
-          {
-            "trip_id": "2825045",
-            "headsign": "Unknown",
-            "stop_ids": [
-              "2148376",
-              "214732",
-              "214676",
-              "2145556",
-              "2145183",
-              "2145557",
-              "2150114",
-              "2150395",
-              "214288",
-              "2142279",
-              "2144223",
-              "214197",
-              "212766"
-            ]
-          }
-        ]
-      }
-    ],
     "29T2": [
       {
         "route_id": "7066_29T2",
@@ -301104,70 +300819,6 @@
               "222284",
               "2220123",
               "2204125"
-            ]
-          }
-        ]
-      }
-    ],
-    "14CN": [
-      {
-        "route_id": "7081_14CN",
-        "route_name": "Gosford, then all stations to Woy Woy and return",
-        "trips": [
-          {
-            "trip_id": "2396651",
-            "headsign": "Gosford, then all stations to Woy Woy",
-            "stop_ids": [
-              "2250632",
-              "225031",
-              "2250385",
-              "225622",
-              "225616"
-            ]
-          },
-          {
-            "trip_id": "2396648",
-            "headsign": "Woy Woy, then all stations to Gosford",
-            "stop_ids": [
-              "225616",
-              "225621",
-              "2250386",
-              "225032",
-              "225041"
-            ]
-          }
-        ]
-      }
-    ],
-    "42CN": [
-      {
-        "route_id": "7082_42CN",
-        "route_name": "Fassifern, then all stations to Wyong and return",
-        "trips": [
-          {
-            "trip_id": "2755932",
-            "headsign": "Fassifern, then all stations to Wyong",
-            "stop_ids": [
-              "228331",
-              "2283237",
-              "226478",
-              "226411",
-              "225941",
-              "225932",
-              "225921"
-            ]
-          },
-          {
-            "trip_id": "2732507",
-            "headsign": "Wyong, then all stations to Fassifern",
-            "stop_ids": [
-              "225921",
-              "225931",
-              "225942",
-              "226411",
-              "2264209",
-              "228311",
-              "228331"
             ]
           }
         ]
