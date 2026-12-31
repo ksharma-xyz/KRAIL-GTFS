@@ -17439,6 +17439,15 @@
     ]
   },
   {
+    "id": "206094",
+    "name": "Waverton Station, Crows Nest Rd",
+    "lat": "-33.837018",
+    "lon": "151.198083",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "206113",
     "name": "Milsons Point Station, Broughton St",
     "lat": "-33.846624",
@@ -49508,24 +49517,13 @@
     ]
   },
   {
-    "id": "212766",
-    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1A",
-    "lat": "-33.849733",
-    "lon": "151.068303",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
     "id": "212767",
-    "name": "Sydney Olympic Park, Aquatic Terminal, Stand 1B",
+    "name": "Sydney Olympic Park, Aquatic Terminal",
     "lat": "-33.850096",
     "lon": "151.068585",
     "productClass": [
       5
-    ],
-    "isParent": false
+    ]
   },
   {
     "id": "212772",
@@ -51252,15 +51250,6 @@
     "name": "Presbyterian Ladies College, Young St",
     "lat": "-33.881905",
     "lon": "151.114772",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "213275",
-    "name": "Paisley Rd after The Strand",
-    "lat": "-33.882846",
-    "lon": "151.114337",
     "productClass": [
       5
     ]
@@ -114263,16 +114252,6 @@
     "isParent": false
   },
   {
-    "id": "230311",
-    "name": "Hamilton Station, Beaumont St, Stand B",
-    "lat": "-32.918576",
-    "lon": "151.748071",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
     "id": "2303136",
     "name": "Hamilton Station, Beaumont St, Stand C",
     "lat": "-32.918923",
@@ -167050,6 +167029,15 @@
     ]
   },
   {
+    "id": "2065131",
+    "name": "St Leonards Station, Pacific Hwy (NightRide)",
+    "lat": "-33.823221",
+    "lon": "151.194545",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2065132",
     "name": "Pacific Hwy before Falcon St",
     "lat": "-33.827007",
@@ -167126,6 +167114,24 @@
     "name": "Ernest St after Miller St",
     "lat": "-33.826926",
     "lon": "151.208755",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2065147",
+    "name": "Herbert St at Pacific Hwy",
+    "lat": "-33.823207",
+    "lon": "151.193662",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2065150",
+    "name": "Milner Cres at Shirley Rd",
+    "lat": "-33.831924",
+    "lon": "151.192753",
     "productClass": [
       5
     ]
@@ -178424,6 +178430,15 @@
     ]
   },
   {
+    "id": "2113151",
+    "name": "Culloden Rd before Epping Rd",
+    "lat": "-33.77462",
+    "lon": "151.10532",
+    "productClass": [
+      5
+    ]
+  },
+  {
     "id": "2113152",
     "name": "Wicks Rd at Betty Hendry Pde",
     "lat": "-33.794418",
@@ -182676,6 +182691,15 @@
     "name": "Vimiera Rd after Lincoln St",
     "lat": "-33.780796",
     "lon": "151.0939",
+    "productClass": [
+      5
+    ]
+  },
+  {
+    "id": "2122228",
+    "name": "Culloden Rd after Epping Rd",
+    "lat": "-33.7743",
+    "lon": "151.10547",
     "productClass": [
       5
     ]
@@ -186973,15 +186997,6 @@
     ]
   },
   {
-    "id": "2142279",
-    "name": "Clyde Station, Berry St",
-    "lat": "-33.835187",
-    "lon": "151.017404",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2142281",
     "name": "Delany College, Bennalong St",
     "lat": "-33.83321",
@@ -187783,23 +187798,13 @@
     ]
   },
   {
-    "id": "2144236",
-    "name": "Auburn Station, Rawson St",
-    "lat": "-33.849424",
-    "lon": "151.033548",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2144223",
-    "name": "Auburn Station, Rawson St, Stand E",
+    "name": "Auburn Station, Rawson St",
     "lat": "-33.849364",
     "lon": "151.033711",
     "productClass": [
       5
-    ],
-    "isParent": false
+    ]
   },
   {
     "id": "2144225",
@@ -196230,24 +196235,6 @@
     "name": "Parkes St before Harris St",
     "lat": "-33.818828",
     "lon": "151.010626",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2150393",
-    "name": "Harris Park Station, Station St East",
-    "lat": "-33.821968",
-    "lon": "151.008026",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2150395",
-    "name": "Station St at Marion St",
-    "lat": "-33.822223",
-    "lon": "151.008097",
     "productClass": [
       5
     ]
@@ -263976,15 +263963,6 @@
     "name": "Sunderland St at High St",
     "lat": "-33.003242",
     "lon": "151.573515",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2283237",
-    "name": "Awaba Rd opp Awaba Station",
-    "lat": "-33.013504",
-    "lon": "151.542432",
     "productClass": [
       5
     ]
