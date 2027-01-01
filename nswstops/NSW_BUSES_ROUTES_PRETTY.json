@@ -1,6 +1,6 @@
 {
   "transport_mode": "Buses",
-  "generated_at": "2026-12-31T20:25:09.767683024Z",
+  "generated_at": "2027-01-01T20:41:58.780399428Z",
   "routes": {
     "160": [
       {
@@ -95545,7 +95545,7 @@
         "route_name": "Central Railway Square to Green Square (Loop Service)",
         "trips": [
           {
-            "trip_id": "2812664",
+            "trip_id": "2660110",
             "headsign": "Central Railway Square to Green Square (Loop Service)",
             "stop_ids": [
               "200062",
@@ -95562,13 +95562,11 @@
               "201734",
               "201744",
               "201745",
-              "201731",
-              "201718",
+              "201760",
               "201750",
               "201733",
               "201735",
               "201736",
-              "201774",
               "201738",
               "201755",
               "201624",
@@ -218326,7 +218324,7 @@
             ]
           },
           {
-            "trip_id": "2808765",
+            "trip_id": "2620434",
             "headsign": "Macquarie University to City Erskine St via Freeway",
             "stop_ids": [
               "2113250",
@@ -218360,9 +218358,8 @@
               "2066249",
               "2066250",
               "2066267",
-              "206523",
-              "206515",
-              "2060100"
+              "2000133",
+              "200018"
             ]
           }
         ]
@@ -218812,7 +218809,7 @@
             ]
           },
           {
-            "trip_id": "2567604",
+            "trip_id": "2225345",
             "headsign": "Marsfield to City Erskine St via Macquarie Park, Lane Cove North & Freeway",
             "stop_ids": [
               "212231",
@@ -218857,9 +218854,8 @@
               "2066249",
               "2066250",
               "2066267",
-              "206523",
-              "206515",
-              "2060100"
+              "2000133",
+              "200018"
             ]
           }
         ]
@@ -220647,24 +220643,6 @@
               "205783",
               "205781",
               "2067134"
-            ]
-          }
-        ]
-      }
-    ],
-    "537X": [
-      {
-        "route_id": "2507_537X",
-        "route_name": "Unknown Long Name",
-        "trips": [
-          {
-            "trip_id": "2808642",
-            "headsign": "Unknown",
-            "stop_ids": [
-              "211017",
-              "211019",
-              "211062",
-              "211038"
             ]
           }
         ]
@@ -232178,7 +232156,7 @@
             ]
           },
           {
-            "trip_id": "2805427",
+            "trip_id": "2373674",
             "headsign": "Warringah Mall to City Wynyard via North Balgowlah (Express Service)",
             "stop_ids": [
               "2100145",
@@ -232219,9 +232197,7 @@
               "209059",
               "208960",
               "208912",
-              "206073",
-              "2065109",
-              "2060105"
+              "200035"
             ]
           }
         ]
@@ -232268,7 +232244,7 @@
             ]
           },
           {
-            "trip_id": "2805428",
+            "trip_id": "2374524",
             "headsign": "Warringah Mall to City Wynyard via Balgowlah Shops (Express Service)",
             "stop_ids": [
               "2100145",
@@ -232291,12 +232267,10 @@
               "2088188",
               "2088189",
               "2088243",
-              "209059",
+              "209036",
               "208960",
               "208912",
-              "206073",
-              "2065109",
-              "2060105"
+              "200035"
             ]
           }
         ]
@@ -232392,7 +232366,7 @@
         "route_name": "Dee Why to City Wynyard via North Curl Curl (Express Service)",
         "trips": [
           {
-            "trip_id": "2571344",
+            "trip_id": "2580050",
             "headsign": "City Wynyard to Dee Why via North Curl Curl (Express Service)",
             "stop_ids": [
               "200025",
@@ -300391,22 +300365,6 @@
               "2229197",
               "2230191",
               "223021"
-            ]
-          }
-        ]
-      }
-    ],
-    "92T9": [
-      {
-        "route_id": "7057_92T9",
-        "route_name": "Hornsby, then express to Central",
-        "trips": [
-          {
-            "trip_id": "2710215",
-            "headsign": "Central, then express to Hornsby",
-            "stop_ids": [
-              "200054",
-              "2077277"
             ]
           }
         ]
