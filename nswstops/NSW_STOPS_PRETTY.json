@@ -10411,33 +10411,6 @@
     ]
   },
   {
-    "id": "203463",
-    "name": "Dolphin St before Arden St (Temporary)",
-    "lat": "-33.918723",
-    "lon": "151.256522",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "203464",
-    "name": "Dolphin St before Brook St",
-    "lat": "-33.918601",
-    "lon": "151.2553",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "203465",
-    "name": "Brook St before Coogee Bay Rd",
-    "lat": "-33.920287",
-    "lon": "151.254542",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "203466",
     "name": "Carr St opp Berwick St",
     "lat": "-33.922076",
@@ -12685,15 +12658,6 @@
     "name": "Darling St at Waterloo St",
     "lat": "-33.864629",
     "lon": "151.168752",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "203952",
-    "name": "Crescent St at Robert St",
-    "lat": "-33.866461",
-    "lon": "151.175253",
     "productClass": [
       5
     ]
@@ -34037,15 +34001,6 @@
     "name": "North Steyne at Carlton St",
     "lat": "-33.792509",
     "lon": "151.286901",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "209562",
-    "name": "Gilbert St at Belgrave St",
-    "lat": "-33.798331",
-    "lon": "151.284413",
     "productClass": [
       5
     ]
@@ -77190,15 +77145,6 @@
     "name": "Colin St at Lakemba St",
     "lat": "-33.919125",
     "lon": "151.07227",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "219526",
-    "name": "The Boulevarde after King Georges Rd",
-    "lat": "-33.9226",
-    "lon": "151.06903",
     "productClass": [
       5
     ]
@@ -163772,65 +163718,6 @@
     ]
   },
   {
-    "id": "2000346",
-    "name": "Hyde Park Event Interchange, College St, Stand D",
-    "lat": "-33.872838",
-    "lon": "151.212823",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2000350",
-    "name": "Hyde Park Event Interchange, College St, Stand E",
-    "lat": "-33.871958",
-    "lon": "151.212943",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2000347",
-    "name": "Hyde Park Event Interchange, Elizabeth St, Stand A",
-    "lat": "-33.87294",
-    "lon": "151.210057",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2000348",
-    "name": "Hyde Park Event Interchange, Elizabeth St, Stand B",
-    "lat": "-33.872101",
-    "lon": "151.210168",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2000349",
-    "name": "Hyde Park Event Interchange, Elizabeth St, Stand C",
-    "lat": "-33.871434",
-    "lon": "151.210265",
-    "productClass": [
-      5
-    ],
-    "isParent": false
-  },
-  {
-    "id": "2000353",
-    "name": "Hyde Park Event Interchange, Park St",
-    "lat": "-33.873531",
-    "lon": "151.212077",
-    "productClass": [
-      5
-    ]
-  },
-  {
     "id": "2000410",
     "name": "St Mary's Cathedral, St Marys Rd",
     "lat": "-33.870893",
@@ -166808,33 +166695,6 @@
     "name": "Blackwall Point Rd opp Chiswick Shops",
     "lat": "-33.848197",
     "lon": "151.141091",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2060100",
-    "name": "Berry St at Miller St",
-    "lat": "-33.836719",
-    "lon": "151.206883",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2060105",
-    "name": "Berry St after Miller St",
-    "lat": "-33.836846",
-    "lon": "151.207731",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2060113",
-    "name": "Miller St at Berry St",
-    "lat": "-33.836637",
-    "lon": "151.20738",
     "productClass": [
       5
     ]
@@ -296635,15 +296495,6 @@
     "name": "Austin Ave at Rangoon Rd",
     "lat": "-34.628124",
     "lon": "150.855225",
-    "productClass": [
-      5
-    ]
-  },
-  {
-    "id": "2533323",
-    "name": "Eddy St before Bong Bong St",
-    "lat": "-34.672957",
-    "lon": "150.853766",
     "productClass": [
       5
     ]
